@@ -1,6 +1,6 @@
-version 28 décembre 2026, 18 h 34
-fichier e83b66e8a53df513bfac327c8eadc08d8ebab08bad92a3e240f3eccd6dfc4d13 245222020 BlocAssaut.pck
-morceau 59dc183a21f069410a0b0a9abb65bda3f5dcf807af30da42dadc7fff727fb8fe 112 45
+version 28 décembre 2026, 19 h 51
+fichier 1bee2791ed78498d4eda98c0ef331731fdaffffb16c8a078127ee60afc4c0429 248111672 BlocAssaut.pck
+morceau 15641129b900462519f6b3063be033d8334a4c9d97e946d537bb31feab291362 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
@@ -153,13 +153,16 @@ morceau 63fc6e1ee6201b9f7f47325d20224cf33ef6d2a131f23a03e78e575badf3b262 720928 
 morceau b342476339b8d7792f49abe90f3b9d8dabed6f8772bdd5ca90fd86b2438566e8 176 160
 morceau d42aaeda98a0917d20def1b95b1d75d4797c66ee01988eb73b71de1cb73a32ec 409440 407427
 morceau 29e28aab171b1cf1ed08aaf2f189aa6118061d66fe0c458fc4374a2ee4bf141b 195328 190746
-morceau 9b8f79908a940c2312a035575d15daf180f91b63b214b121d4bcb08f7b720605 291056 288569
+morceau a4de458919f83d01b775d3835e9f59ca27e5545409ee3c7b3e372bbc4b3a3711 248160 241284
+morceau 3f7c814ad7da06a34202169e32d33b4c382b8309a0c33278959144e74caf905f 455488 444138
+morceau 19c0c7c8cf5dcedb9ddf6b71a6e9722765c8784b2d509dfeee114de013ac1e42 573584 566276
 morceau 051fb2418aababde83da3d511db90a7feedcf4eebcce2a57caada3c3de4b3025 176 162
 morceau f627b46d074fd0ac81f486f7cb9848c74b697a65a53469226a149d0942a412e7 350816 348736
 morceau 19b5e7bb14e82f2255dda513d4400d1a279d64bfac5f0fd9a928c53cef8b2555 213728 212592
 morceau 70b457a42e2114f5056a3b017b2579af8a9e4c49ee5c92ca1f59ee162284499a 176 163
 morceau 89dc623aed71f95140246de7de468d9727551fea29d199d3dca9fc9f7c64a763 353648 352201
-morceau 54b3cd46200130dd94b7dec6cc2ce86f632acda421dcb15f38881e18e3572b2d 208288 206955
+morceau 3021ba8cd811b9cbe2357d4f8ea8937bee57c8494411cb543a1b0bca2e52e514 124704 121125
+morceau 3628068ca5affee3b57892ef7b6613ec0075a272872d44be40b5c342cc42aa39 228784 227130
 morceau 3be3eecd388f735efc1155e76fca7def0c6f5378dd6a3a6e8c98db0018d95fde 176 164
 morceau 49a0159a65dc53c0ca3316e98b4506f75d8cd6b3a2704724a7e02142056dc3f3 378400 376703
 morceau 5a1ed8f69368b4fd79e198302fcfb043cf40794a8d5da62f87b68efe9abfe3e2 204752 203677
@@ -168,10 +171,17 @@ morceau ad447e4dbd0d4c80b9e379f8ed4e4fd366757ad637a6e3103ffc520f02cab7a5 343552 
 morceau dcd60e49fd6d401869ea2e547b9014eb963c4b8918cf5035b88ab259c932c621 194832 193295
 morceau 5298f24f87862af14d40d6aad97f2319d088a23f350eeda360e32ffd36ec56ad 176 164
 morceau 86dd91597626902184adb78bbc9ab219e577b078db8c2bbe18490501ac5e33ad 451632 449816
-morceau ffffb51195c54031468f0707d567c3bc76add97e002e29e8abf592cd25b3ce50 156960 156034
+morceau 9616d4e7060895f442554bcf0a5e1791dea5a5002f78510da4046521961ab5c2 183056 178426
+morceau 0bfe914a9cb99f553f42b312965b4d0cff4a20fe9d9ceb15f971b4d49c5841c4 256128 248377
+morceau f7f5d29117ea81b1147aa5b84269d5aa6db2d7055d860c2c0e9146a387de8386 276336 269244
+morceau caeee91c28ea8db33af6a7cac6aa0f7b2d3d5a04e687d92b3a59c34577807b0e 292288 284334
+morceau 090a2976f3edcc4adda1f0f04ffe1d5b54564eb9c0b9700af0e0f29aca823288 370304 364135
 morceau 625c676c7344f79e25831a69eedaa6101b32e156491f3f5a18c4f1a32e6e6389 204624 203147
 morceau 0dc75d7fb6f029fe9e23c5fc4b467d34229c90f14e03c5a0b1cca7976709a349 406800 405005
-morceau d8d666c97a578ade03ed92382a1b5b99c0271f297deff7e9e1c01c103cbf7a7b 73184 72482
+morceau 7a202af42869734a67b8c6066375475b33d044636fe2eac94e1533cae5c66ca6 166528 162023
+morceau c5657f742429d5e7c2d28ee9925497c5e26944e554b8268818dcb512159aed1a 302464 293425
+morceau 59ec6b672fa050c2ba6621f1115226c53c37dd7b30977fbe3ba7f026cdb38d14 62000 61702
+morceau 9bd568dad919a3be4cde245018ac215b18337ee7228add2d29fe5051a75b187e 73200 72484
 morceau 376342ace1867dcefe37d2cbf1b161d49ba16bdac00cedbff58ec19887af15a1 74816 74098
 morceau e7910c77da57aebe34269cd2d076574fc981494a4ee78a3bf43ba68d28c4c0f8 208000 206382
 morceau 7b18668f1888b514ba709597fcce00a2b199a140b1e9d51760d42e8008851278 93488 92533
@@ -570,10 +580,10 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau 88f653f37897b34ba55d9e0ac1958dc497e7e0b9facbf3b2c3d0c6a0b3797ef1 87184 28194
-morceau 14a9d564954bad3c415025bec6b011ef200bd59d207d61de052d37592861d071 358420 161121
-fichier 7b6c0ed1dd84382b827e1dbb1c19dcabed9cbe5285293bade016b37fb791dd0d 7975936 bloc.windows.template_release.x86_64.dll
-morceau 7b6c0ed1dd84382b827e1dbb1c19dcabed9cbe5285293bade016b37fb791dd0d 7975936 3557237
+morceau 1c9298eee8fd1d6f0b9af894644d353f91ecb7c35263768a05636591800a1d6c 88512 28538
+morceau ecfb9c30f641c937b7749c806057920b52733c3e07bc50fb5d8dfa34887b4a23 363208 163264
+fichier 53c1ad68472e5d8df9c599c93f5a5b3da8aaaa7531c9e47130c63ec33ef82525 8165376 bloc.windows.template_release.x86_64.dll
+morceau 53c1ad68472e5d8df9c599c93f5a5b3da8aaaa7531c9e47130c63ec33ef82525 8165376 3644168
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -598,16 +608,24 @@ affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telephe
 affiche 82f9ce9424c102ae283e2a63d8728270e747fd9da98200e48eddddd1bf7b3e21 centre-ville|NOUVELLE CARTE|Le Centre-ville|Toute en blocs : une avenue et ses tramways, une banque, un supermarché, et toujours un passage pour contourner.
 affiche 4bd298ae10e1c0323314cfe09a5f2c6f46ea9e9aa2cda220dca07313b8881601 mission|CAMPAGNE SOLO|Minuit chez Drummel|Tu es Cormoran, seul et sans bruit. Entre dans la villa, perce le coffre et repars en canot.
 affiche 4f870d7700d8c40f34c238c854aa1ce8e992b0190773f41624d3c989160fb6bb station|NOUVELLE CARTE|La Station|Petite et nerveuse, pour le 5 contre 5 : on se bat autour des pompes, de la boutique et de l'atelier.
-affiche 91d7af6c7d7cd7f9608a2508c19adfab71fe6260cee270061f11e43fdfac5a12 boutique|||
 affiche fb1e4a602dc91aafd5857390f96c9a588bb8e84b03b4fac1978c6648b4718747 caisse|||
-affiche 297796c0c7d8a7f8d78712334afefc6f641bcab64187cd8db0e1f8ff43ac554d treve-hiver|||
-vitrine 7db91e5c03e194122bc922d682f898f9261d682c6cee0a0039a5487f338f5f3d dragon-de-braise|SKIN MYTHIQUE|Dragon de braise|
-vitrine de6e6c595a48363cdbc0771a9b6a5cbb8539cafd39109deca26fb17c12842227 coeur-de-givre|SKIN MYTHIQUE|Cœur de givre|
-vitrine 3c4b7160b489b72a2f1b9877fb24609c9fab3f1652128aa1cdae738bc1fe08be narval|SKIN LÉGENDAIRE|Narval|
+affiche 6fb45c89b9c368420a4a7c84f491e6893746bc7891fd6321ca5950901355fd98 treve-hiver|||
+vitrine f1995523c71819a7736501dd7387acf46081c612776b9c24b23af0b563db8c40 dragon-de-braise|SKIN MYTHIQUE|Dragon de braise|
+vitrine bd28d8a594f9ac7e7398f114805e21c1ca014bb9456a0a0e845ee8e4ec5825ad coeur-de-givre|SKIN MYTHIQUE|Cœur de givre|
+vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-tigre|SKIN LÉGENDAIRE|Requin tigre|
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Grande bataille|32 contre 32 sur une très grande carte, à pied, en char, en avion ou en hélicoptère.
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 28 décembre 2026, 19 h 51
+- Chaque arme a son caractère en main : la KA-47 cogne et se tord, l'Ozi tremble sur place, le canon du Desert Hawk part vers le ciel. Les légères sortent d'un coup sec, les lourdes montent lentement et se calent. La visée, la course et les recharges suivent aussi le poids de l'arme.
+- Les cartes vivent un peu plus : des oiseaux posés sur les toits s'envolent quand on tire, des enseignes grincent, des lampes et des girouettes suivent le vent.
+- Sur le podium, les trois meilleurs font chacun leur geste : ils épaulent, saluent, rechargent, essuient leur arme, s'accroupissent ou montrent le vainqueur.
+- Match à mort sur les grandes cartes : les bots passent bien plus souvent par les côtés, et on meurt moins au milieu.
+- Domination : les bots se battent de nouveau sans quitter leur zone.
+- Pendant que tu revois ta mort, tu peux changer d'équipement.
+- À l'armurerie, le mur montre bien la grenade, la mine ou le stim que tu choisis.
+
 ## 28 décembre 2026, 18 h 34
 - **Nouvelle carte, Le Téléphérique** : une petite station sous la neige pour le 5 contre 5, avec sa gare, son chalet et son garage.
 - **Franchir un rebord** : saute vers un muret, une caisse ou un quai et ton personnage passe par-dessus. Les bots le font aussi.
