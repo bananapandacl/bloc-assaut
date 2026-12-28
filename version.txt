@@ -1,10 +1,39 @@
-version 28 décembre 2026, 22 h 42
-fichier 4b6817afb189279733621f81f9b3136ba1af91dd98ff49be5308b57a634e32ab 255767656 BlocAssaut.pck
-morceau b03c2a5cd372e399ef7244c88e37b154c76cb10559b815e5d3b132099616cb16 112 45
+version 28 décembre 2026, 23 h 19
+fichier 2ba1e25bc2f511c5586a55def3597a666a9038f2282998a7b165bc5f773e305f 271482344 BlocAssaut.pck
+morceau 0d0960fd5ea28b398484730ebb39e578b9771d91a9551fd934e8933d00cf6d05 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
-morceau d48c50f70be6582c0139c22726c36ad60d31e9e03ec950c99d49adca781abae6 461264 412553
+morceau b4ab115ce364417af9eb31b88cd3804ee20a10a4cde3ded6b2e06d995d5d1303 400384 352789
+morceau f1ce8da8a97c14333ae08ff14166e6e108ef9c8ccfe09f72e5245c7ac1c831c6 957568 947839
+morceau 978f30a74bc2061269ed4cd80d5e656f1bfda6eac694092d77ce66bbd3e4e90c 59152 58428
+morceau f8e1c816ee7ac5fd7b35cd0580ae94ce3051b81e50c89bb9d3bcf0f47511741a 291568 289110
+morceau db76ff6df1ce9f57ccd10e29cb18c7a1f24cfcf173eb50f17442c07eac83c4e6 57328 56927
+morceau fff89c9b4157625c4e74055ca0f50ec05ef542ad7bc9afe4d547f1c4744618ad 271296 270023
+morceau be039744651ac9878ce2a859294c58f02bda4b692120777822f9f7f26046d646 58304 57807
+morceau eca97a21c6e443d74c81850a2545a69cf35c3fe436a76cf03af15aa9736c0237 268992 267883
+morceau 876043ebcc8f6e82c0f0cf9759cc5a01265c4372c158163fef70acf4511fb1bc 26352 26222
+morceau 3d7db4bd0ea7d9631552ab775c2586d191d871c539b360e2951a47244e45cae4 97248 96605
+morceau f4bc12d21a1c0a4ee1c50f1445c8c0a5c9be126f1ba2e066403cdd2d651d80d9 1357248 1325895
+morceau 1988ff07c95f0b2bb98e51186cc2bd9515c3a75132f4ecbcdb2181ea0e63c2c3 188896 185666
+morceau fc1e211a6cd490752d7f18df29ae8058f44cf870b086ed96770e147fa2d92166 176 160
+morceau 53d67836502dba750288f20cbad56a51b8b9d41555638251ede7eba87c47afc7 1710336 1667283
+morceau 0bd123b7c65acd6d6f3add07ba284815e1145137eba1b1775495ca1b122317da 118576 117330
+morceau 8609313932973b0cd98c4eaadbfddd3e76c06772064333de4c02da5e14602e57 770752 752358
+morceau 22ec7cc7038f9cd840a118321fa90ac231dabb50a39fb5d3d7ea8a32e3f0ec1e 140448 138466
+morceau 56061879acd489843968f1d3eea7c6ef68bd068faf8ecf81bdb578130346594e 1027392 997628
+morceau 72f2d9633b9ac7a2173668d7bf04a62eff8eb53220184e4a29346a64a13c9df3 134576 130043
+morceau f7a4e5d6e6bc5539844a223f7c3229b6679068d88a8aef9c34483b001ac129cd 1544752 1518056
+morceau b268e1e389e2aedd263450aca17ff7bdbaf0d6e657f8141d79e351da3e9e7114 160784 157650
+morceau 3e3bc022598f0f7dface3bda0427dc3bf4ed2e59a853af7405d3823cff1ca4fb 1180912 1154825
+morceau 0460ae1a65e965f210521d59d136c5eea68b6369113ce7cf3a6e12b8818b8b9a 116752 115001
+morceau 393532c5974ced0a956b4aeadae0f93fc4e684ec7585d3682451410be676eed2 176 159
+morceau b4a24369a3f7051d913803c15d3c987f6a7e374934a39269499320ca271c2729 596304 583235
+morceau d4653180ff736f7264f0efb062a0b7aa16cbe1a748ae7182f48c4fbd8f64f1c9 83264 82443
+morceau 0171dfdb1e422a914435f43fb006238ec70684dcf0e08d31e956e0064d682423 462304 458896
+morceau 1b9090f51819f1b2588a5053559af18790ed7d3d3520cec0caaef90173ec6680 101360 99973
+morceau 0f327d0ba38325885e4f93e8a3b3932ad7e04c80a03edfac166ae7a48a88cbba 573792 558331
+morceau 2fd27057e08abda76529e51347e8dfd845362bdb319b91657682e2e56fbee987 224896 220129
 morceau bd15c06b6a27bad74524f203cdb089950114bfdfffb88ce4569f0aaa9014211f 274624 273435
 morceau d7e4e612c71d5bcce3167f7f27c29941f5ca54656761a975398d8ea7bf7fd7db 138720 136699
 morceau 92b85d3dea1807cc412e6b9a6b6bab030904ac81cee01fdd3d22d447c5f40636 246448 240599
@@ -150,27 +179,33 @@ morceau 11f3ab3bbb3a9b953fc795920c37813bad080107d428bd4e5beb64bdced41cf1 119120 
 morceau 68c5b3c6e70a7d58426677bea5e11462f6064643a1e25208dad77c78a517ff65 219296 157978
 morceau cae0e572dc7604bb90d6533dd639aa3b80d9dd0ac4d6b8aa07abac8ce4871aee 349616 128382
 morceau 9ce28c5c034696e03463ab2889b8ae5eec4ea95277200d95da514061dcacc8d4 44896 44067
-morceau 0fd67fdeb4aaec46b83dc0474e8d3424aac7acced9fa750a2543a90a80ba41a5 1135104 1117168
+morceau 353542b2421fff0b96176fc6d047fcb6cbe2ec9ceb62d037dab3996270d170af 1383088 1350276
+morceau e57d91052c6fee323c35338ac95b5995ce3e5445e81e3c8cdac9e449174ea4c5 350352 338123
 morceau 2cb0d48a279bf16eaed1e0e46f4407f10339bf58b363e14b487d834d0066a459 141568 134567
-morceau 065fb8767aa5a89fbe3c1d886b58a1c08d3500922a63b648f379c3d883bb99ac 174640 171382
-morceau d7b2e9899363c565598409d666b6365a2e4ef296c66d0140a6331966f92fd450 129696 127018
-morceau 62d7b2b9f57cefd4adcf9a6fef0f0efca4f4dc8dd18ba426b8a68c5afb4b32fc 92304 90538
-morceau 3d10797f5e21b4dd4847b10ea2cca107dee6be423fe1a06f8af23f182cc8f19c 64000 62850
-morceau 441a4c7b3ef497109062953d522d1089c35427b37ae7bae52933199d49cd289f 215152 211795
-morceau 56f999cef8def8e05aceedb6a4eb397c1a7e2c1f4700cce3a8a3c31e5cadc0e2 337872 335310
-morceau e7ac4bcb9cdd2291aad8ebbfa86bd1d51e04b892d904950795001f78d1be0769 246240 240828
-morceau 7f7f95007f5445f2bbf6ce4ac474dddae62002e8d18201c3c8a8a0b546c69dc4 230736 223449
-morceau 48ef88cfebe159be0af049ad912b6c9d3251f63f3b27f78a06aaba73e9328fde 204720 201910
-morceau e70dd69cfc2988449da884433c45f62b45ca21c710a9f057513e35ccaa8f6f40 297232 293714
-morceau 5bdee79e51375df95a0b7c439eb8fbdfe985fcd90c4ee83c1ae6f4dfb19cce11 328128 325455
-morceau 731c05b5e50b4ac3bc31f97ba42e478af309da42d00d8cbb511f1994a521f126 140240 139236
-morceau 2f0eda7b335c2cb7a3e0f7bb7f16fc41f1bfa900078f55a053f90c1541455231 814592 801865
-morceau 34c8df32e5516bb76858a0dbbf395952c1cc21acd86d1352b22b96ef71d1ec7e 209312 204831
-morceau ed7d61ba724e608cfb2bebe2ae30cb76a91fb603768343a3e901b4e0f5f8d9bf 1308272 1287443
+morceau 92da83e18395d222088f085df8fa965aabb388c24a969f8fe48baf1e27f151aa 427520 412753
+morceau 24f08c980a4fd7b6630d8554e53f6b7d7d7f5e445303d90e4d0c75fc462feef3 237008 230961
+morceau 77f5156275ec9ba6ff65d5fc2f121f8eaacb6cd109fd472ce5ee02e0ceb49a57 202176 196995
+morceau 9e1999b7ceec5936bcbad0493876d1745453f9b783d2af148de152805a7113cf 309840 301944
+morceau b09e82b1bce758fdcca5a554ce2464a62c4ade9e67718eaa76fd51b40af07590 786848 767881
+morceau eacb2ea599c417a6dfd1ecf9129d5d15a42f08a6822468fa38c50360ced5da4d 274800 266469
+morceau b133294f87e2de90e0cde4a60b72a452edfb6f1e60992c2e3340e58c3f0b6d2d 223824 220167
+morceau 1a097692be2e8620a0ae0f4aabd21fed18516c9eb544df7aebbf7ebda7c8ca02 702336 680472
+morceau f423c382ced77842ec40a6212c170ddb1c8f2b321dfccc26b68d3bd5bfe356ca 210400 209117
+morceau eb4124dd8f98f31d6cd6514d4a34d871b41ef0da5f8b147cabc7e2bc0d151aba 71056 69246
+morceau fe63024ed1901b22488453ee9316bb517259d9c793829cdd8bd222d8ac4af28f 399184 388244
+morceau 88d46e67f015491be9a34f06c059d99f8f86967b169a2efd91a44cce70ec24c4 533472 516747
+morceau e815ee29cd9aa56de8005ed15cb4f7f0aab84700e663341d403957fd6e65ad1f 297760 290678
+morceau e22f3b5c490ae88968eec29a9ca4662e9dec8ca422396ad15a9097c13568705a 386064 375977
+morceau fdac43f954f9ee095ce4a7565ff19049ce15a765872156bbd2c2048c575d61a1 151648 147709
+morceau 05eb7066debb5cee93b8cee0af6b99fae4238425ca24eb3fee86cabab579c15d 455616 443229
+morceau b82566d2d4c785dcc8bc2e2e9bf7cc9ce6fd46e0424b70bc0f7992e5eaf4ee1a 6640 6376
+morceau 154463a968a695908a1f07448bc8000652c9e9d7c9b68b1532d550bb0313af2a 749232 730012
+morceau 19d4e96c3e2c85c9eef34f777aa7c2fbd8fe2deb6fc66d0773af839d7b9127e7 139296 135446
+morceau 64a1d357d7dafd8675958510be241b9b4c6500e41de2f41463f8bc5b8f8bd20b 653232 637198
 morceau b342476339b8d7792f49abe90f3b9d8dabed6f8772bdd5ca90fd86b2438566e8 176 160
 morceau d42aaeda98a0917d20def1b95b1d75d4797c66ee01988eb73b71de1cb73a32ec 409440 407427
 morceau 29e28aab171b1cf1ed08aaf2f189aa6118061d66fe0c458fc4374a2ee4bf141b 195328 190746
-morceau a4de458919f83d01b775d3835e9f59ca27e5545409ee3c7b3e372bbc4b3a3711 248160 241284
+morceau 28273c2be06a1236a03fb97089bd3fd1f145fbb9aec2af380ad5a551adddb27d 365712 355832
 morceau 3f7c814ad7da06a34202169e32d33b4c382b8309a0c33278959144e74caf905f 455488 444138
 morceau 19c0c7c8cf5dcedb9ddf6b71a6e9722765c8784b2d509dfeee114de013ac1e42 573584 566276
 morceau 051fb2418aababde83da3d511db90a7feedcf4eebcce2a57caada3c3de4b3025 176 162
@@ -611,11 +646,11 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau f668c675d4a1c79d057659db76310d132b8fae13c7204c48d90f243fa1971b97 98912 31626
-morceau ab1150f4a08bcb5f3015fa15b6c523122597738972d93c4432a2bce9459ad87d 405352 181636
-fichier fcd0f121ea78ad36459c651d5c215cd5ee56113070b99c1fa7fb84790cf96232 8830976 bloc.windows.template_release.x86_64.dll
-morceau 11fb9ac355b66aabe23d8714bd4e685e4e630acae8c962e2e039eec15442813b 8388608 3817391
-morceau 25ca9324bfa4120f31bbf84aa6bf513582c98a838d2d5df954cefc420105b4c6 442368 138687
+morceau b54e75c2c4aee37b1ddedd68c4d20da6c160de606acdb31fc9447387d75006de 110640 34516
+morceau a5ede5a38b513527bd9260d2f88e4f77c9f968ae071f6ace750cc024204f3cbf 446984 198805
+fichier 94efdbdbe3a168aa5ab9d725a8777fa18828cc5b5f3c1c7595ec8868a6a4c928 9357312 bloc.windows.template_release.x86_64.dll
+morceau f1645bc951b444ede8fba3a6e1482ad7f149314d9c760d1d9dedd988c77584a2 8388608 3910807
+morceau fca8344ff224ff4f3fef6e7e15703a7540c781db3631ffb6354fe653e150bdce 968704 297052
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -634,8 +669,8 @@ morceau 62dda657b5bbbc3efffd765c6f0b6ba40a5f2859ecb1978e3226881da96f525b 8388608
 morceau 41d0175f802386e40fcd91c8003aa91c9e05d4640878f10eed4d436d4280597b 8388608 1019475
 morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479 774138
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
-launcher 39eb8d48d86d61663833e6eca8296466056f42fa05019ddae567707f8d62e624 893952 Bloc-Assaut.exe
-morceau 39eb8d48d86d61663833e6eca8296466056f42fa05019ddae567707f8d62e624 893952 511558
+launcher 36048894ab8bfe5684029a4d4488cd6d4dd071bf12270db319b4435bb87b22f8 893952 Bloc-Assaut.exe
+morceau 36048894ab8bfe5684029a4d4488cd6d4dd071bf12270db319b4435bb87b22f8 893952 511582
 affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|32 contre 32 dans une vallée immense : cinq drapeaux, à pied, en 4x4 ou en hélicoptère.
 affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telepherique|NOUVELLE CARTE|Le Téléphérique|Une petite station sous la neige, pour le 5 contre 5 : la gare en hauteur, le chalet et le garage.
 affiche 82f9ce9424c102ae283e2a63d8728270e747fd9da98200e48eddddd1bf7b3e21 centre-ville|NOUVELLE CARTE|Le Centre-ville|Toute en blocs : une avenue et ses tramways, une banque, un supermarché, et toujours un passage pour contourner.
@@ -643,11 +678,41 @@ affiche 4bd298ae10e1c0323314cfe09a5f2c6f46ea9e9aa2cda220dca07313b8881601 mission
 affiche fb1e4a602dc91aafd5857390f96c9a588bb8e84b03b4fac1978c6648b4718747 caisse|||
 affiche 6fb45c89b9c368420a4a7c84f491e6893746bc7891fd6321ca5950901355fd98 treve-hiver|||
 vitrine f1995523c71819a7736501dd7387acf46081c612776b9c24b23af0b563db8c40 dragon-de-braise|SKIN MYTHIQUE|Dragon de braise|
+vitrine c26e8c0d38ee69fb47ffca915d77245b6f6e6b23da9a6f90ddac6f0d3b9973a1 pharaon|SKIN MYTHIQUE|Pharaon|
+vitrine ce67fad50408f7156ac717bb8c5aa4afbb8be033c876cfd53667972cb7ca9525 masque-d-oni|SKIN MYTHIQUE|Masque d'Oni|
+vitrine 1d5b14f5189888daf008bc9680a76ad4490c5acb568027a2adea9ac4b61b75bb borne-d-arcade|SKIN MYTHIQUE|Borne d'arcade|
 vitrine bd28d8a594f9ac7e7398f114805e21c1ca014bb9456a0a0e845ee8e4ec5825ad coeur-de-givre|SKIN MYTHIQUE|Cœur de givre|
 vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-tigre|SKIN LÉGENDAIRE|Requin tigre|
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 28 décembre 2026, 23 h 19
+- Grande bataille : les soldats se mettent à l'abri pour recharger et les véhicules ne restent plus plantés dans les bouchons. Quatre vrais niveaux de difficulté.
+- Une sauvegarde recopiée en lecture seule n'empêche plus le jeu de garder ta progression.
+- Grande bataille : la deuxième bataille d'affilée a le même coup d'envoi que la première.
+- Carrière, statistiques : une page pour tes véhicules de Grande bataille. Temps à bord, éliminations, engins détruits, distance, batailles gagnées et drapeaux pris.
+- Grande bataille : un court conseil, avec ta touche, la première fois que tu pilotes un hélicoptère, que tu prends un drapeau ou qu'un missile te vise. Il ne revient plus ensuite.
+- Grande bataille : des mitrailleuses fixes derrière des sacs, près des drapeaux. Prends-en une (E) : elles tirent vite et leur bouclier te couvre de face, mais elles chauffent, tournent peu et laissent ton dos à découvert. L'ennemi s'en sert aussi.
+- Grimper sur un rebord en longeant un mur : on n'entre plus de quelques millimètres dans le mur, et le geste part plus sûrement.
+- Sur Les Deux Rives, la porte nord du bunker du Radar est dégagée et les sacs de sable sont bien sur le toit, où ils arrêtent les tirs.
+- Aux abords de la grange de la Ferme et de la maison du Dépôt, les portes ne sont plus gênées par une benne ni par un hérisson.
+- Le Port : les passages étroits entre les caisses sont élargis et des abris coupent les lignes de tir trop longues.
+- Le Port : les drapeaux des bases reposent bien sur les murs et les lampes des hangars sont alignées sous les poutres.
+- Le Port : les toits des hangars arrêtent désormais les frappes aériennes et la caméra de mort.
+- Le Village : le kiosque central repose sur son socle jusqu'au sol et les auvents des bases ne traversent plus les murs.
+- Le Village : un mur coupe la grande ligne de tir devant le belvédère, dont le parapet empêche de grimper au bord de la falaise.
+- Le Village : le balcon et l'escalier des arcades retrouvent toute leur largeur.
+- Les armes tombées au sol n'apparaissent plus en double, restent à la bonne hauteur et ne disparaissent plus après un revoir.
+- La peinture des sites de bombe ne tache plus votre arme, vos mains ni la bombe.
+- Les annonces de série et d'aide au ramassage ne sont plus coupées ni superposées, même avec le grand texte.
+- La Prairie : les passages serrés autour de la grange et du milieu sont élargis, et la ligne de tir qui traversait tout le centre est coupée.
+- La Prairie : la fenêtre murée de la maison du sud donne maintenant sur l'allée ouverte, et la façade au milieu passe bien du côté rouge.
+- La Prairie : les poutres et lampes de la grange et des tunnels collent au plafond sans flotter.
+- L'Aérodrome : la voûte des hangars au loin et le haut de la porte nord du hangar sont complets, la vue derrière les baraques est coupée et le couloir le long de l'atelier est élargi.
+- Le Centre-ville : un mur déplacé dans la rue haute supprime un recoin étroit et protège la sortie des bases.
+- Tous les skins légendaires et mythiques sont redessinés, sur les dix-neuf armes : Phénix, Kraken, Masque d'Oni, Pharaon, Borne d'arcade, Faucheuse, Totem... L'arme entière est taillée dans son thème.
+- Trois nouveaux légendaires dans les caisses : Dragon écarlate (MR-16), Grand blanc (M1-S) et Squale rouge (Kar-98).
+
 ## 28 décembre 2026, 22 h 42
 - Les balles s'arrêtent sur ce que tu vois : plus de zones invisibles autour des camions, des tas de bois, des cheminées et des toits, sur toutes les cartes de match et en Grande bataille
 - Grande bataille : au moment de partir, la case « Arme » montre toutes les armes que tu as débloquées
