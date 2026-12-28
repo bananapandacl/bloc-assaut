@@ -1,4 +1,4 @@
-version 28 décembre 2026, 22 h 24
+version 28 décembre 2026, 22 h 42
 fichier 4b6817afb189279733621f81f9b3136ba1af91dd98ff49be5308b57a634e32ab 255767656 BlocAssaut.pck
 morceau b03c2a5cd372e399ef7244c88e37b154c76cb10559b815e5d3b132099616cb16 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -613,9 +613,9 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau f668c675d4a1c79d057659db76310d132b8fae13c7204c48d90f243fa1971b97 98912 31626
 morceau ab1150f4a08bcb5f3015fa15b6c523122597738972d93c4432a2bce9459ad87d 405352 181636
-fichier 1d263831aee74e2578f00507f60c4c206942d13c39c9194e97778fdf263ac863 9035776 bloc.windows.template_release.x86_64.dll
-morceau 5bf20af45b27f56e2f0b37d3a73237d1f1265d86547b5bb1b419daa0e29eae99 8388608 3867554
-morceau eda83b53a7127ee5eb4fc1df944f28f598363b0c7a3e36951f6bff954b09855c 647168 192471
+fichier fcd0f121ea78ad36459c651d5c215cd5ee56113070b99c1fa7fb84790cf96232 8830976 bloc.windows.template_release.x86_64.dll
+morceau 11fb9ac355b66aabe23d8714bd4e685e4e630acae8c962e2e039eec15442813b 8388608 3817391
+morceau 25ca9324bfa4120f31bbf84aa6bf513582c98a838d2d5df954cefc420105b4c6 442368 138687
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -636,7 +636,7 @@ morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
 launcher 39eb8d48d86d61663833e6eca8296466056f42fa05019ddae567707f8d62e624 893952 Bloc-Assaut.exe
 morceau 39eb8d48d86d61663833e6eca8296466056f42fa05019ddae567707f8d62e624 893952 511558
-affiche 30f028b8cc50c3bea9345838d5469d98d1e02ba4601eda9e25965cbb2f8adef1 grande-bataille|NOUVEAU MODE|Grande bataille|32 contre 32 dans une vallée immense : cinq drapeaux, à pied, en char, en hélicoptère ou en avion.
+affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|32 contre 32 dans une vallée immense : cinq drapeaux, à pied, en 4x4 ou en hélicoptère.
 affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telepherique|NOUVELLE CARTE|Le Téléphérique|Une petite station sous la neige, pour le 5 contre 5 : la gare en hauteur, le chalet et le garage.
 affiche 82f9ce9424c102ae283e2a63d8728270e747fd9da98200e48eddddd1bf7b3e21 centre-ville|NOUVELLE CARTE|Le Centre-ville|Toute en blocs : une avenue et ses tramways, une banque, un supermarché, et toujours un passage pour contourner.
 affiche 4bd298ae10e1c0323314cfe09a5f2c6f46ea9e9aa2cda220dca07313b8881601 mission|CAMPAGNE SOLO|Minuit chez Drummel|Tu es Cormoran, seul et sans bruit. Entre dans la villa, perce le coffre et repars en canot.
@@ -648,6 +648,10 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 28 décembre 2026, 22 h 42
+- Les balles s'arrêtent sur ce que tu vois : plus de zones invisibles autour des camions, des tas de bois, des cheminées et des toits, sur toutes les cartes de match et en Grande bataille
+- Grande bataille : au moment de partir, la case « Arme » montre toutes les armes que tu as débloquées
+
 ## 28 décembre 2026, 22 h 24
 - Grande bataille : plus de chars, d'avions de chasse ni d'antiaériens. Il reste les 4x4, les pick-up et les hélicoptères.
 
