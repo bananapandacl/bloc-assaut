@@ -1,4 +1,4 @@
-version 28 décembre 2026, 22 h 11
+version 28 décembre 2026, 22 h 24
 fichier 4b6817afb189279733621f81f9b3136ba1af91dd98ff49be5308b57a634e32ab 255767656 BlocAssaut.pck
 morceau b03c2a5cd372e399ef7244c88e37b154c76cb10559b815e5d3b132099616cb16 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -613,9 +613,9 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau f668c675d4a1c79d057659db76310d132b8fae13c7204c48d90f243fa1971b97 98912 31626
 morceau ab1150f4a08bcb5f3015fa15b6c523122597738972d93c4432a2bce9459ad87d 405352 181636
-fichier ee8705ab2b3c1ee437040e49be628e2e1c6674f18c4994130ecbf3ed1542011b 9036288 bloc.windows.template_release.x86_64.dll
-morceau 031129e289e8d70bb881eed98b1ef038a2a60a7e50652b6d209f71efa27bc823 8388608 3867384
-morceau c2fcbadd29fcea7b58e4d6d3cb860d814f90eab2eea342e87e819a32c4e13e4f 647680 192833
+fichier 1d263831aee74e2578f00507f60c4c206942d13c39c9194e97778fdf263ac863 9035776 bloc.windows.template_release.x86_64.dll
+morceau 5bf20af45b27f56e2f0b37d3a73237d1f1265d86547b5bb1b419daa0e29eae99 8388608 3867554
+morceau eda83b53a7127ee5eb4fc1df944f28f598363b0c7a3e36951f6bff954b09855c 647168 192471
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -648,6 +648,9 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 28 décembre 2026, 22 h 24
+- Grande bataille : plus de chars, d'avions de chasse ni d'antiaériens. Il reste les 4x4, les pick-up et les hélicoptères.
+
 ## 28 décembre 2026, 22 h 11
 - Dragon de braise (MK-4), Requin tigre (RM-87) et Cœur de givre (Drakov) sont redessinés : l'arme entière est taillée dans son thème, en grands pans, avec une seule lumière vive.
 
