@@ -1,6 +1,6 @@
-version 29 décembre 2026, 20 h 34
-fichier 645774bd4b5d4aeceefe66715842c3d23d430c184e5b3ea493d25860524286ba 222801656 BlocAssaut.pck
-morceau 7a8c5e968866eb5f2820ebe5a0ace681439c92e10947dd0df104fcc8c341fa82 112 45
+version 29 décembre 2026, 21 h 12
+fichier 77c14e72ed7de1b3122012e615c768973e01cf1b70c15b14b8b5f7483d7d2d57 222832632 BlocAssaut.pck
+morceau 4ff2856ed10e40909324d4614f9c0cc48f12d8f4b0269bf24b710d1671684e59 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
 morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
 morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
@@ -305,7 +305,7 @@ morceau 804d517c055b9b7b9aeb7e494dafb32b95282deea1d2459d8286fb4fec0625f5 699120 
 morceau 136e0830a64419cbeedaba693080c4581b90344bdb7d9cadd20801edba546c8a 256 212
 morceau b572cbe84ec567d0324b8cc6944a3d1d6bb74401ace9dbb41d85713197e394ab 1398192 1130156
 morceau 3d2253fd6cd1b6834b4ea26b967c6ac594732e20b970c690ca34be9bedb71f0d 201344 193352
-morceau 4162f247cf611969edba5a483a9f44e300b4da892e8088763108e9359b873981 567200 552255
+morceau 6900dd236e0c86a18af4c2b65941258a612d2da60256174d0224509f33a17076 598176 583934
 morceau 0738bee8cf22dc7f11bfecad6cd76e0c8fa6fd50470de88f89173e668c973234 176704 171545
 morceau a8949ba42dbe3b58484171a1cadfbc65600d7a4e88e3fc98b54b13dc02c09297 533584 519428
 morceau 0f94f1a7577523c76cb78ba41745f4dde0bc9d093e306ed29cb532e135f5aac8 243296 238423
@@ -639,10 +639,10 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau b316a5e9ee030ae86d1bab78e5507f535b14103e5f833ac628109cd37875be7d 129312 39359
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau dd76b704d818f3a3476c8e20e201da57bd0a1256a089a0cadab20fdac4488bce 520648 230005
-fichier 345a9730504070c205d984fc4c0f3274932074f0ecce715c3dea99d11c4ddefb 12121088 bloc.windows.template_release.x86_64.dll
-morceau 080c7412c512c4227c96715a6b3105cae772f380f2832cb3d553cccd26f8ffd5 8388608 4229328
-morceau bbff735b975370f84aa21fe480677e9029c174ad047e2ae14d299ba8d8019641 3732480 1271604
+morceau 0cc8912c04755efb7912fe12901a4045210eafe1617ff396b1224b7d52f5ef84 520648 229984
+fichier 1205b8cd733227e062ef47a649b65cdf5cb2c41a17ddf3e565d61241c6c38970 12260864 bloc.windows.template_release.x86_64.dll
+morceau e4a5786f2a5d12ebef7d071d99801c5c8c480cd59a6c58c64af5f32c040a2163 8388608 4225843
+morceau 1bc30a607a9fbb404fcda472b88ad9619a84eeab806d84e93d40a5b21973ba91 3872256 1341304
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -684,6 +684,12 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 21 h 12
+### Armes
+- Tes mains ont de vrais doigts : ils serrent la poignée, le chargeur, la culasse et chaque cartouche. Couteau, grenades, mine et stim sont tenus à pleine main, et partent sans à-coup.
+- Breloques : 24 petits objets à pendre à ton arme, qui se balancent quand tu bouges. À acheter en or à l'armurerie, une fois pour toutes tes armes. Le Compteur affiche tes éliminations avec l'arme.
+### Menus
+- Boutique et caisses plus lisibles : l'arme en grand, le nom du skin et le prix bien visibles. À l'ouverture, chaque carte prend la couleur de sa rareté. Entrée ramène à la boutique.
 ## 29 décembre 2026, 20 h 34
 ### Grande bataille
 - Elle s'ouvre plus vite, avec un vrai sol de forêt sous les arbres.
@@ -1564,31 +1570,3 @@ nouveautes
 - Séries d'éliminations en match à mort et en domination : huit bonus, trois à choisir avant le match (bouton BONUS DE SÉRIE, dans le choix de la partie), à lancer avec les touches 3 à 6.
 - On voit tomber les bombes et les obus, et un appareil touché fume avant de s'écraser.
 - Tu préfères sans ? Un réglage coupe tout.
-## 28 décembre 2026, 13 h 55
-### Cartes
-- Nouvelle carte, La Station : petite et nerveuse (50 x 36 m), pour le 5 contre 5, en match à mort et en domination. Une station-service abandonnée : les pompes sur une dalle surélevée, la boutique et son toit, l'atelier et sa mezzanine, et un passage de chaque côté pour contourner.
-- De vrais ciels sur La Prairie, La Carrière, Le Port, Le Village et L'Aérodrome, et un soleil plus franc avec de vraies ombres.
-### Armes
-- Pendant les premiers matchs d'un nouveau joueur, un conseil court au bon moment (grenade, couteau, glissade, s'accroupir, pièces d'arme), une seule fois chacun. Se coupe dans RÉGLAGES, COMMANDES.
-- Barils percés qui fuient, sacs de sable qui se vident, caisses secouées par les balles et les explosions.
-- La balle qui élimine un ennemi se voit davantage.
-- Les soldats se voient mieux à l'ombre, et le ciel se reflète sur les armes.
-- Les morts sont plus vraies : un corps tombe de la caisse ou du toit au lieu de rester en l'air, et une grenade le projette du bon côté.
-- Les balles touchent la tête et les jambes exactement là où tu les vois.
-- La dernière élimination rejouée respecte le silencieux et le cache-flamme : plus de traînées ni de flammes en trop.
-- Le mousquet ne laisse plus tomber de douille.
-### Bots
-- Les bots au sniper, au Kar98k et au mousquet attendent de t'avoir dans leur viseur avant de tirer : ils sont devenus dangereux.
-- Quand les équipes changent de côté, les bots te cherchent enfin du bon côté.
-- Nouveau mode, Destruction : 5 contre 5 avec une bombe et deux sites, A et B. Une seule vie par manche, la première équipe à 4 manches gagne, et on échange les camps toutes les 3 manches. Maintiens F pour poser la bombe ou la désamorcer ; mort, tu suis un équipier.
-### Sons
-- Les vitres se fêlent puis éclatent, avec de vrais sons de verre.
-- Plus de petit arrêt en plein combat quand un bruit de la carte se fait entendre pour la première fois.
-### Menus
-- Quatre niveaux de qualité (Légère, Moyenne, Normale, Haute), chacun expliqué dans RÉGLAGES, page IMAGE.
-- Réglages, page IMAGE : finesse de l'image, ombres, lissage des bords, coins sombres et halo se choisissent un par un, en plus du niveau de qualité.
-### Fluidité
-- Un compteur détaillé : images par seconde, moyenne de la partie, moments les plus lents, et ce qui freine entre la carte graphique et le processeur.
-### En jeu
-- Tes sauvegardes résistent mieux : un disque plein ne les vide plus, et un fichier abîmé est récupéré ligne par ligne.
-- Touché, l'écran rougit du côté du tireur ; les couleurs s'éteignent quand la vie est basse.
