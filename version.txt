@@ -1,4 +1,4 @@
-version 29 décembre 2026, 8 h 04
+version 29 décembre 2026, 8 h 13
 fichier 28032126f480de8bbceb5760b6266a4d1489cf102065abfac870c8106e9dfec3 272907448 BlocAssaut.pck
 morceau 49007d140a67a387bce12fd190746152d744044df7af094b050950c8da81c533 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -663,9 +663,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 4a67b76f453f00d6538c823bbad81737438e00d3e1cde0dc6ecf3719312aa776 111936 34674
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 642c753d2b7d1afbabff48616df219fec79da4cd0c95534781a9cc250a9d6058 455704 202647
-fichier 01676a963fb9f142f62be48e28ac054d623fc714b4c43fa7622d8aaf9bc77306 9890304 bloc.windows.template_release.x86_64.dll
-morceau f7d23bd1526f5302660eb8b1dedf163b20fc769e0649e80ab890aa6951dad372 4730293 2364124
-morceau 32f8384c781912a93b1109e29d54e2add654aee42297ab2a6f4c8ff8b1c8282a 5160011 2074925
+fichier 81d4901a6321bd89380381af137880692e67a890858e3f496046d7e958e3a801 9898496 bloc.windows.template_release.x86_64.dll
+morceau eb3e2089e125087a73ed390378063498e13af701e6c4093ed2cb22c0c9519357 8388608 3980608
+morceau 9157bfcb00973aa5ba24451bd2c0c1cda073a8d0974df1be6d6efd171a59ada6 1509888 462767
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -701,6 +701,9 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 8 h 13
+- Quitter une partie ne fait plus rien perdre : tu gardes toute l'expérience gagnée, plus la prime de fin selon la part jouée, et un défi réussi est payé tout de suite. La pause affiche ce que tu as déjà gagné.
+
 ## 29 décembre 2026, 8 h 04
 - Les drones de reconnaissance ont enfin le bruit d'un gros drone militaire : un vrai drone de surveillance à hélice, enregistré en vol.
 
@@ -1004,26 +1007,4 @@ nouveautes
 - Nouvelle campagne en solo : tu es Cormoran, un agent secret, sans équipier. Première mission, « Minuit chez Drummel » : entre de nuit dans une villa au bord d'un lac, coupe le courant, perce le coffre et repars en canot.
 - Deux gadgets : une montre qui montre les gardes à travers les murs, et un briquet qui sonne pour les attirer. Attention aux caméras et aux corps laissés en plein passage.
 - Arbres, buissons, herbe, lierre et rochers refaits en blocs sur toutes les cartes, dans les mêmes tons ternes.
-
-## 28 décembre 2026, 13 h 55
-- Les bots au sniper, au Kar98k et au mousquet attendent de t'avoir dans leur viseur avant de tirer : ils sont devenus dangereux.
-- Quand les équipes changent de côté, les bots te cherchent enfin du bon côté.
-- Pendant les premiers matchs d'un nouveau joueur, un conseil court au bon moment (grenade, couteau, glissade, s'accroupir, pièces d'arme), une seule fois chacun. Se coupe dans RÉGLAGES, COMMANDES.
-- Tes sauvegardes résistent mieux : un disque plein ne les vide plus, et un fichier abîmé est récupéré ligne par ligne.
-- Les vitres se fêlent puis éclatent, avec de vrais sons de verre.
-- Barils percés qui fuient, sacs de sable qui se vident, caisses secouées par les balles et les explosions.
-- Touché, l'écran rougit du côté du tireur ; les couleurs s'éteignent quand la vie est basse.
-- La balle qui élimine un ennemi se voit davantage.
-- Nouveau mode, Destruction : 5 contre 5 avec une bombe et deux sites, A et B. Une seule vie par manche, la première équipe à 4 manches gagne, et on échange les camps toutes les 3 manches. Maintiens F pour poser la bombe ou la désamorcer ; mort, tu suis un équipier.
-- Quatre niveaux de qualité (Légère, Moyenne, Normale, Haute), chacun expliqué dans RÉGLAGES, page IMAGE.
-- Un compteur détaillé : images par seconde, moyenne de la partie, moments les plus lents, et ce qui freine entre la carte graphique et le processeur.
-- Plus de petit arrêt en plein combat quand un bruit de la carte se fait entendre pour la première fois.
-- Nouvelle carte, La Station : petite et nerveuse (50 x 36 m), pour le 5 contre 5, en match à mort et en domination. Une station-service abandonnée : les pompes sur une dalle surélevée, la boutique et son toit, l'atelier et sa mezzanine, et un passage de chaque côté pour contourner.
-- De vrais ciels sur La Prairie, La Carrière, Le Port, Le Village et L'Aérodrome, et un soleil plus franc avec de vraies ombres.
-- Les soldats se voient mieux à l'ombre, et le ciel se reflète sur les armes.
-- Les morts sont plus vraies : un corps tombe de la caisse ou du toit au lieu de rester en l'air, et une grenade le projette du bon côté.
-- Les balles touchent la tête et les jambes exactement là où tu les vois.
-- Réglages, page IMAGE : finesse de l'image, ombres, lissage des bords, coins sombres et halo se choisissent un par un, en plus du niveau de qualité.
-- La dernière élimination rejouée respecte le silencieux et le cache-flamme : plus de traînées ni de flammes en trop.
-- Le mousquet ne laisse plus tomber de douille.
 
