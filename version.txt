@@ -1,6 +1,6 @@
-version 29 décembre 2026, 23 h 26
-fichier 305654a289e4994b60d51ddb96fe99f610d53c1798c4e4ec35d36e0f208daf7f 222827904 BlocAssaut.pck
-morceau 14ceb5eef34046803a3987a858cb71a6f54978cfa7a32a820ca99884f3e4c506 112 45
+version 29 décembre 2026, 23 h 54
+fichier b2b085fb7a09fbe427e49b4225305e572180f61918b518eb75486edd3dc37691 223122356 BlocAssaut.pck
+morceau 2690451564a9115907d6979efaa0efcc433df0e4fa1ae81a9b7af71349809e34 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
 morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
 morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
@@ -486,7 +486,9 @@ morceau 7e04428db8ed69bde2d197ed6925e2bb878c7070f1b2bd5da2cdb541926ade83 242416 
 morceau f9cebdbeb67ee32c6b2a114f3a5470d84ad17826ba09431c39324835c35e196a 314624 314578
 morceau 09ee2dd46b5523d2865a56ec8e46c7444d1695f55dc49627515c6af04a6a0ff0 208 180
 morceau 43763aab41c56a8c98ac5604dec4a6b8570fd0cd397adb154efd9e703d055ebf 508640 506489
-morceau 85e8ca7e53e420490e665007d9aea94a04a82ca2e1efb3bc0aef0613e0a35358 173088 169386
+morceau 1bb7f4c89e3712cdb7db11ab8fe07ee5f7560e081511893af05913223c127aba 208 180
+morceau 884d77ded91f36b23482b202695c2af757068cfa95ce0904c1e632296b57aaf8 294016 293485
+morceau ae3c7b18c6de76cdc789f32ea5f6d7e74d5684e1da3af631a82cc389c2501bb9 173088 169388
 morceau 0dcfe1a1a6344a02457d33089238ca6147b69ed0c865e158d892c64fec35b4c4 33712 33536
 morceau 39ff47b37352926f2819a9c7c8d02a0062011c93c53fb951de4f5990003e61ac 584528 581906
 morceau 99ca1d31eee670b3072cb6da9ddd56cf29544eff76bbb6f24e2c6e427e32fb4c 208 183
@@ -640,12 +642,12 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau 4b4482469f33557c7efb7e08e7798f6d318e65d78861032ca9c17af1e0dcdf06 129408 39381
+morceau 100e32633acb2e64b270913411ff11fedebd7a912f5b898655829ff414ae8b18 129456 39395
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau ad9d9739ef6c38411dd179f8cf98e90f30be90904ddc2c7ce4f7fb72a048a851 521024 230193
-fichier 1851ebd8be0b2baec913b70f4506e39375f5335ffd8732bf538b5119a01f8e12 12369920 bloc.windows.template_release.x86_64.dll
-morceau 87764d37ba519126962d5450c2bd43691071b28f9ffe41470838df2b580e527f 5013317 2528257
-morceau 9020d9dbbede5a160025cd529d42b12cc16f803a54fd13974b6e93d6717fe19e 7356603 3096090
+morceau 838a8f6dae3f2f22de0fc73f6737dcd8f027f5b0b8af6e6a27a284d0065a73d7 521204 230280
+fichier 7b0685244c4da649c79bf1dec985472b6e14b9a7c9997355b4962bbe70fa1aeb 12375552 bloc.windows.template_release.x86_64.dll
+morceau e6e845daa65cbe6dab5d44e4423e7e8436523a3b87cad1ae78c490ff94c919be 8388608 4234378
+morceau 3fddfbb2d27feb7b2efc668addb5877240d7a4f56fda4ea76d6a2274511fc0b0 3986944 1390799
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -687,6 +689,13 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 23 h 54
+### Cartes
+- Lumière des dix cartes de match : à l'ombre, les caisses, les camions et les hangars ne virent plus au noir. La Scierie a son propre ciel de matin brumeux.
+### Grande bataille
+- À bord d'un véhicule, les touches se lisent mieux, et les passagers regardent vers la porte.
+### Armes
+- Objets fragiles : les tirs à bout portant ou de biais cassent bien les vitres, lampes, bouteilles et tuiles, et une explosion collée aussi.
 ## 29 décembre 2026, 23 h 26
 ### Grande bataille
 - Choisis l'équipier que tu rejoins, même dans son véhicule ou en hélicoptère.
@@ -1421,31 +1430,3 @@ nouveautes
 - Domination : les bots se battent de nouveau sans quitter leur zone.
 ### Menus
 - À l'armurerie, le mur montre bien la grenade, la mine ou le stim que tu choisis.
-## 28 décembre 2026, 18 h 34
-### Cartes
-- **Nouvelle carte, Le Téléphérique** : une petite station sous la neige pour le 5 contre 5, avec sa gare, son chalet et son garage.
-- Choisir sa partie, sa carte et ses règles se fait comme à l'armurerie : une seule rangée en bas de l'écran.
-- La Carrière, La Gare et Le Centre-ville : de nouveaux abris coupent les longues lignes de tir, et les passages trop étroits sont élargis.
-- L'Aérodrome : les hangars et la queue du cargo arrêtent les balles, et les bases sont mieux protégées.
-### Grande bataille
-- L'hélicoptère et l'avion se taisent pendant la pause, et un missile guidé rend la vue dès que la partie se termine.
-### Menus
-- **Événements** : la Trêve d'hiver est ouverte jusqu'au 5 janvier, avec trois défis, une caisse spéciale pour chacun et un skin légendaire si tu réussis les trois.
-- **Boutique** : un skin en promotion chaque semaine, quatre autres chaque jour, un cadeau par jour, et les caisses au même endroit. Tout se paie avec l'or gagné en jouant.
-- Carrière plus claire, avec une page pour tes trente derniers matchs et un classement chaque semaine.
-- Un insigne militaire par prestige, qui gagne un galon tous les dix niveaux et se voit dans le tableau des scores.
-### Bots
-- **Franchir un rebord** : saute vers un muret, une caisse ou un quai et ton personnage passe par-dessus. Les bots le font aussi.
-- **Signaler** : avec T ou un clic sur la molette, montre à ton équipe l'ennemi ou l'endroit que tu vises. Parfois, un équipier t'en montre un que tu n'as pas vu.
-- Tu réapparais plus souvent à couvert près de tes équipiers, face à une sortie à l'abri des tirs.
-### Armes
-- Les fusils à pompe tuent plus vite de près, les autres armes un peu moins vite. Plus de recul au VS-9, à la Stan Mk2, à la Winster 94, au M1-S et au Viper 44, trop faciles à tenir.
-- Les balles ne font plus le même bruit selon ce qu'elles touchent, et chaque lieu a son écho.
-- Une grenade ou une mine ne se chevauche plus avec une recharge, un changement d'arme ou un coup de couteau.
-### Fluidité
-- Une fumigène qui éclate ne fait plus accrocher le jeu, et les soldats lointains demandent moins de travail à la carte graphique.
-### Fin de match
-- En fin de match, tu sais combien de secondes il reste si tu ne reviens plus, et la dernière scène garde sa vitesse.
-### En jeu
-- Touches : « Remettre d'origine » ne change plus que les touches du mode affiché.
-- Quitter un match avant la première élimination, juste après un autre, ne peut plus fermer le jeu.
