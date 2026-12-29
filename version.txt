@@ -1,6 +1,6 @@
-version 29 décembre 2026, 16 h 45
-fichier 8018d54f8754c8765c5cbb160cad8308ef76adc467478df9c5a437d88b79d693 219307604 BlocAssaut.pck
-morceau 0830a5082c12c506fc44cb689e2be49a4c2aac5b7a7358b73ee9905f15c2b872 112 45
+version 29 décembre 2026, 17 h 30
+fichier 3b5bfe2f3a3f3525ee2822aeeea964b29fe195c684aa93060693210126c0c6ee 220877044 BlocAssaut.pck
+morceau 2781ec0a58d53f8c2de0fe5bbbdd162ccdd2aa8beb625faa11199ab3b7ab3306 112 45
 morceau f9888c6795dff815c3bc60c63769a11630dae43cee0c01cc0d64512e08531cde 336592 322512
 morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
 morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
@@ -39,7 +39,7 @@ morceau 2fd27057e08abda76529e51347e8dfd845362bdb319b91657682e2e56fbee987 224896 
 morceau bd15c06b6a27bad74524f203cdb089950114bfdfffb88ce4569f0aaa9014211f 274624 273435
 morceau d7e4e612c71d5bcce3167f7f27c29941f5ca54656761a975398d8ea7bf7fd7db 138720 136699
 morceau 92b85d3dea1807cc412e6b9a6b6bab030904ac81cee01fdd3d22d447c5f40636 246448 240599
-morceau cb8b60b48a481f960418bef6fffd4450d03260df0519fef6d85094012e3c7532 148976 146127
+morceau 9e651bfa4cf38bf57ede74246fe5686fe11ef6adc74ef9987cf53f40e7b03d30 149792 146981
 morceau 5d069ca9c298ff097308bf90423418616d7a7c7d836ecb865c80ce6372889237 103984 103195
 morceau a93652d32417ffed60031b40f2cd4bb42f67a10020b738f55860f77496e0984e 287184 285768
 morceau 6cd3a8fd040ae132beaffbc419660605d93eb270117362ee85139db8d756448d 189552 188918
@@ -49,8 +49,7 @@ morceau 1f1801bf6f0da4d9ff7570af8c5f89129f6cc3c08595dfb78f0a98257d388c31 367760 
 morceau bee499a354690381e805357d38426eb85eb2fbf0cb787b8fb7b4b9a6c95dd2b7 212320 206123
 morceau 7cb4ed7e72f2dbbc6788fb795b3dbb613e05461ce5db7ccdf85a3e84a0ee43ae 391792 389969
 morceau 61f6885e4dce6306377f61a80fd0073d70f5cd5fa7d8da41521edf8dad95a99f 95584 94889
-morceau 9352c843b94acfe4886b5707575223c629e3309820b64098d131c7360a06d2e5 301968 297882
-morceau 47755d845c4e614429e13d5bce69af5d762491e41b5c998f2ab14349bf31246b 337392 334830
+morceau 733d68c669164d195ef4af1dfcb0ba7b9ae6cf0beea6ab7dd6c6aed6ea2ce4fd 645280 638554
 morceau d2de90a9079737d0f5d410dae6c26f8fa61e0fbbe85f9ed6fd11cc5a2f01b3b8 121296 120377
 morceau 032fe628930a971978a7b05c873110224e9baf54cc7c4c50b1a3f863e8da65ed 192 167
 morceau 8e2b808d603a08307e97631f0ef8b06107618225b2cf04204434f7feb0126bcf 268864 268114
@@ -66,8 +65,7 @@ morceau c6065d4b0c141501d6988cf32edf84b237cd390c284a851aa47e273a1a82d787 41296 4
 morceau 1c03abf01bc8dbc420a8ab9138eb75b69d566ed381922c7d3e2a17105145b38c 81424 80563
 morceau 6d1cc67a42c72baedf443b7a849f14bcceb79c4c41c6c0bcded521a51a584856 355808 351669
 morceau db8909122b5cb8998fe690ffac5e6f3dbac6eb4424d1c914313dc7098aa7a186 63856 62315
-morceau 02cf857810ea1ddaae91737f6ba8d1ce0e09235a2dd0be43ae376763e047e709 120432 119761
-morceau 8e98676eeab9c455bb1eea8e9f2ec0dc43530081101e0e64c658837e9b85b0ba 107376 105522
+morceau 6a64503a0044dca2d6c1ea0df74361549f833504ef4131a82387055c231daa34 227536 225015
 morceau 1d75489510f0f25a95994494d9efd32a85f4272b008fb9169052deafada7cf3e 176 161
 morceau 511205fb4e7063968a915e09a34932e2abb99fd9c6f32299a279566d22b8e850 1330032 1316922
 morceau 98e6f924beaa2107ccc0ccf8d3d1212f139baeda512abfd7e1bf791a9caaa1b4 56784 56165
@@ -78,16 +76,16 @@ morceau 0becc535230a7db6a8994f812a47cbcbbf0f9636c270636e99172d6ce52b3d06 216416 
 morceau 61b8364b3011cd87182becd707fc810bceb2b923253a6fe861151f662758beef 174560 171153
 morceau 5b9995738320fbbcb8432767c50751afcfde0bc13e76c414a5d53d614b831ed7 102208 101508
 morceau e424cbb9d424d6de50cc116eeb93295a5f7c10b64ed86bda204d332ae9ca9c04 3472 3493
-morceau a2ee90da41cb8be3868dae168de9475ef97ca1d470f143c0a16f6c32c1f47685 341456 336590
+morceau e1105471dd635bf3c83edeb88107d51171c6d107759ad7712dbb934c9b8acff6 343504 338650
 morceau b67979745f26e125f8b74e7f444bdf3e9f10f49e2e2a123a12cf5dee6b0c6990 59696 58627
-morceau 44a40d18f8eac24c704a11a70c570011cd3f4e2ddba1dff38d7631508f02a921 323200 317982
+morceau 83f063af46ddf6ab08437b33a5a0a80698ec42930d424b47e006ed7c7f4c63a0 324576 319409
 morceau 45e18430b5792139127cce0b72e0f5d05c4a34a7939bb6199b3062aada126839 192 167
 morceau 4f9826f77f434648ba859fc92c001a4fa4b30aab7ab0a74ab20b533e8c1bcb1a 937248 937432
 morceau b0af9cd3d892d74f20540effe2bf8bea83d14be30a0d778cb2fbff3e32d204e8 210384 210366
 morceau 41eb18c03865473089d667e89f35590f6899c4b062eede0a309f76d39a8a419e 259136 258601
-morceau 70063ce8c914beebffc39bfd3316a017529f5d7d869c637a7346783c29e780c4 419264 416200
+morceau b85dcd8d01abee6898519b2ab9884a2306b0f30a0d140704bcdeea0c526e633c 419488 416417
 morceau 05147a037066c39de75153b044d8d9a8a2d9aa54d909b930838f11e99ea5be7c 125936 124740
-morceau cc9bb1923b83f0245c09a5909f7e5ce3e0799684779698718339241abd813f76 421008 416024
+morceau fbee7559afcfb2ee296a9205883737ee06bb94aac76c517c2e7fa5da2917cf98 424704 419765
 morceau e5645455425f37f62177cbc95f14fbce68bbba6ef98268ec63da6e9ad8f1c1dc 99344 98539
 morceau 84e1cafcbb1d7ee42e651f22a9a1e10da678383e9efa9a22ddf2bfd91facfbba 73728 73003
 morceau dd99733e560d02f3912c29521643f50eb0ff7a25e5d9f0ee666d573fd77192a7 62496 62145
@@ -95,7 +93,7 @@ morceau 860f0b31b2de5511167214f840c01a0457d42f1f980ec9f9cfdeeaf40215cbcc 78624 7
 morceau bfbb312c8800bdca3038d6f192224c5dd5b04d72d7152f2016b22fb2afab7d41 95776 94370
 morceau 63965e7e64c410f820098cf89c5b4bc07b705e830c6fd6ef64f53dbdf59695c6 130320 129498
 morceau 2c09bcb29e1e71eacf780f3107d6f2f0c279f2acdc82d2ef7bbec98ea40ac46a 109504 108799
-morceau 172a30379a7efad033b01fcc405b037e3e855f9b159ebfdd37f730ebc46ab090 399952 395784
+morceau f191254a922d817d13bacffe027985144cca1817de7ab05e858aac2ef86510b7 401072 396880
 morceau dc430d7c6c517dcb0d3d5a9bbe4824bae9f90b20828ed1f56318b08642343637 243600 242787
 morceau 95ed36094ab2bf6ed8a193ac276f99ef44d748fb9d37c34c106cec05be65970f 90528 90015
 morceau 502b1fc19c7036208dca48600db838b8c137d0f909fc2b2752e1c634db52bda6 419536 416749
@@ -182,36 +180,43 @@ morceau 11f3ab3bbb3a9b953fc795920c37813bad080107d428bd4e5beb64bdced41cf1 119120 
 morceau 68c5b3c6e70a7d58426677bea5e11462f6064643a1e25208dad77c78a517ff65 219296 157978
 morceau cae0e572dc7604bb90d6533dd639aa3b80d9dd0ac4d6b8aa07abac8ce4871aee 349616 128382
 morceau 9ce28c5c034696e03463ab2889b8ae5eec4ea95277200d95da514061dcacc8d4 44896 44067
-morceau e6e17b318740ea0e7a42454ea050d466fcc51e2e794892eca6c241b162cc99a3 1092288 1068055
-morceau 95bdcf75db3aa45fbbe4905999db8c5a4becdf120f7b202dafec7fa5103b0a71 179296 170376
+morceau 229db2daabb64c2e75604f50c9346445aca028cfecc77ff7a1e62b7c44f60d17 811952 797286
+morceau c789c477fb0dae94786eafca611f3d704ef985946f2ce71e5a29669a50c27842 289072 279920
+morceau 1e4d372b1d1e6e327de64373e7ae4eca28824e3d6405b5af084c12231bb3180f 179744 170829
 morceau 5911e2f04b430b4ac3499609c75c6acf8c25c41ebdffb3b8a78888b0cd936f72 306496 297850
 morceau daef7d0271cb23673c7491d882388cfab76c471b2b68da782b3d8a9aed03fbcc 273792 262944
 morceau 4578ff5011924e32120134ce36747e9340ade578e156a81b5c7aa664144c97e9 72688 71121
 morceau 2cb0d48a279bf16eaed1e0e46f4407f10339bf58b363e14b487d834d0066a459 141568 134567
-morceau 2cedd97a8bfeb718d1018710d057386dcb3c905c0c1570b5e750d68affefcd51 270304 261545
-morceau 2cbad7b80d268d1ae817104aa273249166c91167deaf528c70f235775fa6debe 98000 93876
-morceau 644bc4f12352a0182972ca3062ba940b39eb464ed08898ad8af5f6b65a29cd93 51824 50328
-morceau 7d98db8e9d81161accb446731d667a17244a2fab015c3a88a03ba82815a6eafa 230368 223417
-morceau a3d9c478e464793ee101b60ca7a25fcb09c7645fd51ee22726a55c2a46c5e2d4 199584 193004
+morceau 023cdc5ef715285d63a9affd25fcb09b6d38d1d610c7a5573d0b23c704c5d882 427152 412727
+morceau 631afc1b457c1a8689390e53e5329fb391f0192f5f07f073e4b6007c49212c1f 225296 220074
+morceau 5e499d90ea9b278b2533d051eabf51e768b14737603f3fd4c69832d270226d82 200224 194779
 morceau 38404114697d8e5a73482e5a6ff9b3eb5fb9aeec7341a40286570d3075366a46 192016 187389
-morceau 168becf356dd41cad011dd99fecb6ae6aa23f8a7795882c66e2d04d66ce74fc0 274816 266950
-morceau fa00b585d14ca38f1203be80a03887c2d138293a37a52be8e750c589bd2cb51e 1044960 1018384
-morceau fe070ef74a85eaa4f96d4abd29d64f3c79a0f7bcf9413dfe00296b1e50aa6c9c 223680 220070
-morceau f170277881952440a6751939bf1a6ecea772a0cc9f4d95296da7abb207da49bc 542912 525441
-morceau 563ea2373b860d5eb7215c037dd5ef753a8e11356a4af070a533ec2b2b192535 359696 355320
+morceau 1b91f83885b8da6b1fc3f078b3effe2094aa470a4ef4f6fe09f68e7f8f3e7d5d 837360 818518
+morceau b33f84203a2110354f69c813611968c1e9fcf48c42a5ce108c9cc8ca729c9e7a 281776 271915
+morceau e1b28af0073d9be020a8c04522d4b49ee041fe68852b836e57733e1454c46b35 266768 260035
+morceau 2bbcd8852513c8da6af806db8291591bad3d5ef6261f92ccf5a04ae6a97181eb 223696 220075
+morceau 97f8669acf7577a3bc24499c2938c485a41c7eaae2f49c2f838c8ec483e66082 129008 124668
+morceau f93e5a431641b0b7c9c806ff7a4b97b445a0cb9318cb704d23072a6c70df2371 216784 210227
+morceau 5b639e1abfe8736f084d2ffcda2c240d0456ed2665e6492cff4aac55c322b7bb 351552 341078
+morceau 6bbb8fd39ae755360d8ce01b0948c938c7f4206d93e6f9495aefdc3b0678c0e1 360224 355939
 morceau 59b454267291fc726ff9d9c79926d452557feb63b8333a5e5c6fe8ef719f9dd6 69264 67233
-morceau 6d4507e07d65c69215b9a677786f30d7b9b31ec81cf914a70bdac995eeacd5d9 389600 377115
-morceau 0548f8477b355080e570a520da14710c14df03518a965aa9da4cad121ff6a5c2 429360 416202
-morceau a7bce4851c25a76383edb6d9c168ce4c298fd94166686db9df2bc759b23af801 97824 94664
-morceau 588b4f074d9b1e3ca30c070c68972e0a9264191ceb6fd2891c4873118d4b7849 299376 291561
-morceau cb35aa85011852a60505bcc91d97d515ddf811426c8cc9f0b64f65de36dbd027 156272 151475
-morceau b2e57f37fbb6eff844d6ab76b33802bed9973c703f345fdd8411ca2761a8946f 374592 365753
-morceau 058ab547abc1c07354908e55a66f287b2e5774286a815eb7c6678db7bf5151fe 444928 433840
+morceau 2282a2eb331d7928becb5568acd8fa88e8e6fef937542e45ec0ab3f78c12d2fe 394848 383907
+morceau 2ffce976220ff938c471a17c47502b891939b07a32db8aa462e9d511dad80db9 113392 108940
+morceau e2ea4ac45ba6b47434c356f78fe91683aaa28735e2b525a54571172a0f0f8c96 320208 311856
+morceau 88c30763d6b0f1c47c4c16ec841ce457a91ab504d30407a4527652b2d887d373 9120 8593
+morceau 8effc17e1303ef0cf0b05e348b342a998771f7a1c9fc7ef510d649257f2773ba 340096 331333
+morceau 52b91ab729438257df9436920c155ea67e577e383f2f3f8d0616e0e1d99cba71 298432 291220
+morceau 5980f7198f9fcb4380670ef20424fad0984eb4fec74c3fce8ae1e6e782bb464a 395312 384653
+morceau 6315022aab8dafb626943bf374c4efd7d0c1a5666f02666f759ab3fc7e71c232 151904 147969
+morceau e4f33162afef97ff7cbf87b283591360fcfaf03b430fa5787e91f698d2993b79 135840 133693
+morceau 6839c5375d1e57997dcc724bf0ebe6cee1c8fca0999415ebac3d5c2eb52ad1ae 163296 159512
+morceau f4297b77643a6740d9e3a52b5463c0fa58254dc4329238a9fb78c18dde7fc6f0 149504 144965
 morceau b82566d2d4c785dcc8bc2e2e9bf7cc9ce6fd46e0424b70bc0f7992e5eaf4ee1a 6640 6376
-morceau 82af5e43cfbeb878e757133087123551c89b2c79001238a30688c73a5c839524 83392 80903
-morceau 0c704b23f00fac1b98ccaed79d93da76f6e5ccbfd77fd51713077d41193b200a 913264 886269
-morceau a77f822d68c1024eb2041b8b7c1f5d35bbff9a538349b490c6db92c075a94408 463424 444985
-morceau 6a98b54c61ba0159873ade5407c9586220956bd838d5a5e41542a2f5429c71a1 460960 449606
+morceau 4508013a830c52e738279b44e8df1c3e0bbaaa4759abe71bb1e9ae88eb316bfc 858944 835189
+morceau 7c55caa5668426cb199ffaeeaeb57cfaa293f873878cccc6a236d8aec11840e0 655328 630410
+morceau 74789e2bf8d0bb8468777144b577ab6152577e333002894c6edd86630e63d46a 10624 10067
+morceau 7ae7e80cfb6ef446f2026fb76123a51516ad97707313fbe3b790dae5f5e3ecff 308224 301238
+morceau 2129e20cf41c8c8802312553886a2e0258c155661073a4d95dcca2c0e6da9ad5 317888 310937
 morceau b342476339b8d7792f49abe90f3b9d8dabed6f8772bdd5ca90fd86b2438566e8 176 160
 morceau d42aaeda98a0917d20def1b95b1d75d4797c66ee01988eb73b71de1cb73a32ec 409440 407427
 morceau 29e28aab171b1cf1ed08aaf2f189aa6118061d66fe0c458fc4374a2ee4bf141b 195328 190746
@@ -242,7 +247,7 @@ morceau 6f19b47091dfd059aaba58c608f8c2118a29d8dceea65954af5b956c5746aadc 962592 
 morceau 7a202af42869734a67b8c6066375475b33d044636fe2eac94e1533cae5c66ca6 166528 162023
 morceau c5657f742429d5e7c2d28ee9925497c5e26944e554b8268818dcb512159aed1a 302464 293425
 morceau 59ec6b672fa050c2ba6621f1115226c53c37dd7b30977fbe3ba7f026cdb38d14 62000 61702
-morceau 9bd568dad919a3be4cde245018ac215b18337ee7228add2d29fe5051a75b187e 73200 72484
+morceau b38f3eeea5ffc550809cf1c4949fcaa177068efe54f8d49d7887a2f8dac9963c 73536 72796
 morceau 376342ace1867dcefe37d2cbf1b161d49ba16bdac00cedbff58ec19887af15a1 74816 74098
 morceau e7910c77da57aebe34269cd2d076574fc981494a4ee78a3bf43ba68d28c4c0f8 208000 206382
 morceau 7b18668f1888b514ba709597fcce00a2b199a140b1e9d51760d42e8008851278 93488 92533
@@ -397,9 +402,11 @@ morceau 3c4ba3d30891bf81747adde269752dc6f8a0f756c75d18700735ba15922141b2 352432 
 morceau a56e2ec3085da1dcb5a3d95586d71f5701491db89d384f9ae0328d42345e82f2 62448 49013
 morceau 4e3f2e44e7949422ae886bfa7ad80ea20708f398265d9f3a6021507c085a4684 106160 90359
 morceau 816feafed03bc0ccdfff86ef2d0f755cd043586864d86b43679430343b033861 205120 152989
-morceau 32ca96424bba106b442d974f3524b1a08445c0a9284eef1b2ea7766f92dd8b3d 497920 406440
+morceau 9a2516b1293a567503f30ae84cf8e64c2970f95f1476fe883d1d86babb1b220f 638528 534894
 morceau 668fdd094d503392aa61859bcc528ac3f8cd42320b912bba266ed6eee33bfd1e 17568 12161
-morceau 57d2c70efc0d7a16d144497e196c9c0aac942f4767989e664f33d0627fc2e7b3 209920 177218
+morceau ff55fc11b2e55b106ddcfbe07c44c8a835bf7850573e8a52d53aa71b79fd2564 25552 23488
+morceau 12d13d076ddd380e25b76a3de1a531cb33b5522f287d7a680d4139aa769acbdc 161104 148045
+morceau 1c35679d7e5a21c2f908fc95aa2810205b708f0d2d7a1c6668cfb19208c10098 679200 605499
 morceau df76cc77f169486295c39c7bf4044f567aa1fc235523ee0ece2cb60656dcde4a 294400 230013
 morceau fe35ad1ad5e06fd9bed4704390462f081dda519629a272c2f8ddd4c54cd13317 466720 312625
 morceau 5af7e6859dbf500f6a6b4dbcaf019bbdca27212d67dd347b6e6825b4ec32bf81 358768 271641
@@ -637,11 +644,12 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau 1924706f012fc8f7b8863e32b1f8f6b81336d6ed7ac9bd5052010187f3dcb699 115008 35873
-morceau 9ad019537388942870cb153a4ef3c19822c9148eb7c2792b7271398a6bbed418 463700 206287
-fichier 5d77d92c82087030ba78b456dc41018b3bb7117ac797518948045b8107c6e1f1 11114496 bloc.windows.template_release.x86_64.dll
-morceau 82d170b66b98d048a61997a2a6d4d1b710b8ddfd6f66e2c9072e8e4ecf046eed 8388608 4078773
-morceau d4265fcdb759c9254de5c9d0542d436531f4b157e21a86729faf4e87ae6d4117 2725888 954634
+morceau c4e71a05952af33aae11c1223e9efd2c808112b7227624f877b9299edb79cc10 116752 36219
+morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
+morceau 25c3f1bfbf90166b53d7339638bc152d5c508164740d244aeba23626bb73c811 475668 211482
+fichier d725ecc41ebe278d021f9088b37ed2bc336c0e4fc39e71a9fd547757bcaed99a 11420672 bloc.windows.template_release.x86_64.dll
+morceau 5b483e7796fdee6c92d5da9ab8c1d14ea1a5e6aac538a54c8975c00b767606bf 5961573 2986598
+morceau 68d51fa03d59e7eae97eb9801915edadb736e105c3de8bdd28e3d7fe0475b034 5459099 2197419
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -660,11 +668,17 @@ morceau 62dda657b5bbbc3efffd765c6f0b6ba40a5f2859ecb1978e3226881da96f525b 8388608
 morceau 41d0175f802386e40fcd91c8003aa91c9e05d4640878f10eed4d436d4280597b 8388608 1019475
 morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479 774138
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
-launcher adeeb070f62eb288dac624379b4a50b9e25d40ec3f2af06e10eae0ffb8fabd50 900608 Bloc-Assaut.exe
-morceau adeeb070f62eb288dac624379b4a50b9e25d40ec3f2af06e10eae0ffb8fabd50 900608 513858
-affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|64 contre 64 dans une vallée immense : sept drapeaux, à pied, en 4x4 ou en hélicoptère.
-affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telepherique|NOUVELLE CARTE|Le Téléphérique|Une petite station sous la neige, pour le 5 contre 5 : la gare en hauteur, le chalet et le garage.
-affiche 82f9ce9424c102ae283e2a63d8728270e747fd9da98200e48eddddd1bf7b3e21 centre-ville|NOUVELLE CARTE|Le Centre-ville|Toute en blocs : une avenue et ses tramways, une banque, un supermarché, et toujours un passage pour contourner.
+launcher a23ee2cb6e92d9c6cd4fb454fbb1101a72161d11ab46a9f25bf5abec0a179b9a 914432 Bloc-Assaut.exe
+morceau a23ee2cb6e92d9c6cd4fb454fbb1101a72161d11ab46a9f25bf5abec0a179b9a 914432 521749
+affiche 6e97f4eba2bc6a31b2a4ac4a9122efb531791fc75d3ab68ccf02d997fa9c5066 grande-bataille+1|||
+affiche 8afbab724e9bbedfc512558d9738a8b272b111e43a3265887d543e583cf438fe grande-bataille+2|||
+affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|64 contre 64 et sept drapeaux, sur deux cartes immenses. À pied, en 4x4 ou en hélicoptère.
+affiche 9ceee0811989215117c079c1277d354a88e1a5709539d25cb18e47cdcbeeb55b cartes+1|||
+affiche 4285406982338e858f6656ad81d2e34a3a51852097057f58ea22cd35d7c9318c cartes+2|||
+affiche b94a9568fec76d7c7a84cfc121a918aa819c89f6a180a9a8330b186e41fd7969 cartes+3|||
+affiche df30fbda5d61d2c85afd8252c64abb5ffc07179fddaf7ebae49f4d8844e1f4df cartes|CARTES REFAITES|Finis les murs droits|Le Port, Le Village, La Gare, L’Aérodrome... Des chemins qui tournent, du relief, des passages de côté.
+affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telepherique+1|||
+affiche 99c051dc685d27d27b8a315706eee13038260f0faa28ccc1ee201b6916c9dc61 telepherique|NOUVELLE CARTE|Le Téléphérique|À 5 contre 5, une station sous la neige. À 10 contre 10, toute la vallée autour.
 affiche 4bd298ae10e1c0323314cfe09a5f2c6f46ea9e9aa2cda220dca07313b8881601 mission|CAMPAGNE SOLO|Minuit chez Drummel|Tu es Cormoran, seul et sans bruit. Entre dans la villa, perce le coffre et repars en canot.
 affiche fb1e4a602dc91aafd5857390f96c9a588bb8e84b03b4fac1978c6648b4718747 caisse|||
 affiche 6fb45c89b9c368420a4a7c84f491e6893746bc7891fd6321ca5950901355fd98 treve-hiver|||
@@ -677,39 +691,63 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 17 h 30
+### Cartes
+- Chaque carte a sa lumière, de la brume du Port au soleil cuivré de l'Aérodrome. Les soldats se détachent mieux du décor, même à l'ombre.
+- De nouveaux abris protègent les passages exposés des dix cartes. À la Gare, on traverse l'entrepôt et on monte par l'escalier de l'estacade. Au Centre-ville, on entre dans la banque par le parvis.
+- En Domination, les zones A et C s'éloignent des bases à la Gare et au Centre-ville, et la zone B est mieux abritée au Port.
+- Le jeu garde moins de choses en mémoire quand tu enchaînes les cartes, et une sauvegarde bloquée par Windows est reprise sans rien perdre.
+### Grande bataille
+- Grande bataille : le terrain n'est plus en marches carrées. De vraies pentes, des falaises de roche, de l'herbe, des cratères d'obus où s'abriter et des colonnes de fumée à l'horizon.
+### Armes
+- Les skins légendaires et mythiques bougent vraiment : le crocodile et Cerbère ouvrent la gueule, la veuve noire remue ses pattes, le scarabée ouvre ses ailes. Chaque thème a son bruit, au tir et quand on sort l'arme.
+- Six skins refaits : Gueule des abysses, Vaisseau fantôme, Corsaire, Cuirassé, As du ciel et Mycélium.
+- Les canons, crosses, poignées et chargeurs à tambour prennent la couleur du skin.
+- Une balle peut traverser une paroi mince en bois, en tôle, en verre ou en toile. Elle garde 60 % de ses dégâts.
+- Les points rouges sont plus grands, le bord des lunettes est plus discret et la mire reste centrée quand tu tires en visant.
+- L'arme revient plus vite après une rafale. Le Desert Hawk et le Kar-98 tirent un peu plus vite.
+- Le verrou du Kar-98 et du KSR-338 se soulève et s'ouvre pour éjecter la douille, même au dernier tir.
+- Clique juste avant la fin d'un coup de couteau, d'un soin ou d'une escalade : le tir part dès que l'arme est prête.
+- Ce qui paraît ouvert entre deux rochers se traverse, le reste est fermé. Les tirs suivent mieux les contours des obstacles.
+- Une grenade aveuglante interrompt aussi les manœuvres des bots.
+- Pour échanger ton arme, maintiens la touche de ramassage. Tu vois avant l'échange si l'arme au sol est vide.
+- Les soldats se posent mieux sur les marches et près des murs, et leurs armes tombées aussi.
+### Menus
+- Dans l'armurerie, chaque camouflage montre son motif, et l'écart avec ta pièce est écrit en chiffres : +2, -0,05.
+- Les défis varient davantage, et ta première action compte dès que tu changes de contrat.
+### Bots
+- Les bots te contournent plus souvent à deux, attendent parfois à la porte d'où tu sors et gardent leurs petites habitudes d'un match à l'autre.
+### Sons
+- En match, l'écran est plus calme : les annonces passent une par une, les noms s'effacent quand tu tires, les éliminations tiennent sur trois lignes.
+### Fin de match
+- La meilleure action de fin est toujours celle du premier du tableau.
+### Missions
+- « Minuit chez Drummel » : tu repars à couvert dans les vignes, la radio t'aide à trouver le badge et le coffre, et tu quittes la villa en canot.
+### Launcher
+- Dans le launcher, les nouveautés sont rangées par sujet et les actualités montrent plusieurs vues du jeu.
+### En jeu
+- Tu reviens plus près du combat, à couvert si possible, et moins souvent dans le dos d'un ennemi ou trois fois au même endroit.
+- Avant de revenir, tu vois combien de temps tu es protégé et ce qui coupe la protection.
+- À ta mort, la caméra montre mieux ton corps. À bord d'un véhicule, on le voit exploser, et le regard suit la roquette jusqu'à sa cible.
+- Après le match, ton nouveau niveau s'affiche avec son insigne. Équipe un déblocage dès qu'il apparaît, ou retrouve-les tous avec « Revoir les gains ».
+- Le saut répond mieux : un appui juste avant de toucher le sol n'est plus perdu, une marche basse ne coupe plus ton élan.
+- Le drone fait un petit bourdonnement plus discret.
 ## 29 décembre 2026, 16 h 45
-- Les soldats courent et montent les marches sans à-coups : plus de jambe qui se retourne, de corps qui sursaute ni de bras coupé net au milieu d'un geste.
+### Cartes
+- Vingt cartes de visite et vingt-deux emblèmes de plus, avec un emblème pour chaque prestige et d'autres à gagner en Grande bataille.
+- La Station et La Scierie n'ont plus de murs droits autour : la première est au creux d'un vallon de broussailles, la route coupée par un éboulement, la seconde dans une clairière en pleine forêt. En 5 contre 5, Le Téléphérique se joue maintenant dans son grand plan de montagne, réduit pour dix joueurs.
+### Grande bataille
 - La Grande bataille se charge un peu plus vite, et les pas y sonnent d'après le vrai sol.
+### Armes
 - Étoiles d'arme : après la maîtrise 30, chaque arme en gagne encore cinq. Elles rapportent de l'or et ouvrent trois camouflages.
 - Dix camouflages de plus par arme : Mailles, Vitrail, Couronné, Crânes, Radar, Griffes, Damier, Tartan, Foudre et Mosaïque.
-- Vingt cartes de visite et vingt-deux emblèmes de plus, avec un emblème pour chaque prestige et d'autres à gagner en Grande bataille.
-- Dix-neuf nouveaux défis du jour et de la semaine, et trois nouveaux contrats.
-- Les soldats gardent mieux leurs appuis et lèvent davantage les pieds en montée.
-- Ils accompagnent le tir de l’épaule et se penchent en s’accroupissant.
 - Leur arme remonte et redescend en douceur quand ils rechargent.
 - En match à mort et en Domination, la MK-4, la KA-47 et le P-19 tirent un peu plus vite.
 - Dans ces deux modes, le MR-16 espace un peu plus les tirs de chaque rafale.
-- En Domination, les bots qui reviennent au combat aident à reprendre la zone proche quand leur équipe est débordée.
-- En fin de match, ils contre-attaquent plus vite et visent les zones qu’ils peuvent encore atteindre.
-- Les rappels sont plus espacés et les conseils de prise disparaissent quand il est trop tard.
 - À dix contre dix, les tirs et les impacts masquent moins les ennemis.
 - Les étincelles sont moins vives et la fumée des explosions se dissipe plus vite.
-- Six camouflages demandent plus de temps. Tu gardes tous ceux que tu as gagnés.
-- Le bilan peut te montrer le prochain camouflage de ton arme.
-- Chaque nouvelle semaine, au moins un défi te laisse choisir ton arme et ton mode.
-- Au ralenti, les coups rapprochés restent distincts et le tireur garde l’arme et le skin du tir.
-- Les caisses apparaissent et disparaissent au bon moment dans la rediffusion.
-- En Domination, les drapeaux montrent qui tenait chaque zone au moment de ta mort.
-- Les quatre qualités d'image sont réunies. Tu peux rétablir chaque page séparément.
 - Avec le suivi de la dispersion, survole le viseur pour voir l'écart des tirs en marchant.
-- Le jeu refuse les échanges qui laisseraient une autre action sans touche.
-- En 10 contre 10, la qualité Légère simplifie un peu plus tôt les objets au loin.
-- Après une coupure, le jeu retrouve ton niveau et ton or dans la dernière sauvegarde complète.
-- Si un match est illisible, les autres restent dans ton historique.
-- Si le disque manque de place pour la capture, le texte de ton signalement reste enregistré.
-- En 10 contre 10, moins de risques de saccades quand plusieurs soldats reviennent en jeu ensemble.
 - À 10 contre 10, les tirs lointains couvrent moins les pas des ennemis proches.
-- La radio finit d’annoncer le résultat pendant la meilleure action.
 - Quand la caméra suit une grenade, les bruits de recharge viennent du tireur.
 - En match à mort et en domination, l’arme se balance moins en courant et le tir est plus fluide à 30 images par seconde.
 - Le point rouge reste centré quand tu tires ou lances une grenade en visant.
@@ -717,14 +755,41 @@ nouveautes
 - Neuf armes ont un guidon noir au bout peint, bien plus facile à voir sur un mur clair ou sur le ciel.
 - Ozi : le guidon n'est plus caché par le levier d'armement.
 - Desert Hawk : deux balles au corps suffisent jusqu'à 12 m, au lieu de 8.
-- La Station et La Scierie n'ont plus de murs droits autour : la première est au creux d'un vallon de broussailles, la route coupée par un éboulement, la seconde dans une clairière en pleine forêt. En 5 contre 5, Le Téléphérique se joue maintenant dans son grand plan de montagne, réduit pour dix joueurs.
-
+### Menus
+- Dix-neuf nouveaux défis du jour et de la semaine, et trois nouveaux contrats.
+- Le bilan peut te montrer le prochain camouflage de ton arme.
+- Chaque nouvelle semaine, au moins un défi te laisse choisir ton arme et ton mode.
+- Si un match est illisible, les autres restent dans ton historique.
+### Fin de match
+- Au ralenti, les coups rapprochés restent distincts et le tireur garde l’arme et le skin du tir.
+- Les caisses apparaissent et disparaissent au bon moment dans la rediffusion.
+- La radio finit d’annoncer le résultat pendant la meilleure action.
+### Fluidité
+- Les soldats courent et montent les marches sans à-coups : plus de jambe qui se retourne, de corps qui sursaute ni de bras coupé net au milieu d'un geste.
+- En 10 contre 10, moins de risques de saccades quand plusieurs soldats reviennent en jeu ensemble.
+### Bots
+- En Domination, les bots qui reviennent au combat aident à reprendre la zone proche quand leur équipe est débordée.
+- En fin de match, ils contre-attaquent plus vite et visent les zones qu’ils peuvent encore atteindre.
+### En jeu
+- Les soldats gardent mieux leurs appuis et lèvent davantage les pieds en montée.
+- Ils accompagnent le tir de l’épaule et se penchent en s’accroupissant.
+- Les rappels sont plus espacés et les conseils de prise disparaissent quand il est trop tard.
+- Six camouflages demandent plus de temps. Tu gardes tous ceux que tu as gagnés.
+- En Domination, les drapeaux montrent qui tenait chaque zone au moment de ta mort.
+- Les quatre qualités d'image sont réunies. Tu peux rétablir chaque page séparément.
+- Le jeu refuse les échanges qui laisseraient une autre action sans touche.
+- En 10 contre 10, la qualité Légère simplifie un peu plus tôt les objets au loin.
+- Après une coupure, le jeu retrouve ton niveau et ton or dans la dernière sauvegarde complète.
+- Si le disque manque de place pour la capture, le texte de ton signalement reste enregistré.
 ## 29 décembre 2026, 16 h 10
+### Cartes
 - Le Centre-ville n'est plus un damier : les rues tournent entre des immeubles à façades courbes, le tramway suit la courbe de l'avenue, et la carte est plus grande. La banque, le supermarché, le parking et la cour restent ouverts.
 - On ne s'arrête plus aussi loin des rochers : le corps suit maintenant leur vrai contour sur les cartes de match.
-- En boutique, le prix et la mention « À toi » se lisent côte à côte.
-- Un double clic sur Acheter n’équipe plus le skin par erreur.
-- Après une ouverture, Retour te ramène au skin que tu regardais.
+- Au Téléphérique, des pare-neige protègent les arrivées en match à mort et en Domination.
+- On circule mieux dans le garage et on peut se mettre à couvert au pied du pylône.
+- À dix contre dix, les congères et les caisses reposent sur la pente.
+- La Gare est maintenant au fond d'une tranchée : les voies tournent et disparaissent dans un tunnel, des talus et des chemins en hauteur ferment le quartier, et on peut contourner les quais par la butte.
+### Bots
 - En match à mort et en Domination, les bots varient leurs esquives et se dégagent sous le feu.
 - Ils restent à couvert pour recharger et cherchent un autre angle après une rafale.
 - Ils se méfient de tes charges et ralentissent quand ils te perdent de vue.
@@ -734,177 +799,216 @@ nouveautes
 - En match, les bots perdent de vue les grenades derrière la fumée.
 - Ils évitent mieux le souffle de leurs propres grenades.
 - Ils se détournent plus tôt quand ils repèrent une aveuglante.
-- Tu gardes ton élan sur les marches prises en biais, même en glissade.
-- Tu restes accroupi sous les passages bas jusqu’à la sortie.
-- Tu ne t’accroches plus au rebord si ton élan te ferait heurter la voûte.
-- Au Téléphérique, des pare-neige protègent les arrivées en match à mort et en Domination.
-- On circule mieux dans le garage et on peut se mettre à couvert au pied du pylône.
-- À dix contre dix, les congères et les caisses reposent sur la pente.
 - En 10 contre 10, les bots corrigent plus vite leur visée en Dur et en Expert quand tu changes de direction.
 - Ils retiennent leur tir si leur viseur pointe encore sur le coin du mur juste devant eux.
-- La Gare est maintenant au fond d'une tranchée : les voies tournent et disparaissent dans un tunnel, des talus et des chemins en hauteur ferment le quartier, et on peut contourner les quais par la butte.
+### Menus
+- En boutique, le prix et la mention « À toi » se lisent côte à côte.
+- Un double clic sur Acheter n’équipe plus le skin par erreur.
+- Après une ouverture, Retour te ramène au skin que tu regardais.
 - Affichage en match allégé : le temps et les deux scores en haut, une simple barre de vie tant que tu n'es pas touché, et le nom de l'arme qui s'efface.
 - Armurerie plus simple : une seule rangée. Clique sur une arme pour en changer, ou sur MODIFIER pour ses accessoires et ses camouflages.
 - Écran de mort plus court et titres du menu plus clairs.
-
+### En jeu
+- Tu gardes ton élan sur les marches prises en biais, même en glissade.
+- Tu restes accroupi sous les passages bas jusqu’à la sortie.
+- Tu ne t’accroches plus au rebord si ton élan te ferait heurter la voûte.
 ## 29 décembre 2026, 15 h 04
+### Cartes
 - À l’Aérodrome, on passe derrière le hangar et on rejoint les baraques sans sauter.
 - À L’Aérodrome, de nouveaux abris protègent les départs et les zones de Domination.
 - À L’Aérodrome à 5 contre 5, les barrages laissent les portes du hangar et des baraques libres.
+### Menus
 - En match à mort et en Domination, le score final s’affiche à côté du résultat.
 - Le bilan regroupe tes défis réussis et ne montre plus qu’une barre d’expérience.
 - Les médailles s’affichent sous les scores quand tu survoles « Voir les médailles ».
+### Armes
 - En match, les clics brefs passent mieux entre deux tirs et en fin de recharge.
 - Si tu recharges juste après avoir cliqué, la rafale part en entier.
+### En jeu
 - Passer à la marche ne coupe plus la visée.
-
 ## 29 décembre 2026, 14 h 36
+### Cartes
 - L'Aérodrome a perdu ses murs droits : des pistes en courbe entre des buttes de terre et des broussailles, une butte à prendre d'assaut au milieu, un dépôt sur la hauteur et un chemin qui se faufile derrière le hangar.
 - En 5 contre 5, de nouveaux abris protègent les arrivées à la Gare et au Centre-ville.
 - En Domination, les zones A et C sont mieux abritées à la Gare en 10 contre 10.
 - Les cartes se chargent plus vite en match à mort et en domination.
+- À 5 contre 5, la mer suit bien le bord du quai sur l’aperçu.
+### Bots
 - En match à mort, les bots se répartissent mieux entre les passages dès le départ.
 - En Domination, ils font moins de détours à l’approche des zones.
+### Menus
 - Les aperçus du Port et du Village montrent les passages et les abris de la partie choisie.
-- À 5 contre 5, la mer suit bien le bord du quai sur l’aperçu.
+### Fin de match
 - À 10 contre 10, la rediffusion montre où les balles frappent la rive ou la mer.
-
 ## 29 décembre 2026, 14 h 06
+### Cartes
 - À 10 contre 10, les impacts suivent la matière du sol et le relief des talus.
-- Les tirs font jaillir l’eau du ruisseau et de la mer.
-- On entend mieux les balles qui frôlent l’oreille et on distingue deux tireurs côte à côte.
-- Les viseurs du P-19 et du MAK-10 sont plus proches de l’œil.
-- On voit mieux le point rouge de la lunette courte sur le RM-87, le VS-9 et la Winster 94.
-- Le trait rouge de la lunette courte est plus épais sur l’Ozi, le M1-S et la Stan Mk2.
 - Au Port, les bots peuvent monter à bord des deux chalutiers.
 - En 5 contre 5 au Port, les barrages protègent mieux les départs et les zones de Domination.
 - Au Port, on distingue mieux le bord des quais et les rochers près des chemins.
-- Moins de saccades quand tu ramasses une arme ou changes d’équipement.
-- Un appui bref sur saut suffit pour passer le ralenti de fin de match.
-- Tu retrouves tes défis en cours même si ton profil tarde à s’ouvrir.
 - Au Village, on passe debout de la maison du pêcheur au sentier et sous les arcades.
 - Des caisses protègent les départs et coupent les tirs vers le kiosque.
 - En Domination à 5 contre 5, A et C se prennent au bout de la rue haute.
+### Armes
+- Les tirs font jaillir l’eau du ruisseau et de la mer.
+- Les viseurs du P-19 et du MAK-10 sont plus proches de l’œil.
+- On voit mieux le point rouge de la lunette courte sur le RM-87, le VS-9 et la Winster 94.
+- Le trait rouge de la lunette courte est plus épais sur l’Ozi, le M1-S et la Stan Mk2.
+### Sons
+- On entend mieux les balles qui frôlent l’oreille et on distingue deux tireurs côte à côte.
 - Les bruits de pas ennemis restent bien mis en avant lors des ralentis d'un joueur de l'équipe rouge.
-- Les signaux d'interface (touches, éliminations, médailles) ne sont plus coupés au cœur des fusillades à dix contre dix.
 - Les annonces radio de temps restant ne se déclenchent plus à tort au début d'une nouvelle partie ou manche.
+### Menus
+- Tu retrouves tes défis en cours même si ton profil tarde à s’ouvrir.
+- Les signaux d'interface (touches, éliminations, médailles) ne sont plus coupés au cœur des fusillades à dix contre dix.
 - En 5 contre 5, la petite carte fixe montre le terrain réduit, avec les zones et les joueurs au bon endroit.
-
+### Fluidité
+- Moins de saccades quand tu ramasses une arme ou changes d’équipement.
+### Fin de match
+- Un appui bref sur saut suffit pour passer le ralenti de fin de match.
 ## 29 décembre 2026, 13 h 28
+### Cartes
 - Le Port est devenu un vrai port de pêche au creux d'une côte rocheuse : un quai sous la grue, un ponton au-dessus de l'eau, un passage creusé sous le phare, deux chalutiers en cale sèche dont on peut prendre le pont, et un hameau de pêcheurs sur la hauteur.
 - Le Village ressemble enfin à un village : des rues qui tournent entre des maisons serrées, un belvédère au-dessus de la mer, une rue haute qui domine la place, un lavoir, un sentier de falaise et des passages voûtés pour surprendre ceux d'en face.
-- En match à mort et en Domination, les parties à 10 contre 10 démarrent plus vite.
-- Les explosions et les premières rediffusions provoquent moins de saccades.
-- Chaque jour, au moins un défi te laisse choisir ton arme et ton mode.
-- Les défis du jour et de la semaine tiennent compte des armes achetées en avance.
+### Grande bataille
 - En Grande bataille, les défis précisent quand un transport ou une réparation compte.
-- À 10 contre 10, tes équipiers dégagent mieux ta ligne de tir et avancent moins en file.
-- Ils évitent de monter la garde dans l'eau et de sauter sur place contre les talus.
-- Quand tu signales un ennemi, un équipier libre à proximité regarde dans sa direction.
+### Fin de match
+- Les explosions et les premières rediffusions provoquent moins de saccades.
 - Si ton action est presque aussi belle que celle du premier, c’est la tienne qu’on revoit.
 - En Domination, sauver une zone compte dans le choix de la meilleure action.
 - La touche de saut permet aussi de passer le ralenti de fin de match.
+- En rediffusion à 5 contre 5, les pas des adversaires du tireur portent plus loin que ceux de ses alliés.
+### Bots
+- À 10 contre 10, tes équipiers dégagent mieux ta ligne de tir et avancent moins en file.
+- Ils évitent de monter la garde dans l'eau et de sauter sur place contre les talus.
+- Quand tu signales un ennemi, un équipier libre à proximité regarde dans sa direction.
+### Menus
+- Chaque jour, au moins un défi te laisse choisir ton arme et ton mode.
+- Les défis du jour et de la semaine tiennent compte des armes achetées en avance.
+### Armes
 - Avec certains skins, les poignées, les chargeurs et les embouts sont mieux fixés.
 - À 5 contre 5, les tirs passent au-dessus des talus de La Prairie et de La Carrière.
-- En rediffusion à 5 contre 5, les pas des adversaires du tireur portent plus loin que ceux de ses alliés.
-
+### Fluidité
+- En match à mort et en Domination, les parties à 10 contre 10 démarrent plus vite.
 ## 29 décembre 2026, 13 h 04
-- Le point rouge est centré et la mire métallique laisse la vue dégagée.
-- Les viseurs, les embouts de canon et les crosses sont mieux fixés.
-- Sur le VS-9, les poignées et les crosses choisies apparaissent enfin sur l’arme.
+### Cartes
 - En Domination, les zones A et C de La Prairie et de La Carrière sont mieux abritées des tirs depuis les bases.
 - À 5 contre 5, tu peux aussi réapparaître dans la rue de La Prairie.
 - Sur ces deux cartes à 5 contre 5, les talus et les barrages se voient mieux.
 - Sur La Prairie, le décor est plus léger à afficher en match à mort et en Domination.
-- En match à mort et en Domination, la brume masque moins les soldats au loin.
+### Armes
+- Le point rouge est centré et la mire métallique laisse la vue dégagée.
+- Les viseurs, les embouts de canon et les crosses sont mieux fixés.
+- Sur le VS-9, les poignées et les crosses choisies apparaissent enfin sur l’arme.
 - En match à mort et en Domination, le recul de chaque arme est plus régulier. Le MR-16 monte davantage.
 - En visant, les tirs enchaînés se dispersent plus avec l’Ozi, le VS-9 et la Winster 94.
 - Le compensateur limite la dérive sur le côté. La crosse lourde réduit les écarts d’un tir à l’autre.
-- Les gestes annulés s’arrêtent à temps en rediffusion. Les douilles du ralenti ne tintent plus au retour au combat.
-- En gros caractères, les bonus laissent la place au nom de l’arme à ramasser et à la confirmation de frappe.
 - Le dernier point interrompt aussitôt le lancer d’une grenade ou la pose d’une mine.
-
+### Fin de match
+- Les gestes annulés s’arrêtent à temps en rediffusion. Les douilles du ralenti ne tintent plus au retour au combat.
+### Menus
+- En gros caractères, les bonus laissent la place au nom de l’arme à ramasser et à la confirmation de frappe.
+### En jeu
+- En match à mort et en Domination, la brume masque moins les soldats au loin.
 ## 29 décembre 2026, 12 h 34
+### Cartes
 - La Prairie et La Carrière ont été refaites de fond en comble : fini les murs droits, les chemins serpentent entre les haies et la roche, avec plus de hauteurs et de passages. À La Prairie, un ruisseau et un chemin creux ; à La Carrière, une corniche, un étang et des galeries à travers la roche.
+- Sur le grand Téléphérique, la neige crisse sous les pas.
+### Armes
 - Après une grenade ou une recharge interrompue, les mains reprennent l’arme dès que tu peux tirer.
 - Le geste reste fluide quand tu ranges un stim ou que tu changes d’arme en visant.
 - En glissade, la main gauche tient le fusil pendant que la droite actionne le verrou.
-- En rediffusion, un stim annulé reste silencieux et les éclairs restent sous les plafonds.
-- Au premier match, les conseils s’effacent quand tu disputes une zone ou dois libérer une place pour la caisse.
-- Les bonus de série laissent le fil des éliminations et la confirmation de frappe lisibles.
 - Le Phénix déploie ses plumes et la roue du Maître horloger tourne par crans.
 - La Veuve noire laisse un court fil de soie au bout du canon quand tu tires à la hanche.
 - Les effets d’élimination dégagent mieux le centre du viseur.
+### Fin de match
+- En rediffusion, un stim annulé reste silencieux et les éclairs restent sous les plafonds.
+### Bots
 - À dix contre dix, on distingue mieux les pas ennemis et les signaux des équipiers pendant les fusillades.
-- Sur le grand Téléphérique, la neige crisse sous les pas.
+### Sons
 - On entend le chien du Viper 44 se réarmer entre deux tirs.
-
+### En jeu
+- Au premier match, les conseils s’effacent quand tu disputes une zone ou dois libérer une place pour la caisse.
+- Les bonus de série laissent le fil des éliminations et la confirmation de frappe lisibles.
 ## 29 décembre 2026, 12 h 08
-- Ton premier match commence sans une deuxième présentation des équipes.
-- Les conseils attendent 25 secondes et s’effacent en cas d’alerte.
-- Le bilan t’indique où équiper tes premiers déblocages.
-- En Domination, tu vois qui prend chaque zone, et les annonces rapprochées tiennent sur une ligne.
-- Menés, tes équipiers se regroupent pour reprendre une zone.
+### Grande bataille
+- En Grande bataille, les tirs lointains de la rediffusion ne résonnent plus à ton retour au combat.
+### Armes
 - Change d’arme avant le lancer, la pose ou la piqûre pour garder ton équipement.
 - Une grenade tout près tue même en Facile. Les plafonds arrêtent le souffle et l’éclair.
 - La caisse de ravitaillement ne rend plus les grenades, les mines et les stims utilisés.
+- Depuis les skins, la boutique sélectionne la caisse de ton arme si elle existe.
+- Après ta mort, tu vois encore tes aides et les éliminations de tes grenades et de tes mines.
+### Menus
+- Le bilan t’indique où équiper tes premiers déblocages.
+- Dans l’armurerie, chaque bonus de série choisi affiche sa touche sur sa carte.
+- Le bilan de Grande bataille affiche le nom de la carte jouée.
+- Si l’horloge recule, ton classement garde aussi les points gagnés pendant le chargement du profil.
+### Sons
+- En Domination, tu vois qui prend chaque zone, et les annonces rapprochées tiennent sur une ligne.
+- En match à mort et en Domination, tes points s’affichent dès l’impact et le son de touche ressort mieux.
+- Si plusieurs coups touchent en même temps, la croix et le son donnent la priorité à l’élimination.
+### Bots
+- Menés, tes équipiers se regroupent pour reprendre une zone.
+### Fluidité
 - En match à mort et en Domination à 10 contre 10, il y a moins de saccades quand la fumée se déploie ou qu’on revoit sa mort.
+### En jeu
+- Ton premier match commence sans une deuxième présentation des équipes.
+- Les conseils attendent 25 secondes et s’effacent en cas d’alerte.
 - Tu gardes ton bonus si un allié a déjà appelé le même appareil.
 - Une deuxième caisse ne remplace plus le bonus de la première.
 - En Domination, les alertes indiquent comment te protéger des bonus ennemis.
-- Dans l’armurerie, chaque bonus de série choisi affiche sa touche sur sa carte.
-- Depuis les skins, la boutique sélectionne la caisse de ton arme si elle existe.
-- Le bilan de Grande bataille affiche le nom de la carte jouée.
 - Si l’horloge du PC dépasse le 1er janvier 2100, relancer le jeu ne redonne plus le cadeau du jour.
-- Si l’horloge recule, ton classement garde aussi les points gagnés pendant le chargement du profil.
 - Le jeu retrouve la taille de ta fenêtre même si tu la fermes juste après l’avoir redimensionnée.
-- En Grande bataille, les tirs lointains de la rediffusion ne résonnent plus à ton retour au combat.
-- En match à mort et en Domination, tes points s’affichent dès l’impact et le son de touche ressort mieux.
-- Si plusieurs coups touchent en même temps, la croix et le son donnent la priorité à l’élimination.
-- Après ta mort, tu vois encore tes aides et les éliminations de tes grenades et de tes mines.
-
 ## 29 décembre 2026, 11 h 13
+### Grande bataille
 - En Grande bataille, on entend les combats au loin, du côté où l'on se bat vraiment ; ils se font plus discrets quand un ennemi marche tout près.
-- Histoire : au choix de la mission, les armes ne passent plus sur les autres lignes.
-- Armurerie : sur un écran 4/3, les noms des skins tiennent dans leur case.
 - Grande bataille : les haies et les meules de foin arrêtent enfin les balles, comme les tentes du Col du Corbeau. Derrière un arbre, on est à couvert de toute la largeur du tronc.
-- En match à mort et en Domination, le Drakov et le VS-9 tirent plus vite, la MK-4 un peu moins vite.
-- Avec l'Ozi d'origine, sept balles au corps suffisent à 15 m au lieu de huit.
-- Le canon du M1-S reste plus haut quand tu enchaînes les tirs.
-- En match à mort et en Domination, les bots varient leurs trajets et se laissent passer.
-- Ils évitent de recharger à découvert quand il leur reste des balles.
-- Après un tir mortel, ils jettent parfois un œil sur le côté avant de repartir.
-- Copie et renomme tes classes. Chacune garde ses armes, ses équipements et ses bonus.
-- Dans l’armurerie, survole une arme ou une pièce pour voir ce qu’elle change.
-- Le mousquet garde sa mire. Si tu avais la lunette, tu récupères de l’or.
+- Grande bataille : on descend plus vite en parachute, puis la voile freine près du sol. Les hélicoptères de transport évitent les drapeaux trop gardés, et leurs soldats arrivent presque tous vivants.
+### Cartes
 - Les sorties hautes du hangar de l’Aérodrome et les portes du tram sont dégagées.
 - Les fentes au bord des rampes ont disparu au Centre-ville et à l’Aérodrome.
-- En Domination, le tracé des zones épouse mieux les obstacles et reste visible sur la piste.
+### Menus
+- Armurerie : sur un écran 4/3, les noms des skins tiennent dans leur case.
+- Dans l’armurerie, survole une arme ou une pièce pour voir ce qu’elle change.
 - La carrière affiche ton temps de jeu et ta précision, au total et par arme.
 - Dans l’historique, tu repères les matchs où tu n’es jamais mort.
 - Chaque médaille affiche son nom. Survole-la pour voir comment la gagner.
-- En match à mort et en Domination, tu revois plus vite le tir qui t’a éliminé.
-- La rediffusion garde l’arme et son skin au moment du tir. Tu entends aussi les pas et les rebonds des grenades.
-- En fin de match, les plus longues séries du premier du classement passent en priorité.
-- Au premier lancement, le jeu conseille une qualité d’image adaptée à ton PC. Elle reste fixe en match.
-- Choisis entre trois qualités, puis ajuste les détails en regardant le décor.
 - Choisis ton écran et limite les images par seconde à sa fréquence.
 - Dans la boutique, Entrée ne lance plus une partie de Butin et Échap revient en arrière.
 - Même si ton profil s’ouvre en retard, tu reçois une seule fois tes récompenses d’événement et l’or du classement.
-- Sur le podium, tu gardes l’arme ramassée en match et la fumée ne cache plus les soldats.
 - Le jeu garde ton profil et tes réglages intacts s’ils viennent d’une version plus récente.
 - Si l’horloge recule, tu gardes tes défis en cours et tes points de la semaine.
-- Si l’une des deux touches d’une action est illisible, l’autre reste utilisable.
+### Armes
+- En match à mort et en Domination, le Drakov et le VS-9 tirent plus vite, la MK-4 un peu moins vite.
+- Avec l'Ozi d'origine, sept balles au corps suffisent à 15 m au lieu de huit.
+- Le canon du M1-S reste plus haut quand tu enchaînes les tirs.
+- Copie et renomme tes classes. Chacune garde ses armes, ses équipements et ses bonus.
+- Le mousquet garde sa mire. Si tu avais la lunette, tu récupères de l’or.
+### Fin de match
+- En match à mort et en Domination, tu revois plus vite le tir qui t’a éliminé.
+- La rediffusion garde l’arme et son skin au moment du tir. Tu entends aussi les pas et les rebonds des grenades.
+- En fin de match, les plus longues séries du premier du classement passent en priorité.
+- Sur le podium, tu gardes l’arme ramassée en match et la fumée ne cache plus les soldats.
+### Bots
+- En match à mort et en Domination, les bots varient leurs trajets et se laissent passer.
+- Ils évitent de recharger à découvert quand il leur reste des balles.
+- Après un tir mortel, ils jettent parfois un œil sur le côté avant de repartir.
+### Fluidité
+- Au premier lancement, le jeu conseille une qualité d’image adaptée à ton PC. Elle reste fixe en match.
+- Choisis entre trois qualités, puis ajuste les détails en regardant le décor.
 - Le jeu garde moins de sons en mémoire quand tu enchaînes les cartes.
-- Grande bataille : on descend plus vite en parachute, puis la voile freine près du sol. Les hélicoptères de transport évitent les drapeaux trop gardés, et leurs soldats arrivent presque tous vivants.
-
+### Missions
+- Histoire : au choix de la mission, les armes ne passent plus sur les autres lignes.
+### En jeu
+- En Domination, le tracé des zones épouse mieux les obstacles et reste visible sur la piste.
+- Si l’une des deux touches d’une action est illisible, l’autre reste utilisable.
 ## 29 décembre 2026, 10 h 07
-- Match à mort : les bots en marche regardent moins souvent un mur tout proche quand ils cherchent un ennemi.
-- En Domination, les repères A, B et C dégagent la visée. Une zone disputée ou perdue est signalée une seule fois.
+### Cartes
+- Le grand Téléphérique est plus léger à afficher : un cinquième de triangles en moins environ.
+### Armes
 - En match à mort et en Domination, une flèche indique d’où viennent les tirs.
 - Le compteur de balles prévient quand le chargeur est presque vide et montre la progression du rechargement.
-- La boutique indique quels skins tu possèdes, lesquels sont équipés et lesquels tu peux acheter.
-- Chaque caisse affiche les chances exactes du prochain tirage et l’or rendu en cas de doublon.
 - Au dixième doublon, le skin offert peut venir d’une autre arme si la tienne est complète.
 - Les tirs d'hélicoptère qui reviennent sur la carte s'arrêtent sur le relief et les bâtiments.
 - Les balles tirées vers le ciel à travers une ouverture ne s'arrêtent plus en plein air.
@@ -915,43 +1019,54 @@ nouveautes
 - Au stand, règle ton arme sur place et compare les dégâts et le temps pour abattre une cible selon la distance.
 - Le mur de gauche montre les impacts et le recul de tes deux dernières rafales.
 - Abats cinq cibles contre la montre et bats ton record.
+- Sauter devant une caisse ne coupe plus ta rafale.
+- La croix du KSR-338 et la pointe du Kar-98 ressortent mieux dans l’ombre.
+- Le bord de la lunette s’assombrit en douceur et suit le mouvement du verrou.
+- Avec le mousquet, tu vises à la mire.
+- En Match à mort et en Domination, les premiers tirs, les grenades et les changements d’arme causent moins d’à-coups.
+- Après un tir de missile, tu retrouves ta vue et tu sais si tu as touché un ennemi.
+### Menus
+- La boutique indique quels skins tu possèdes, lesquels sont équipés et lesquels tu peux acheter.
+- Chaque caisse affiche les chances exactes du prochain tirage et l’or rendu en cas de doublon.
 - La fiche de chaque arme indique les prochaines pièces, les camouflages et les skins à obtenir.
 - Choisis un objectif dans l’armurerie ou la carrière et retrouve tes progrès en pause et au bilan.
 - En match à mort et en domination, la fin est plus courte. Entrée mène au bilan.
 - Le bilan affiche aussitôt ton expérience. Ouvre le tableau pour voir tes déblocages.
 - La première carte du match suivant reste à gauche, même quand elle est seule.
-- Tu gardes ton élan en glissant le long d’un mur.
-- Sauter devant une caisse ne coupe plus ta rafale.
-- La caméra monte plus doucement quand tu sautes depuis une marche.
-- La croix du KSR-338 et la pointe du Kar-98 ressortent mieux dans l’ombre.
-- Le bord de la lunette s’assombrit en douceur et suit le mouvement du verrou.
-- Avec le mousquet, tu vises à la mire.
-- En 10 contre 10, le PC fait moins de calculs quand plusieurs bots cherchent leur chemin.
-- En Match à mort et en Domination, les premiers tirs, les grenades et les changements d’arme causent moins d’à-coups.
 - Le tableau des scores et la pause s’ouvrent plus vite.
+### Bots
+- Match à mort : les bots en marche regardent moins souvent un mur tout proche quand ils cherchent un ennemi.
 - En Domination, les bots rejoignent les bonnes zones quand tu gardes la carte du match à mort.
 - Les bots franchissent les mêmes rebords que toi et ne tirent plus en grimpant.
+### Fluidité
+- En 10 contre 10, le PC fait moins de calculs quand plusieurs bots cherchent leur chemin.
+### En jeu
+- En Domination, les repères A, B et C dégagent la visée. Une zone disputée ou perdue est signalée une seule fois.
+- Tu gardes ton élan en glissant le long d’un mur.
+- La caméra monte plus doucement quand tu sautes depuis une marche.
 - En Domination, le résultat de ton missile apparaît sous les zones.
 - Tes bonus déjà gagnés gardent leur touche quand tu changes tes choix.
 - La frappe aérienne commence au point visé. Un toit te protège des explosions venues du ciel.
-- Après un tir de missile, tu retrouves ta vue et tu sais si tu as touché un ennemi.
-- Le grand Téléphérique est plus léger à afficher : un cinquième de triangles en moins environ.
-
 ## 29 décembre 2026, 9 h 35
-- Le jeu prend 54 Mo de moins sur le disque.
+### Grande bataille
+- En Grande bataille, changer de place coupe le tir et la visée du poste quitté.
+- En vue intérieure, chaque passager voit depuis son siège.
+- En Grande bataille, la mitrailleuse retient ton clic entre deux tirs.
+- Grande bataille : plus légère à afficher, surtout quand on voit loin.
+- En Grande Bataille, le temps et les morts en véhicule ou en tourelle ne faussent plus les fiches des armes.
+- Sur les ponts et aux étages de la Grande Bataille, les soldats tombés et leurs armes restent sur le plancher au lieu de passer au travers.
+### Cartes
 - La Prairie, La Carrière, Le Port et Le Village demandent une centaine de Mo de moins à la carte graphique, sans rien changer à l'image.
+- Les changements de carte demandent moins d’attente.
+- Les feuilles se remettent en place quand on enchaîne deux matchs sur la même carte.
+- Les feuilles et papiers portés par le vent continuent de suivre le joueur sur toute la carte, se posent aussi sur les rues hautes du Centre-ville et ne restent plus figés en l'air au-dessus des toits ni des ponts.
+### Armes
 - En match à mort, les mains suivent mieux les chargeurs et les culasses des 19 armes.
 - Le recul garde la mire alignée et l’arme revient en place dès la sortie du sprint.
 - Les gestes sont plus fluides en glissade, au couteau et au lancer de grenade.
 - En match à mort et en domination, la Winster 94 et la Stan Mk2 tirent plus vite, le MR-16 et la MAK-10 un peu moins vite.
 - La poignée verticale réduit le recul même avec une crosse lourde et un compensateur ou un silencieux.
 - Le viseur holographique est moins précis à la hanche. Avec un silencieux, le KSR-338 et le Kar-98 sont plus lents à épauler.
-- En match à mort et en Domination, tu réapparais de préférence près du combat, face à une sortie dégagée.
-- Le jeu évite les endroits où tes équipiers viennent de tomber.
-- Le menu s’ouvre plus vite et les armes se préparent pendant la recherche de partie.
-- Les changements de carte demandent moins d’attente.
-- En Grande bataille, changer de place coupe le tir et la visée du poste quitté.
-- En vue intérieure, chaque passager voit depuis son siège.
 - Les armes disparaissent en pause et les moteurs se taisent au bilan.
 - Tourner le dos à une aveuglante protège même de très près.
 - La fumée cache mieux les soldats, même en qualité légère.
@@ -959,91 +1074,98 @@ nouveautes
 - En match à mort, les tirs et les fumigènes demandent moins de travail au PC.
 - Les tirs de la partie précédente se taisent quand tu en lances une autre.
 - Les mines, les fumées et les armes du dernier match disparaissent quand tu démarres une mission.
-- Les chronos restent précis pendant les longues parties.
+- Tu peux demander une recharge, un changement d’arme ou une grenade juste avant la fin d’un geste.
+- Le sprint reprend après la rafale, le coup de couteau ou le lancer.
+- Les mines et la fumée du match précédent ne te suivent plus en mission.
+### Menus
+- Le menu s’ouvre plus vite et les armes se préparent pendant la recherche de partie.
 - Les menus sont plus aérés, avec moins de textes répétés.
 - Les longues listes de skins et de caisses tiennent sur deux rangées.
 - Dans la carrière, la prime commune aux défis est indiquée une seule fois.
+- L'expérience d'un contrat rempli compte aussi pour le classement de la semaine.
+- En partie personnalisée à XP réduite ou raccourcie, le défi du match reste bien en pause.
+### Missions
 - Dans « Minuit chez Drummel », le repère te guide jusqu’au coffre puis au canot.
 - Après le portillon, tu reprends à couvert près des vignes.
 - Si tu es repéré, tu sais ce qui a alerté le garde ou quelle caméra t’a filmé.
-- Tu peux demander une recharge, un changement d’arme ou une grenade juste avant la fin d’un geste.
-- Tu peux préparer ton saut avant de toucher le sol et ta glissade dès le départ du sprint.
-- Le sprint reprend après la rafale, le coup de couteau ou le lancer.
-- En Grande bataille, la mitrailleuse retient ton clic entre deux tirs.
+- En Siège, après un abandon, la partie suivante repart à zéro et donne sa propre prime.
+- En mode Zombies, les équipiers à terre restent visibles le temps qu'on les relève, et le ralenti ne laisse plus de corps invisibles ni d'armes lâchées au loin.
+### Fin de match
 - Au ralenti, tu vois les soldats tomber en Grande bataille.
 - Si tu quittes le jeu pendant le ralenti de ta mort, tes défis gardent ta progression.
-- En Siège, après un abandon, la partie suivante repart à zéro et donne sa propre prime.
-- Les mines et la fumée du match précédent ne te suivent plus en mission.
-- Grande bataille : plus légère à afficher, surtout quand on voit loin.
-- L'expérience d'un contrat rempli compte aussi pour le classement de la semaine.
-- En partie personnalisée à XP réduite ou raccourcie, le défi du match reste bien en pause.
-- En Grande Bataille, le temps et les morts en véhicule ou en tourelle ne faussent plus les fiches des armes.
-- Sur les ponts et aux étages de la Grande Bataille, les soldats tombés et leurs armes restent sur le plancher au lieu de passer au travers.
-- En mode Zombies, les équipiers à terre restent visibles le temps qu'on les relève, et le ralenti ne laisse plus de corps invisibles ni d'armes lâchées au loin.
 - Au podium, une arme courte ou garnie d'accessoires est essuyée sur le côté du canon sans passer la main dans sa poignée.
+### Fluidité
+- Le jeu prend 54 Mo de moins sur le disque.
+### Bots
+- Le jeu évite les endroits où tes équipiers viennent de tomber.
+### En jeu
+- En match à mort et en Domination, tu réapparais de préférence près du combat, face à une sortie dégagée.
+- Les chronos restent précis pendant les longues parties.
+- Tu peux préparer ton saut avant de toucher le sol et ta glissade dès le départ du sprint.
 - En signalant un problème si l'enregistrement de l'image échoue, aucun fichier texte incomplet ne reste dans le dossier.
-- Les feuilles se remettent en place quand on enchaîne deux matchs sur la même carte.
-- Les feuilles et papiers portés par le vent continuent de suivre le joueur sur toute la carte, se posent aussi sur les rues hautes du Centre-ville et ne restent plus figés en l'air au-dessus des toits ni des ponts.
-
 ## 29 décembre 2026, 8 h 55
-- Les bots ne font plus de mouvements brusques : ils tournent leur arme comme un vrai joueur.
-- À la fin d'une partie, tu revois maintenant la meilleure action du meilleur joueur, le premier du tableau. Un clic ne la coupe plus : saut ou Entrée pour passer.
+### Cartes
 - Le Téléphérique a maintenant une grande version pour le 10 contre 10 : une vallée de 104 mètres aux bords irréguliers, des chemins qui serpentent entre les rochers et les sapins, du relief partout. En 5 contre 5, il garde sa petite taille.
-
+### Bots
+- Les bots ne font plus de mouvements brusques : ils tournent leur arme comme un vrai joueur.
+### Fin de match
+- À la fin d'une partie, tu revois maintenant la meilleure action du meilleur joueur, le premier du tableau. Un clic ne la coupe plus : saut ou Entrée pour passer.
 ## 29 décembre 2026, 8 h 42
+### Grande bataille
 - Grande bataille : 64 contre 64, sur deux cartes deux fois et demie plus grandes, avec sept drapeaux chacune.
+### Cartes
 - Les deux cartes n'ont plus rien de quadrillé : routes et rivière qui serpentent, champs de toutes les formes, bord de carte en falaise irrégulière.
+### En jeu
 - Une bataille dure maintenant une vingtaine de minutes.
-
 ## 29 décembre 2026, 8 h 13
+### Menus
 - Quitter une partie ne fait plus rien perdre : tu gardes toute l'expérience gagnée, plus la prime de fin selon la part jouée, et un défi réussi est payé tout de suite. La pause affiche ce que tu as déjà gagné.
-
 ## 29 décembre 2026, 8 h 04
+### Sons
 - Les drones de reconnaissance ont enfin le bruit d'un gros drone militaire : un vrai drone de surveillance à hélice, enregistré en vol.
-
 ## 29 décembre 2026, 7 h 59
+### Cartes
 - En 10 contre 10, seules les sept grandes cartes sont proposées. La Station, La Scierie et Le Téléphérique, trop petites pour vingt joueurs, restent en 5 contre 5 et en Destruction.
-
 ## 29 décembre 2026, 7 h 50
+### Grande bataille
 - L'hélicoptère se pose en douceur, même sur un toit ou dans une pente, et repart sans se coincer. Un mur frôlé lentement ne l'abîme plus.
 - La Grande bataille gagne en fluidité quand beaucoup de soldats s’affrontent.
 - En Grande bataille, l’épave de ton 4x4 reste visible même si tu conduisais en vue intérieure.
-- Tes mains quittent l’écran quand tu reviens au menu depuis une mitrailleuse fixe.
 - Les véhicules de Grande bataille disparaissent quand tu passes en Siège ou en Butin.
-- Si tu interromps la recharge d’une arme vide, elle reprend dès que tu as les mains libres.
-- Deux bonus de série gagnés en même temps gardent les touches indiquées dans l’armurerie.
-- Tu peux choisir ton équipement pendant le ralenti, même si ton adversaire vient de tomber.
 - En Grande bataille, les soldats se séparent par deux pour contourner l’ennemi.
-- L’un avance pendant que l’autre le couvre et tire encore un instant là où l’ennemi s’est caché.
 - Près d’un drapeau, le premier ralentit pour entrer avec son équipier.
+- En Grande bataille, gagne sept médailles pour les drapeaux, les véhicules et l’entraide.
+- En Grande bataille, choisis ta place avant le départ. Un bot peut te céder la sienne, même en vol s’il reste un siège libre.
+- En Grande bataille, tu peux aussi revoir les tirs des véhicules et des mitrailleuses fixes.
+- En Grande bataille, Tab montre les 64 joueurs et fait ressortir ta ligne, ton escouade et le premier de chaque camp.
+### Menus
+- Tes mains quittent l’écran quand tu reviens au menu depuis une mitrailleuse fixe.
+- Deux bonus de série gagnés en même temps gardent les touches indiquées dans l’armurerie.
+- Le cinquième défi de Grande bataille te demande d’abattre un hélicoptère.
+### Armes
+- Si tu interromps la recharge d’une arme vide, elle reprend dès que tu as les mains libres.
+- En pleine fusillade, tu entends mieux les tirs qui te visent, les pas ennemis proches et les grenades.
+- Les tirs au loin baissent quand tu fais feu.
+### Fin de match
+- Tu peux choisir ton équipement pendant le ralenti, même si ton adversaire vient de tomber.
+- Après ta mort, tu revois la visée du tireur, ses tirs et la chute des soldats.
+- La meilleure action privilégie les séries d’éliminations rapides.
+### Launcher
 - Tu peux lancer le jeu sans attendre la connexion ou la fin d’une mise à jour.
 - Après une coupure, le téléchargement reprend là où il s’est arrêté.
 - Si le disque manque de place, le launcher te dit combien de Mo libérer.
-- En Grande bataille, gagne sept médailles pour les drapeaux, les véhicules et l’entraide.
+### Bots
 - Pour « Escouade unie », reste dix secondes au même drapeau avec tes trois équipiers.
-- Le cinquième défi de Grande bataille te demande d’abattre un hélicoptère.
-- En Grande bataille, choisis ta place avant le départ. Un bot peut te céder la sienne, même en vol s’il reste un siège libre.
-- Après ta mort, tu revois la visée du tireur, ses tirs et la chute des soldats.
-- En Grande bataille, tu peux aussi revoir les tirs des véhicules et des mitrailleuses fixes.
-- La meilleure action privilégie les séries d’éliminations rapides.
+### En jeu
+- L’un avance pendant que l’autre le couvre et tire encore un instant là où l’ennemi s’est caché.
 - Quand tu passes d’une ancienne version à celle-ci, tu gardes ta progression et tes équipements.
 - Tu récupères en or la valeur des objets retirés et le trop-payé sur certains anciens achats.
-- En Grande bataille, Tab montre les 64 joueurs et fait ressortir ta ligne, ton escouade et le premier de chaque camp.
-- En pleine fusillade, tu entends mieux les tirs qui te visent, les pas ennemis proches et les grenades.
-- Les tirs au loin baissent quand tu fais feu.
-
 ## 29 décembre 2026, 5 h 26
+### Grande bataille
 - Le jeu s'ouvre plus vite : la Grande bataille et La Gare gagnent plus d'une seconde.
-- Le Centre-ville et L'Aérodrome : à dix contre dix, on revient aussi en jeu dans les rues hautes et sur le talus, des coins où personne n'allait.
 - Grande bataille : la carte du départ s'éclaire là où l'on se bat, montre ton escouade en vert et entoure les drapeaux menacés.
 - Première Grande bataille : le jeu te dit les touches, à quoi servent les renforts et comment repartir plus près du combat.
+### Cartes
+- Le Centre-ville et L'Aérodrome : à dix contre dix, on revient aussi en jeu dans les rues hautes et sur le talus, des coins où personne n'allait.
+### En jeu
 - Tes premiers matchs commencent par les conseils les plus utiles, dans l'ordre.
-
-## 29 décembre 2026, 4 h 36
-- Grande bataille : une deuxième carte, Le Col du Corbeau, avec sa route en lacets, son tunnel et son barrage. Elle se choisit dans le panneau de la Grande bataille.
-- Grande bataille : sur Les Deux Rives, les véhicules rouges ne se coincent plus au centre et les deux camps ont leur chance.
-- Une heure de Grande bataille fait gagner autant d'expérience et d'or qu'une heure de match à mort, quelle que soit la difficulté.
-- Les hélicoptères de transport des bots partent pleins et déposent leurs soldats juste avant un drapeau à prendre, qu'ils vont vraiment prendre ensemble.
-- Cinq skins corrigés en main : quatre bouchaient la mire, et une corne du Dragon écarlate traversait les doigts.
-- Grande bataille : derrière une mitrailleuse fixe, ton arme ne reste plus affichée à l'écran.
-
