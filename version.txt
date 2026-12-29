@@ -1,4 +1,4 @@
-version 29 décembre 2026, 10 h 07
+version 29 décembre 2026, 11 h 13
 fichier 08242b9fc8880303b4151817c5ae71b23204d26319802fcdad2f8ba88038ba13 218927480 BlocAssaut.pck
 morceau a4d4835f1e946bf4651dc7c2aa1f8b180556be8f6c60e7d78ae194c959a28d89 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -641,9 +641,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau e08ef0a6ab57acfb35ba19887c11134324bcfd046c37cd9b9e4648db51e65f9b 455864 202698
-fichier 8b7649ca085cb1045d61f07d291dbb155062d7b2b8b2372085bf4015d63c90a2 10449920 bloc.windows.template_release.x86_64.dll
-morceau d358aee5017acac88faf7008443a29a3f5dd70e441da5a08d398f81faf35d765 8388608 4027747
-morceau a1307663925851f2b92eb440a54bd65e97abc4cf66f978ab48431760ba6485b6 2061312 671426
+fichier 673bba27530aa179e9f3a5bc73a80903570018a6d515e905ee030c2cacbeab69 10593792 bloc.windows.template_release.x86_64.dll
+morceau c8b3c955502bbbde67a8b01911875d0233e67e6d384f569b973fe60079a66901 8388608 4040674
+morceau 379e318dd66b6b78aafb9819e86c76f0ab1683bcc097ea6026b87aecfe0bcd06 2205184 729310
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -662,8 +662,8 @@ morceau 62dda657b5bbbc3efffd765c6f0b6ba40a5f2859ecb1978e3226881da96f525b 8388608
 morceau 41d0175f802386e40fcd91c8003aa91c9e05d4640878f10eed4d436d4280597b 8388608 1019475
 morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479 774138
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
-launcher 19760df4a492677e4f0cf74a17337880e5f594f7f2c0412f4ae7c4068c3eacd7 900608 Bloc-Assaut.exe
-morceau 19760df4a492677e4f0cf74a17337880e5f594f7f2c0412f4ae7c4068c3eacd7 900608 513708
+launcher adeeb070f62eb288dac624379b4a50b9e25d40ec3f2af06e10eae0ffb8fabd50 900608 Bloc-Assaut.exe
+morceau adeeb070f62eb288dac624379b4a50b9e25d40ec3f2af06e10eae0ffb8fabd50 900608 513858
 affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|64 contre 64 dans une vallée immense : sept drapeaux, à pied, en 4x4 ou en hélicoptère.
 affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telepherique|NOUVELLE CARTE|Le Téléphérique|Une petite station sous la neige, pour le 5 contre 5 : la gare en hauteur, le chalet et le garage.
 affiche 82f9ce9424c102ae283e2a63d8728270e747fd9da98200e48eddddd1bf7b3e21 centre-ville|NOUVELLE CARTE|Le Centre-ville|Toute en blocs : une avenue et ses tramways, une banque, un supermarché, et toujours un passage pour contourner.
@@ -679,6 +679,41 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 11 h 13
+- En Grande bataille, on entend les combats au loin, du côté où l'on se bat vraiment ; ils se font plus discrets quand un ennemi marche tout près.
+- Histoire : au choix de la mission, les armes ne passent plus sur les autres lignes.
+- Armurerie : sur un écran 4/3, les noms des skins tiennent dans leur case.
+- Grande bataille : les haies et les meules de foin arrêtent enfin les balles, comme les tentes du Col du Corbeau. Derrière un arbre, on est à couvert de toute la largeur du tronc.
+- En match à mort et en Domination, le Drakov et le VS-9 tirent plus vite, la MK-4 un peu moins vite.
+- Avec l'Ozi d'origine, sept balles au corps suffisent à 15 m au lieu de huit.
+- Le canon du M1-S reste plus haut quand tu enchaînes les tirs.
+- En match à mort et en Domination, les bots varient leurs trajets et se laissent passer.
+- Ils évitent de recharger à découvert quand il leur reste des balles.
+- Après un tir mortel, ils jettent parfois un œil sur le côté avant de repartir.
+- Copie et renomme tes classes. Chacune garde ses armes, ses équipements et ses bonus.
+- Dans l’armurerie, survole une arme ou une pièce pour voir ce qu’elle change.
+- Le mousquet garde sa mire. Si tu avais la lunette, tu récupères de l’or.
+- Les sorties hautes du hangar de l’Aérodrome et les portes du tram sont dégagées.
+- Les fentes au bord des rampes ont disparu au Centre-ville et à l’Aérodrome.
+- En Domination, le tracé des zones épouse mieux les obstacles et reste visible sur la piste.
+- La carrière affiche ton temps de jeu et ta précision, au total et par arme.
+- Dans l’historique, tu repères les matchs où tu n’es jamais mort.
+- Chaque médaille affiche son nom. Survole-la pour voir comment la gagner.
+- En match à mort et en Domination, tu revois plus vite le tir qui t’a éliminé.
+- La rediffusion garde l’arme et son skin au moment du tir. Tu entends aussi les pas et les rebonds des grenades.
+- En fin de match, les plus longues séries du premier du classement passent en priorité.
+- Au premier lancement, le jeu conseille une qualité d’image adaptée à ton PC. Elle reste fixe en match.
+- Choisis entre trois qualités, puis ajuste les détails en regardant le décor.
+- Choisis ton écran et limite les images par seconde à sa fréquence.
+- Dans la boutique, Entrée ne lance plus une partie de Butin et Échap revient en arrière.
+- Même si ton profil s’ouvre en retard, tu reçois une seule fois tes récompenses d’événement et l’or du classement.
+- Sur le podium, tu gardes l’arme ramassée en match et la fumée ne cache plus les soldats.
+- Le jeu garde ton profil et tes réglages intacts s’ils viennent d’une version plus récente.
+- Si l’horloge recule, tu gardes tes défis en cours et tes points de la semaine.
+- Si l’une des deux touches d’une action est illisible, l’autre reste utilisable.
+- Le jeu garde moins de sons en mémoire quand tu enchaînes les cartes.
+- Grande bataille : on descend plus vite en parachute, puis la voile freine près du sol. Les hélicoptères de transport évitent les drapeaux trop gardés, et leurs soldats arrivent presque tous vivants.
+
 ## 29 décembre 2026, 10 h 07
 - Match à mort : les bots en marche regardent moins souvent un mur tout proche quand ils cherchent un ennemi.
 - En Domination, les repères A, B et C dégagent la visée. Une zone disputée ou perdue est signalée une seule fois.
@@ -920,25 +955,4 @@ nouveautes
 - Domination : les bots se battent de nouveau sans quitter leur zone.
 - Pendant que tu revois ta mort, tu peux changer d'équipement.
 - À l'armurerie, le mur montre bien la grenade, la mine ou le stim que tu choisis.
-
-## 28 décembre 2026, 18 h 34
-- **Nouvelle carte, Le Téléphérique** : une petite station sous la neige pour le 5 contre 5, avec sa gare, son chalet et son garage.
-- **Franchir un rebord** : saute vers un muret, une caisse ou un quai et ton personnage passe par-dessus. Les bots le font aussi.
-- **Signaler** : avec T ou un clic sur la molette, montre à ton équipe l'ennemi ou l'endroit que tu vises. Parfois, un équipier t'en montre un que tu n'as pas vu.
-- **Événements** : la Trêve d'hiver est ouverte jusqu'au 5 janvier, avec trois défis, une caisse spéciale pour chacun et un skin légendaire si tu réussis les trois.
-- **Boutique** : un skin en promotion chaque semaine, quatre autres chaque jour, un cadeau par jour, et les caisses au même endroit. Tout se paie avec l'or gagné en jouant.
-- Choisir sa partie, sa carte et ses règles se fait comme à l'armurerie : une seule rangée en bas de l'écran.
-- Carrière plus claire, avec une page pour tes trente derniers matchs et un classement chaque semaine.
-- Un insigne militaire par prestige, qui gagne un galon tous les dix niveaux et se voit dans le tableau des scores.
-- Les fusils à pompe tuent plus vite de près, les autres armes un peu moins vite. Plus de recul au VS-9, à la Stan Mk2, à la Winster 94, au M1-S et au Viper 44, trop faciles à tenir.
-- Tu réapparais plus souvent à couvert près de tes équipiers, face à une sortie à l'abri des tirs.
-- La Carrière, La Gare et Le Centre-ville : de nouveaux abris coupent les longues lignes de tir, et les passages trop étroits sont élargis.
-- L'Aérodrome : les hangars et la queue du cargo arrêtent les balles, et les bases sont mieux protégées.
-- Les balles ne font plus le même bruit selon ce qu'elles touchent, et chaque lieu a son écho.
-- Une fumigène qui éclate ne fait plus accrocher le jeu, et les soldats lointains demandent moins de travail à la carte graphique.
-- Une grenade ou une mine ne se chevauche plus avec une recharge, un changement d'arme ou un coup de couteau.
-- L'hélicoptère et l'avion se taisent pendant la pause, et un missile guidé rend la vue dès que la partie se termine.
-- En fin de match, tu sais combien de secondes il reste si tu ne reviens plus, et la dernière scène garde sa vitesse.
-- Touches : « Remettre d'origine » ne change plus que les touches du mode affiché.
-- Quitter un match avant la première élimination, juste après un autre, ne peut plus fermer le jeu.
 
