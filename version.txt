@@ -1,6 +1,6 @@
-version 29 décembre 2026, 13 h 28
-fichier adc61da7fa0ad0efb457dc20a299166a60d1ee3ba30ec9a84b301b85e6ca47c6 218922552 BlocAssaut.pck
-morceau b00c733923cca66b1ca5c9a2f78de8e03540c7a63fb3acdce7653bf4c35224df 112 45
+version 29 décembre 2026, 14 h 06
+fichier cbd449deee034ed5171ae490b1cea6f77b272a5156fe77214efb6460140b976d 218924680 BlocAssaut.pck
+morceau 5056a0b8c3364e6b5ba89574648c3128498c0ef40c27e7d409dbad58bce3d748 112 45
 morceau 5170cb7661a5cf65f6aaa4509609596ca1e538876e3ea52a83ef8d5ba58af3e1 272784 259785
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
@@ -103,7 +103,7 @@ morceau 2f5496a597ddfb124908bccdc59e83984486405d12bacb55bd7c1e435f976731 337328 
 morceau 069e85c25a079dced6b1b9b7cf4456ce324b994c7b87a5d8f1aa1f0ca61d4e5e 322080 312762
 morceau de9113deac78988be33ffa424a73d94967c10b4dfb0455ea61223099655d7155 1162800 1121793
 morceau bed3c0101d20ea53c35fc7c0754e5ddae841d0bf909330640b1988e52b4f4ea6 286144 266374
-morceau 65233923bbb8b923dcc1f7255b41208c4c2422741bb815ee24cb69003e24425e 62256 59403
+morceau f646a6e1d19b7808ac421c88e967f2cf0f210c34e4ca2cd81c69b4383bf74236 62256 59408
 morceau 06249b0ee6f10f1a7c61869b929eca2c2fcca01e70ecf067367683896420d9d4 96816 90379
 morceau ebc8766a2b45d50770d53e982177cf69fc36faf458f14772a063e4c033312bd0 51792 49259
 morceau a623fa38366f8b28e31ea7428f2fe877a95093d26f82701678bc33825127f843 140320 133153
@@ -277,12 +277,13 @@ morceau 2932008c8858dc85aa93803c63d1e6726334c326a5eb30ecfb1b2c16dd02701e 256 214
 morceau 804d517c055b9b7b9aeb7e494dafb32b95282deea1d2459d8286fb4fec0625f5 699120 513303
 morceau 136e0830a64419cbeedaba693080c4581b90344bdb7d9cadd20801edba546c8a 256 212
 morceau b572cbe84ec567d0324b8cc6944a3d1d6bb74401ace9dbb41d85713197e394ab 1398192 1130156
-morceau b090859ad7a973e883f55684f1ae38deb427a1e22120a6bfca0f70f517e54b87 408384 394396
+morceau 6aeb62c83ed5714f22e25c2e3a79bc03158141bd934662cc4440e22ef9b98ecc 408336 394385
 morceau 42132d930e009eeefded20c769df33aea2c254925ff491ee2e47adba742ff8b9 209648 204481
 morceau 90c429e68d63848019eb4f384a8b593132c225276fbed20af04f2f01578d7e08 72896 70925
-morceau b7477aa42b8ebea4ac153fc3abdcead7815f5c05849c554c91a7510175a485d3 110144 108032
-morceau bd3c3ea942193aef12d4c5874eb86e7b046171bd0f659e1692cc949665385fa2 477840 466162
-morceau 7e4d9b7da7b7130875a95d02737d58057d2e798f0fab2b44d0e0f36bced961c2 174928 170734
+morceau 1397d3517a8ea2408cc807eec95deef5d35f5bc4a37ab58103bbc77fbf170b69 68336 67258
+morceau a8edbcd395c66b9f9214b67a5c6427bfb756a48e8d298cb2760ece49f0bf0fe1 41792 40727
+morceau 549b023486540d92473c8e5d50f94b12947d9ea2bcb70adbece0308f9f41642d 480016 468221
+morceau 6d34fc02ddad1485682d8b923ef53b5fe3108c0f46c5110fc032aee3b3456fe4 174944 170737
 morceau bede90b20439de1a9c81b4fb7e724f73a4144a66630bfc6b570fa142556bc2e4 62976 62567
 morceau b9d7c67507202cce0e72b26ff1a52c4d73403c3b02c61815f91b43bd7432e280 1317840 1288849
 morceau 199793b5fc0286e849c09bf953484510af51430fe749d025491cf5678997901f 450272 396640
@@ -636,10 +637,10 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau 23382020536cfba82a6e5ec7afefc3d05baa00cbff64871811a0d93601fad55c 455864 202662
-fichier 81466212d342d6627b3ae7e5ab59e20c97017a6b4e3cc807e401bfd19dd53230 10742272 bloc.windows.template_release.x86_64.dll
-morceau b021f0e5e57718d1061cb7540fe6608a976fd5e500417a64548282a040aeb68c 8388608 4061282
-morceau 42f3a15da71af0de19e5e2bf8be404502e75fbf5cf33614d26f8484949fd4c77 2353664 786450
+morceau 903d0db0523c50c7331d82303d7a488c490bd4fef7b35d766f25db785ce23a62 455864 202660
+fichier 3ee7d742d25fb417f23d1015995bd0f09022a85df8a062d5caf157b9056fd02a 10790400 bloc.windows.template_release.x86_64.dll
+morceau 8d45741d7613312e631a41d4ae24e1332b404bbf92a92aacef27b9c8c9d31bea 8388608 4062050
+morceau cea6675355a413868f78a69741469af4ec5db697808f48a1cce38518b16641b4 2401792 809606
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -675,6 +676,27 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 14 h 06
+- À 10 contre 10, les impacts suivent la matière du sol et le relief des talus.
+- Les tirs font jaillir l’eau du ruisseau et de la mer.
+- On entend mieux les balles qui frôlent l’oreille et on distingue deux tireurs côte à côte.
+- Les viseurs du P-19 et du MAK-10 sont plus proches de l’œil.
+- On voit mieux le point rouge de la lunette courte sur le RM-87, le VS-9 et la Winster 94.
+- Le trait rouge de la lunette courte est plus épais sur l’Ozi, le M1-S et la Stan Mk2.
+- Au Port, les bots peuvent monter à bord des deux chalutiers.
+- En 5 contre 5 au Port, les barrages protègent mieux les départs et les zones de Domination.
+- Au Port, on distingue mieux le bord des quais et les rochers près des chemins.
+- Moins de saccades quand tu ramasses une arme ou changes d’équipement.
+- Un appui bref sur saut suffit pour passer le ralenti de fin de match.
+- Tu retrouves tes défis en cours même si ton profil tarde à s’ouvrir.
+- Au Village, on passe debout de la maison du pêcheur au sentier et sous les arcades.
+- Des caisses protègent les départs et coupent les tirs vers le kiosque.
+- En Domination à 5 contre 5, A et C se prennent au bout de la rue haute.
+- Les bruits de pas ennemis restent bien mis en avant lors des ralentis d'un joueur de l'équipe rouge.
+- Les signaux d'interface (touches, éliminations, médailles) ne sont plus coupés au cœur des fusillades à dix contre dix.
+- Les annonces radio de temps restant ne se déclenchent plus à tort au début d'une nouvelle partie ou manche.
+- En 5 contre 5, la petite carte fixe montre le terrain réduit, avec les zones et les joueurs au bon endroit.
+
 ## 29 décembre 2026, 13 h 28
 - Le Port est devenu un vrai port de pêche au creux d'une côte rocheuse : un quai sous la grue, un ponton au-dessus de l'eau, un passage creusé sous le phare, deux chalutiers en cale sèche dont on peut prendre le pont, et un hameau de pêcheurs sur la hauteur.
 - Le Village ressemble enfin à un village : des rues qui tournent entre des maisons serrées, un belvédère au-dessus de la mer, une rue haute qui domine la place, un lavoir, un sentier de falaise et des passages voûtés pour surprendre ceux d'en face.
@@ -982,8 +1004,4 @@ nouveautes
 - Le Centre-ville : un mur déplacé dans la rue haute supprime un recoin étroit et protège la sortie des bases.
 - Tous les skins légendaires et mythiques sont redessinés, sur les dix-neuf armes : Phénix, Kraken, Masque d'Oni, Pharaon, Borne d'arcade, Faucheuse, Totem... L'arme entière est taillée dans son thème.
 - Trois nouveaux légendaires dans les caisses : Dragon écarlate (MR-16), Grand blanc (M1-S) et Squale rouge (Kar-98).
-
-## 28 décembre 2026, 22 h 42
-- Les balles s'arrêtent sur ce que tu vois : plus de zones invisibles autour des camions, des tas de bois, des cheminées et des toits, sur toutes les cartes de match et en Grande bataille
-- Grande bataille : au moment de partir, la case « Arme » montre toutes les armes que tu as débloquées
 
