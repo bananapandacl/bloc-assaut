@@ -1,6 +1,6 @@
-version 29 décembre 2026, 7 h 59
-fichier 38e8af9ca9109f86102888a97e2fed3de8d448f36017fedb205790cde78cfd10 272922008 BlocAssaut.pck
-morceau 54c7c6a1dc73b608ebe7878e872acb9f73e43ba0a393e53abc475942be3251e6 112 45
+version 29 décembre 2026, 8 h 04
+fichier 28032126f480de8bbceb5760b6266a4d1489cf102065abfac870c8106e9dfec3 272907448 BlocAssaut.pck
+morceau 49007d140a67a387bce12fd190746152d744044df7af094b050950c8da81c533 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
@@ -400,7 +400,7 @@ morceau 3c4ba3d30891bf81747adde269752dc6f8a0f756c75d18700735ba15922141b2 352432 
 morceau a56e2ec3085da1dcb5a3d95586d71f5701491db89d384f9ae0328d42345e82f2 62448 49013
 morceau 4e3f2e44e7949422ae886bfa7ad80ea20708f398265d9f3a6021507c085a4684 106160 90359
 morceau b8f17479b2d6c86c2b6be34ca7a30ddcd8266895428668b2602524c1c1a63b31 191168 141138
-morceau 75910b09bbfddf4339723e710c39c125b6a5e3cef0183ab2c0c5b6fb90db2bf7 512480 422651
+morceau 32ca96424bba106b442d974f3524b1a08445c0a9284eef1b2ea7766f92dd8b3d 497920 406440
 morceau 668fdd094d503392aa61859bcc528ac3f8cd42320b912bba266ed6eee33bfd1e 17568 12161
 morceau 57d2c70efc0d7a16d144497e196c9c0aac942f4767989e664f33d0627fc2e7b3 209920 177218
 morceau df76cc77f169486295c39c7bf4044f567aa1fc235523ee0ece2cb60656dcde4a 294400 230013
@@ -662,7 +662,7 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau 4a67b76f453f00d6538c823bbad81737438e00d3e1cde0dc6ecf3719312aa776 111936 34674
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau 30889b3b6c5349cdd3ad27028e9128406de9fda58979adfec1affa70fa587b2a 455704 202650
+morceau 642c753d2b7d1afbabff48616df219fec79da4cd0c95534781a9cc250a9d6058 455704 202647
 fichier 01676a963fb9f142f62be48e28ac054d623fc714b4c43fa7622d8aaf9bc77306 9890304 bloc.windows.template_release.x86_64.dll
 morceau f7d23bd1526f5302660eb8b1dedf163b20fc769e0649e80ab890aa6951dad372 4730293 2364124
 morceau 32f8384c781912a93b1109e29d54e2add654aee42297ab2a6f4c8ff8b1c8282a 5160011 2074925
@@ -701,6 +701,9 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 8 h 04
+- Les drones de reconnaissance ont enfin le bruit d'un gros drone militaire : un vrai drone de surveillance à hélice, enregistré en vol.
+
 ## 29 décembre 2026, 7 h 59
 - En 10 contre 10, seules les sept grandes cartes sont proposées. La Station, La Scierie et Le Téléphérique, trop petites pour vingt joueurs, restent en 5 contre 5 et en Destruction.
 
@@ -1023,20 +1026,4 @@ nouveautes
 - Réglages, page IMAGE : finesse de l'image, ombres, lissage des bords, coins sombres et halo se choisissent un par un, en plus du niveau de qualité.
 - La dernière élimination rejouée respecte le silencieux et le cache-flamme : plus de traînées ni de flammes en trop.
 - Le mousquet ne laisse plus tomber de douille.
-
-## 28 décembre 2026, 13 h 04
-- Les cartes bougent : poussière dans le soleil, feuilles et papiers au vent, fumée des cheminées, oiseaux au loin, câbles et linge qui se balancent (coupé en qualité Légère).
-- Nouvelle carte : La Gare, un dépôt ferroviaire à l'abandon, avec ses quais couverts, ses wagons et ses ateliers.
-- Le Port : flaques aux bords naturels, lettres peintes dans les plis de la tôle, vraies portes de conteneurs, fenêtres d'atelier en retrait, marches en grille, coulures de rouille sur les cargos.
-- Partie personnalisée : dans le choix de la partie, règle la durée, le but, le niveau des alliés et des ennemis, les armes permises et l'attente avant de revenir.
-- Tes adversaires et tes équipiers ont de vrais pseudos et un niveau, et tu en recroises certains d'un match à l'autre.
-- Tous les menus se parcourent aux flèches, avec Entrée pour choisir ; B ouvre l'armurerie depuis l'accueil.
-- Changer de mode, de taille d'équipe ou de difficulté ne fait plus perdre ce que la partie avait donné au défi, et un défi réussi ne peut plus être effacé.
-- Échap ferme d'abord la fiche d'achat d'une arme.
-- La page Carrière compte les zones prises, et le couteau ou la grenade peuvent être ton arme préférée.
-- Au fusil à pompe, le son d'élimination à la tête ne se trompe plus.
-- La cartouche se voit dans la main quand tu recharges le fusil à pompe.
-- La Carrière et La Prairie : outils, bois empilé, palettes, sacs, bidons et gravats au pied des murs.
-- Launcher : une nouvelle version y apparaît dans la minute, sans avoir à le fermer.
-- De vrais ciels sur La Prairie, La Carrière, Le Port et Le Village, et un soleil plus franc avec de vraies ombres.
 
