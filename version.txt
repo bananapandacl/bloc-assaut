@@ -1,4 +1,4 @@
-version 29 décembre 2026, 22 h 49
+version 29 décembre 2026, 23 h 26
 fichier 305654a289e4994b60d51ddb96fe99f610d53c1798c4e4ec35d36e0f208daf7f 222827904 BlocAssaut.pck
 morceau 14ceb5eef34046803a3987a858cb71a6f54978cfa7a32a820ca99884f3e4c506 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
@@ -643,9 +643,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 4b4482469f33557c7efb7e08e7798f6d318e65d78861032ca9c17af1e0dcdf06 129408 39381
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau ad9d9739ef6c38411dd179f8cf98e90f30be90904ddc2c7ce4f7fb72a048a851 521024 230193
-fichier 899f49749300abc02d90ec60eeec764266bb2b5773d21324fac8cf338ad1aabb 12320768 bloc.windows.template_release.x86_64.dll
-morceau 8ed263f3ae04ac30952b6106196a88f0172906d5fb145221d6694c5c04b4793e 8388608 4234127
-morceau 814f5801a3ce226bfccce43d4da2f0a357721af640a955b182e4196bf598e18e 3932160 1366561
+fichier 1851ebd8be0b2baec913b70f4506e39375f5335ffd8732bf538b5119a01f8e12 12369920 bloc.windows.template_release.x86_64.dll
+morceau 87764d37ba519126962d5450c2bd43691071b28f9ffe41470838df2b580e527f 5013317 2528257
+morceau 9020d9dbbede5a160025cd529d42b12cc16f803a54fd13974b6e93d6717fe19e 7356603 3096090
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -687,6 +687,18 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 23 h 26
+### Grande bataille
+- Choisis l'équipier que tu rejoins, même dans son véhicule ou en hélicoptère.
+- Vise un ennemi et appuie sur T, son repère reste huit secondes à l'écran et sur la carte.
+- Une Grande bataille terminée compte jusqu'à trois matchs dans les défis.
+### Menus
+- Boutique : une breloque différente chaque jour, souvent à moins 20 %.
+- Chaque événement a sa breloque à gagner, par un défi de Grande bataille. Tu peux aussi l'acheter certains jours en boutique.
+### Bots
+- Les bots lancent mieux leurs grenades par les fenêtres, les portes et les passages.
+### En jeu
+- Les autres joueurs réagissent chacun à leur façon, bougent la tête à l'arrêt et ont parfois leurs manies. Leurs pseudos sont plus variés.
 ## 29 décembre 2026, 22 h 49
 ### Cartes
 - La grande carte (N) ne couvre plus la vie, les munitions ni l'état des zones. Les positions signalées ne passent plus sur le score.
@@ -1437,39 +1449,3 @@ nouveautes
 ### En jeu
 - Touches : « Remettre d'origine » ne change plus que les touches du mode affiché.
 - Quitter un match avant la première élimination, juste après un autre, ne peut plus fermer le jeu.
-## 28 décembre 2026, 17 h 44
-### Cartes
-- La Prairie, La Carrière, Le Port, Le Village et La Gare sont refaits en blocs, et La Gare est agrandie.
-- Nouvelle carte, La Scierie : petite, pour le 5 contre 5, avec son parc à bois, son hangar de sciage et un séchoir à traverser.
-- Destruction : deux sites sur La Gare, La Station et La Scierie.
-### Armes
-- **Ton compte repart de zéro** : niveau 1, sans or, avec les armes de départ. Tes réglages et tes touches ne changent pas, et une copie de l'ancien compte est gardée.
-- Trente camouflages apparaissaient tout noirs sur les armes en blocs : leur dessin est revenu.
-- La mire métallique ne cache plus le point rouge : elle se rabat dès qu'un viseur est posé. La main avant tient vraiment l'arme, sous le canon.
-- Deux équipements par vie : un sur G (explosive, collante, mine) et un sur A (stim, fumigène, aveuglante). Les bots s'en servent aussi.
-- Tirer en marchant ou en sautant est bien moins précis, et il faut le temps de ramener son arme après un sprint.
-- Une balle reçue fait sursauter la visée, la tienne comme celle des ennemis.
-- Plus de recul au VS-9, à la Stan Mk2, à la Winster 94, au M1-S et au Viper 44. Le Mousquet est moins précis de loin, la MG-60 monte moins.
-- Les soldats bougent mieux : ils se penchent en courant, regardent leurs mains en rechargeant, et les morts ne se ressemblent plus.
-- Le couteau est refait : une lame en blocs, deux gestes, et tu te jettes sur un ennemi proche en face de toi.
-- Tu vois ta main lancer la grenade, et tes sauts et tes glissades se sentent davantage.
-- Deux nouveaux camouflages, Galons et Faille. Tous les dix doublons, tu reçois un skin manquant.
-- Une arme achetée en avance coûte plus cher, et son prix baisse pendant le dernier niveau.
-### Bots
-- Une fumigène cache vraiment, même des bots, et ils tournent la tête quand une aveuglante va éclater.
-- Domination : les bots finissent les zones qu'ils ont commencées, gardent les leurs et contre-attaquent plus vite quand ils perdent.
-- Les bots se regroupent après des pertes, évitent les passages où plusieurs sont tombés et partent en décalé au coup d'envoi.
-- Dès le niveau Normal, ils retiennent tes habitudes : si tu campes, ils te contournent ou te délogent à la grenade.
-- Au sniper, ils réarment à l'abri et changent de poste après un ou deux tirs.
-### Fin de match
-- À chaque mort, tu revois l'action par les yeux de celui qui t'a eu. En fin de match, c'est la meilleure action qui passe. Saut pour passer.
-### Menus
-- Armurerie refaite : ton arme en grand au milieu, une seule rangée de choix en bas, une étape à la fois. Tes skins se mettent avec les camouflages.
-### Sons
-- Les coups de feu et les pas résonnent selon l'endroit, et chaque sol a son bruit : pavés, terre, gravier, bois, métal, eau.
-### Missions
-- Histoire, agent Cormoran : une vraie mission de furtivité. Si on te repère, elle est annulée et tu reprends au dernier objectif.
-### Fluidité
-- Beaucoup moins de triangles à afficher : le jeu est plus léger sur toutes les cartes.
-### En jeu
-- Domination : la jauge dit si tu neutralises une zone ou si tu la captures.
