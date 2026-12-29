@@ -1,6 +1,6 @@
-version 29 décembre 2026, 9 h 35
-fichier d959f56443f93f8c08f58351b9a2be677b3f0c56c1394b336d8e4be04b14772d 218913316 BlocAssaut.pck
-morceau 251569e98a04fa4e534e77550e9bee3305ce3b4bc169f8b624fd1d83fec293d3 112 45
+version 29 décembre 2026, 10 h 07
+fichier 08242b9fc8880303b4151817c5ae71b23204d26319802fcdad2f8ba88038ba13 218927480 BlocAssaut.pck
+morceau a4d4835f1e946bf4651dc7c2aa1f8b180556be8f6c60e7d78ae194c959a28d89 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
@@ -397,7 +397,7 @@ morceau 8f459021066f58280be2d04752d825840ad6bfd34fa1fdfa574bc51e46118eac 281856 
 morceau 3c4ba3d30891bf81747adde269752dc6f8a0f756c75d18700735ba15922141b2 352432 253092
 morceau a56e2ec3085da1dcb5a3d95586d71f5701491db89d384f9ae0328d42345e82f2 62448 49013
 morceau 4e3f2e44e7949422ae886bfa7ad80ea20708f398265d9f3a6021507c085a4684 106160 90359
-morceau b8f17479b2d6c86c2b6be34ca7a30ddcd8266895428668b2602524c1c1a63b31 191168 141138
+morceau 816feafed03bc0ccdfff86ef2d0f755cd043586864d86b43679430343b033861 205120 152989
 morceau 32ca96424bba106b442d974f3524b1a08445c0a9284eef1b2ea7766f92dd8b3d 497920 406440
 morceau 668fdd094d503392aa61859bcc528ac3f8cd42320b912bba266ed6eee33bfd1e 17568 12161
 morceau 57d2c70efc0d7a16d144497e196c9c0aac942f4767989e664f33d0627fc2e7b3 209920 177218
@@ -638,12 +638,12 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau 4a67b76f453f00d6538c823bbad81737438e00d3e1cde0dc6ecf3719312aa776 111936 34674
+morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau 9f2514c2d9f11cb86f71362390b28d2544daf562c66c6ffdff37904f968a5993 455684 202583
-fichier b678bb3ac132c6e10eb83aaddafe5a5ae566081c38842c0c580ae9ce3468d805 10238976 bloc.windows.template_release.x86_64.dll
-morceau 8d51b2f8c003f0cf627140992f3143c337c97c07b7e79f4ab445676061040d45 8388608 4004963
-morceau f1af7100dcd1dca0157abf993de6ad5eacd52ba2bee5f50f9ceba042bf196808 1850368 592764
+morceau e08ef0a6ab57acfb35ba19887c11134324bcfd046c37cd9b9e4648db51e65f9b 455864 202698
+fichier 8b7649ca085cb1045d61f07d291dbb155062d7b2b8b2372085bf4015d63c90a2 10449920 bloc.windows.template_release.x86_64.dll
+morceau d358aee5017acac88faf7008443a29a3f5dd70e441da5a08d398f81faf35d765 8388608 4027747
+morceau a1307663925851f2b92eb440a54bd65e97abc4cf66f978ab48431760ba6485b6 2061312 671426
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -679,6 +679,45 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 10 h 07
+- Match à mort : les bots en marche regardent moins souvent un mur tout proche quand ils cherchent un ennemi.
+- En Domination, les repères A, B et C dégagent la visée. Une zone disputée ou perdue est signalée une seule fois.
+- En match à mort et en Domination, une flèche indique d’où viennent les tirs.
+- Le compteur de balles prévient quand le chargeur est presque vide et montre la progression du rechargement.
+- La boutique indique quels skins tu possèdes, lesquels sont équipés et lesquels tu peux acheter.
+- Chaque caisse affiche les chances exactes du prochain tirage et l’or rendu en cas de doublon.
+- Au dixième doublon, le skin offert peut venir d’une autre arme si la tienne est complète.
+- Les tirs d'hélicoptère qui reviennent sur la carte s'arrêtent sur le relief et les bâtiments.
+- Les balles tirées vers le ciel à travers une ouverture ne s'arrêtent plus en plein air.
+- Les balles ne traversent plus certaines parois du décor.
+- En match à mort et en Domination, la flamme du canon laisse la mire dégagée.
+- Les douilles et les éclats rebondissent sous les plafonds.
+- Les tirs soulèvent de la poudre dans la neige et font des étincelles sur l’acier.
+- Au stand, règle ton arme sur place et compare les dégâts et le temps pour abattre une cible selon la distance.
+- Le mur de gauche montre les impacts et le recul de tes deux dernières rafales.
+- Abats cinq cibles contre la montre et bats ton record.
+- La fiche de chaque arme indique les prochaines pièces, les camouflages et les skins à obtenir.
+- Choisis un objectif dans l’armurerie ou la carrière et retrouve tes progrès en pause et au bilan.
+- En match à mort et en domination, la fin est plus courte. Entrée mène au bilan.
+- Le bilan affiche aussitôt ton expérience. Ouvre le tableau pour voir tes déblocages.
+- La première carte du match suivant reste à gauche, même quand elle est seule.
+- Tu gardes ton élan en glissant le long d’un mur.
+- Sauter devant une caisse ne coupe plus ta rafale.
+- La caméra monte plus doucement quand tu sautes depuis une marche.
+- La croix du KSR-338 et la pointe du Kar-98 ressortent mieux dans l’ombre.
+- Le bord de la lunette s’assombrit en douceur et suit le mouvement du verrou.
+- Avec le mousquet, tu vises à la mire.
+- En 10 contre 10, le PC fait moins de calculs quand plusieurs bots cherchent leur chemin.
+- En Match à mort et en Domination, les premiers tirs, les grenades et les changements d’arme causent moins d’à-coups.
+- Le tableau des scores et la pause s’ouvrent plus vite.
+- En Domination, les bots rejoignent les bonnes zones quand tu gardes la carte du match à mort.
+- Les bots franchissent les mêmes rebords que toi et ne tirent plus en grimpant.
+- En Domination, le résultat de ton missile apparaît sous les zones.
+- Tes bonus déjà gagnés gardent leur touche quand tu changes tes choix.
+- La frappe aérienne commence au point visé. Un toit te protège des explosions venues du ciel.
+- Après un tir de missile, tu retrouves ta vue et tu sais si tu as touché un ennemi.
+- Le grand Téléphérique est plus léger à afficher : un cinquième de triangles en moins environ.
+
 ## 29 décembre 2026, 9 h 35
 - Le jeu prend 54 Mo de moins sur le disque.
 - La Prairie, La Carrière, Le Port et Le Village demandent une centaine de Mo de moins à la carte graphique, sans rien changer à l'image.
@@ -902,32 +941,4 @@ nouveautes
 - En fin de match, tu sais combien de secondes il reste si tu ne reviens plus, et la dernière scène garde sa vitesse.
 - Touches : « Remettre d'origine » ne change plus que les touches du mode affiché.
 - Quitter un match avant la première élimination, juste après un autre, ne peut plus fermer le jeu.
-
-## 28 décembre 2026, 17 h 44
-- **Ton compte repart de zéro** : niveau 1, sans or, avec les armes de départ. Tes réglages et tes touches ne changent pas, et une copie de l'ancien compte est gardée.
-- À chaque mort, tu revois l'action par les yeux de celui qui t'a eu. En fin de match, c'est la meilleure action qui passe. Saut pour passer.
-- Trente camouflages apparaissaient tout noirs sur les armes en blocs : leur dessin est revenu.
-- La mire métallique ne cache plus le point rouge : elle se rabat dès qu'un viseur est posé. La main avant tient vraiment l'arme, sous le canon.
-- La Prairie, La Carrière, Le Port, Le Village et La Gare sont refaits en blocs, et La Gare est agrandie.
-- Nouvelle carte, La Scierie : petite, pour le 5 contre 5, avec son parc à bois, son hangar de sciage et un séchoir à traverser.
-- Armurerie refaite : ton arme en grand au milieu, une seule rangée de choix en bas, une étape à la fois. Tes skins se mettent avec les camouflages.
-- Deux équipements par vie : un sur G (explosive, collante, mine) et un sur A (stim, fumigène, aveuglante). Les bots s'en servent aussi.
-- Une fumigène cache vraiment, même des bots, et ils tournent la tête quand une aveuglante va éclater.
-- Domination : les bots finissent les zones qu'ils ont commencées, gardent les leurs et contre-attaquent plus vite quand ils perdent.
-- Domination : la jauge dit si tu neutralises une zone ou si tu la captures.
-- Les bots se regroupent après des pertes, évitent les passages où plusieurs sont tombés et partent en décalé au coup d'envoi.
-- Dès le niveau Normal, ils retiennent tes habitudes : si tu campes, ils te contournent ou te délogent à la grenade.
-- Au sniper, ils réarment à l'abri et changent de poste après un ou deux tirs.
-- Tirer en marchant ou en sautant est bien moins précis, et il faut le temps de ramener son arme après un sprint.
-- Une balle reçue fait sursauter la visée, la tienne comme celle des ennemis.
-- Plus de recul au VS-9, à la Stan Mk2, à la Winster 94, au M1-S et au Viper 44. Le Mousquet est moins précis de loin, la MG-60 monte moins.
-- Les soldats bougent mieux : ils se penchent en courant, regardent leurs mains en rechargeant, et les morts ne se ressemblent plus.
-- Le couteau est refait : une lame en blocs, deux gestes, et tu te jettes sur un ennemi proche en face de toi.
-- Tu vois ta main lancer la grenade, et tes sauts et tes glissades se sentent davantage.
-- Les coups de feu et les pas résonnent selon l'endroit, et chaque sol a son bruit : pavés, terre, gravier, bois, métal, eau.
-- Histoire, agent Cormoran : une vraie mission de furtivité. Si on te repère, elle est annulée et tu reprends au dernier objectif.
-- Deux nouveaux camouflages, Galons et Faille. Tous les dix doublons, tu reçois un skin manquant.
-- Une arme achetée en avance coûte plus cher, et son prix baisse pendant le dernier niveau.
-- Destruction : deux sites sur La Gare, La Station et La Scierie.
-- Beaucoup moins de triangles à afficher : le jeu est plus léger sur toutes les cartes.
 
