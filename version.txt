@@ -1,6 +1,6 @@
-version 29 décembre 2026, 3 h 36
-fichier d6e11c1ecd0fa4f508faa6fd3d561da0fd9fab3c7f1b4f5b666fb0e87aac169f 272886824 BlocAssaut.pck
-morceau 046647795632bb9c86fa2b942ee3f5c97770c02c19172922bfcfc22f5094bf1c 112 45
+version 29 décembre 2026, 4 h 36
+fichier 64fb732ff120956b40c5e101b5b58c95a6ac3c1d44be4fafe42c9cc62e2b4820 272887192 BlocAssaut.pck
+morceau 63dadd792c1a7e948d1741d376a0ca4217b6d0df7d79e25a73a62b0cec32f5d0 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
@@ -200,18 +200,20 @@ morceau b4506f3d40d0c5d8ce515375f4a643197dd8547550659158db1e3619c7e5bd88 245264 
 morceau 20e766cf412563acc7b5d935395973402a785c546ff9f6f9b01f67b1a0e3cb07 5984 5782
 morceau 563ea2373b860d5eb7215c037dd5ef753a8e11356a4af070a533ec2b2b192535 359696 355320
 morceau 59b454267291fc726ff9d9c79926d452557feb63b8333a5e5c6fe8ef719f9dd6 69264 67233
-morceau 8145403f2b34c2bcf885896a78c9d5db2ac4a6fe6f152953af36afcc625a186b 387472 374948
-morceau 126badaca22a5d3daf16f3b1e394698d9ed93d3a6f47ebdb389bef9425ec360f 527344 511023
+morceau ac7efad87971bb1906293d19549f6194ad82444d76cff2fc539c55bd8ada66e3 387520 374907
+morceau 0548f8477b355080e570a520da14710c14df03518a965aa9da4cad121ff6a5c2 429360 416202
+morceau a7bce4851c25a76383edb6d9c168ce4c298fd94166686db9df2bc759b23af801 97824 94664
 morceau db927bf86d44a5dcd3e4ab1a5b89810c4ac0e8b52f3c5afe9896b60e04c10f00 293984 285936
 morceau cb35aa85011852a60505bcc91d97d515ddf811426c8cc9f0b64f65de36dbd027 156272 151475
-morceau 019846b5d632288abc382d77062b9ad8828d6b74fc998bce37b4c3d8081df8c5 374448 365609
+morceau c0b6bb5417de959eec203d113dd6ebce669f164b836533d1c7dab80d87a38bb3 222992 218172
+morceau 4792901162685ac54fbc9cdf759d46063ab44751f240c7935e7d97d42d3152ad 151600 147570
 morceau 058ab547abc1c07354908e55a66f287b2e5774286a815eb7c6678db7bf5151fe 444928 433840
 morceau b82566d2d4c785dcc8bc2e2e9bf7cc9ce6fd46e0424b70bc0f7992e5eaf4ee1a 6640 6376
 morceau 5f483072c7bc91703f28bce20f8be48de69f6f43dec3d5e881885b6786e04ef3 196864 190706
 morceau 36b0f30ee12860a7dbe166b8f309c13e98894595a8c96be5a72b51e4404db444 801264 777404
 morceau 27a4dc8bd3c830e89f643bbb4294ce7e259edff597677235a3a9401cd448b0dc 128368 121762
-morceau b29c22bdf79ba3b26e15cad3e21fb2bc478e55933dc97075ff191ed5fa7b320c 334384 322477
-morceau d5fd76abeaaf4383116982fd9ed2e539993799059f06205b2922c3a8d4799b64 460848 449501
+morceau 100badafb64b120aa66e2683e7557663e68a4f247b48d269937698080aba272d 334608 322697
+morceau 6a98b54c61ba0159873ade5407c9586220956bd838d5a5e41542a2f5429c71a1 460960 449606
 morceau b342476339b8d7792f49abe90f3b9d8dabed6f8772bdd5ca90fd86b2438566e8 176 160
 morceau d42aaeda98a0917d20def1b95b1d75d4797c66ee01988eb73b71de1cb73a32ec 409440 407427
 morceau 29e28aab171b1cf1ed08aaf2f189aa6118061d66fe0c458fc4374a2ee4bf141b 195328 190746
@@ -659,10 +661,10 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau b5df7004ae6446d4e551d427b81676177cc10cb44d35214b5cba993903396abe 111552 34527
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau 06d53fa23c5216053782227b477d8cddaeeeec7163d6a61d06154cdb56b25024 454312 201986
-fichier 94364d46a9d9f1d854472b880a71f5d78d2ad0a0f53fc77e7df123b08b1048a0 9475584 bloc.windows.template_release.x86_64.dll
-morceau c272d444fffbc3ce8a9dc0ee2540aa25413ebab548a8d50a00b47892db19be73 1777509 892395
-morceau c815fb500b6d4719bfb74ebcf7c6728b7cdaf2727e87fe74ec92c86b47996bc3 7698075 3368995
+morceau 9e7c66d9bb1920b85bf1dce8bf9378ddd1b5b531cb7d3240b194ec8fcb34496c 454312 202007
+fichier c5a7a38f0de7e507ce44c8eefff5bee4755bf4d75bd4e9b80889d26e8090341b 9576960 bloc.windows.template_release.x86_64.dll
+morceau 2c3727c67573d4b9aabd29ecacbcf0f79cd5822eb1e6949875d19b2ca55eb621 8388608 3955725
+morceau 4cdc2621c29b0f288ffbc84861fc5671555e7316d2ae7c6b2d32b459165dd866 1188352 357919
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -698,6 +700,14 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 4 h 36
+- Grande bataille : une deuxième carte, Le Col du Corbeau, avec sa route en lacets, son tunnel et son barrage. Elle se choisit dans le panneau de la Grande bataille.
+- Grande bataille : sur Les Deux Rives, les véhicules rouges ne se coincent plus au centre et les deux camps ont leur chance.
+- Une heure de Grande bataille fait gagner autant d'expérience et d'or qu'une heure de match à mort, quelle que soit la difficulté.
+- Les hélicoptères de transport des bots partent pleins et déposent leurs soldats juste avant un drapeau à prendre, qu'ils vont vraiment prendre ensemble.
+- Cinq skins corrigés en main : quatre bouchaient la mire, et une corne du Dragon écarlate traversait les doigts.
+- Grande bataille : derrière une mitrailleuse fixe, ton arme ne reste plus affichée à l'écran.
+
 ## 29 décembre 2026, 3 h 36
 - Les hélicoptères des bots tiennent bien plus longtemps : ils gardent leurs leurres pour les missiles qui arrivent, se replient quand on les vise et ne s'arrêtent plus au-dessus des drapeaux. Un missile trompé plonge vraiment vers les leurres.
 - Grande bataille plus fluide : beaucoup moins d'à-coups quand ça tire de partout et quand des renforts arrivent.
@@ -1042,15 +1052,4 @@ nouveautes
 - Domination refaite : zones plus lisibles, annonces, A et C plus disputées.
 - Le Port et Le Village ont de vraies matières.
 - Le premier moment du match ne saccade plus, et un plantage en changeant de mode est corrigé.
-
-## 28 décembre 2026, 11 h 20
-- Un launcher met le jeu à jour tout seul et montre les nouveautés.
-- La Prairie est agrandie pour le 10 contre 10, et La Carrière a deux nouveaux passages.
-- La Vallée, La Carrière et la région du mode Butin ont de vraies matières.
-- Les bots tirent aussi de loin, et se placent selon leur arme.
-- Nouveaux sons quand tu touches, quand tu touches la tête et quand tu élimines.
-- Le mode Butin contient maintenant toutes les armes.
-- Tous les menus peuvent se faire au clavier.
-- Un plantage en quittant une partie est corrigé.
-- Armes, gants et manches ont de vraies matières, et les crosses se voient enfin.
 
