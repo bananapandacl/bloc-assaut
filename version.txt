@@ -1,10 +1,11 @@
-version 29 décembre 2026, 16 h 10
-fichier cbd449deee034ed5171ae490b1cea6f77b272a5156fe77214efb6460140b976d 218924680 BlocAssaut.pck
-morceau 5056a0b8c3364e6b5ba89574648c3128498c0ef40c27e7d409dbad58bce3d748 112 45
-morceau 5170cb7661a5cf65f6aaa4509609596ca1e538876e3ea52a83ef8d5ba58af3e1 272784 259785
-morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
+version 29 décembre 2026, 16 h 45
+fichier 8018d54f8754c8765c5cbb160cad8308ef76adc467478df9c5a437d88b79d693 219307604 BlocAssaut.pck
+morceau 0830a5082c12c506fc44cb689e2be49a4c2aac5b7a7358b73ee9905f15c2b872 112 45
+morceau f9888c6795dff815c3bc60c63769a11630dae43cee0c01cc0d64512e08531cde 336592 322512
+morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
+morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
-morceau 3e5e065f743dda5ae24403b5fa50c0da19a0e18f1bda959bcde47cb9e5842919 124416 111669
+morceau 89c57c3ecda9bc69effd2950e7df19eb900b52ecc680979fe63cc23a999489d1 130368 117411
 morceau 060794615196bc874bee19f1b924b51e8337ecc5cebac7e84db467302eb23a17 309008 267609
 morceau f1ce8da8a97c14333ae08ff14166e6e108ef9c8ccfe09f72e5245c7ac1c831c6 957568 947839
 morceau 978f30a74bc2061269ed4cd80d5e656f1bfda6eac694092d77ce66bbd3e4e90c 59152 58428
@@ -194,10 +195,9 @@ morceau 7d98db8e9d81161accb446731d667a17244a2fab015c3a88a03ba82815a6eafa 230368 
 morceau a3d9c478e464793ee101b60ca7a25fcb09c7645fd51ee22726a55c2a46c5e2d4 199584 193004
 morceau 38404114697d8e5a73482e5a6ff9b3eb5fb9aeec7341a40286570d3075366a46 192016 187389
 morceau 168becf356dd41cad011dd99fecb6ae6aa23f8a7795882c66e2d04d66ce74fc0 274816 266950
-morceau 21822fa2f5f820233185e264e5d34af77168463bf63d9830b6aefe9a4e9fa799 1045472 1018167
+morceau fa00b585d14ca38f1203be80a03887c2d138293a37a52be8e750c589bd2cb51e 1044960 1018384
 morceau fe070ef74a85eaa4f96d4abd29d64f3c79a0f7bcf9413dfe00296b1e50aa6c9c 223680 220070
-morceau 7d2d7e52d13357f7c55702b4004f74911ee6a5d1e88e3686a1972258620b951b 292832 282583
-morceau 01bce010a5a51f83d6c8c5ebbc95e2dccfce88eba22f310e63c863f2beca6d02 250656 243235
+morceau f170277881952440a6751939bf1a6ecea772a0cc9f4d95296da7abb207da49bc 542912 525441
 morceau 563ea2373b860d5eb7215c037dd5ef753a8e11356a4af070a533ec2b2b192535 359696 355320
 morceau 59b454267291fc726ff9d9c79926d452557feb63b8333a5e5c6fe8ef719f9dd6 69264 67233
 morceau 6d4507e07d65c69215b9a677786f30d7b9b31ec81cf914a70bdac995eeacd5d9 389600 377115
@@ -277,13 +277,15 @@ morceau 2932008c8858dc85aa93803c63d1e6726334c326a5eb30ecfb1b2c16dd02701e 256 214
 morceau 804d517c055b9b7b9aeb7e494dafb32b95282deea1d2459d8286fb4fec0625f5 699120 513303
 morceau 136e0830a64419cbeedaba693080c4581b90344bdb7d9cadd20801edba546c8a 256 212
 morceau b572cbe84ec567d0324b8cc6944a3d1d6bb74401ace9dbb41d85713197e394ab 1398192 1130156
-morceau 6aeb62c83ed5714f22e25c2e3a79bc03158141bd934662cc4440e22ef9b98ecc 408336 394385
-morceau 42132d930e009eeefded20c769df33aea2c254925ff491ee2e47adba742ff8b9 209648 204481
-morceau 90c429e68d63848019eb4f384a8b593132c225276fbed20af04f2f01578d7e08 72896 70925
+morceau 19467e9474c064032f98397bd2f02f2b62684ab0b619663a84c1fb4710c22370 410576 396947
+morceau cbbd2564a02081f4fd3d6bb4b555d93c4a6b4dd3d6cdf4716d2a83610d5cf394 7264 7090
+morceau 28c4d70cde85c3459be35376cc8c3a0138562f4ef8b61007c36011a8c6d3769e 99264 96968
+morceau c11519b8a0d2d316ba338a6232a61c6dba404877795ab2b403c93d3c0e0ac359 179840 175082
 morceau 1397d3517a8ea2408cc807eec95deef5d35f5bc4a37ab58103bbc77fbf170b69 68336 67258
 morceau a8edbcd395c66b9f9214b67a5c6427bfb756a48e8d298cb2760ece49f0bf0fe1 41792 40727
-morceau 549b023486540d92473c8e5d50f94b12947d9ea2bcb70adbece0308f9f41642d 480016 468221
-morceau 6d34fc02ddad1485682d8b923ef53b5fe3108c0f46c5110fc032aee3b3456fe4 174944 170737
+morceau b3fa6489fa73af0c7e04573ab5aacecd33849686aff85ecf1a101554026fe5f2 123296 119351
+morceau 0e5f52dd4298a296d126bf50756234db793eeddc0424e501308dcc696dc0150d 191680 187460
+morceau 9aaa5d5e25a00b71fa55763101824ed9110f2d885ed3390a255300f426817195 346320 338591
 morceau bede90b20439de1a9c81b4fb7e724f73a4144a66630bfc6b570fa142556bc2e4 62976 62567
 morceau b9d7c67507202cce0e72b26ff1a52c4d73403c3b02c61815f91b43bd7432e280 1317840 1288849
 morceau 199793b5fc0286e849c09bf953484510af51430fe749d025491cf5678997901f 450272 396640
@@ -635,12 +637,11 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
-morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau 903d0db0523c50c7331d82303d7a488c490bd4fef7b35d766f25db785ce23a62 455864 202660
-fichier 49293e8f0f809ffb92dfde79b0b5d62a1410b0db82fd265e9e72b1fadba05d6f 10937344 bloc.windows.template_release.x86_64.dll
-morceau 58f0b07f6bff40b55dca21964b152ea226ab24e2a982951a1aa4ddc955ad0c67 8388608 4066879
-morceau 2eab783d2a97f66ade269ac9c92021a991f9870acfa93f52e6384b25aed32ee1 2548736 882348
+morceau 1924706f012fc8f7b8863e32b1f8f6b81336d6ed7ac9bd5052010187f3dcb699 115008 35873
+morceau 9ad019537388942870cb153a4ef3c19822c9148eb7c2792b7271398a6bbed418 463700 206287
+fichier 5d77d92c82087030ba78b456dc41018b3bb7117ac797518948045b8107c6e1f1 11114496 bloc.windows.template_release.x86_64.dll
+morceau 82d170b66b98d048a61997a2a6d4d1b710b8ddfd6f66e2c9072e8e4ecf046eed 8388608 4078773
+morceau d4265fcdb759c9254de5c9d0542d436531f4b157e21a86729faf4e87ae6d4117 2725888 954634
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -676,6 +677,48 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 16 h 45
+- Les soldats courent et montent les marches sans à-coups : plus de jambe qui se retourne, de corps qui sursaute ni de bras coupé net au milieu d'un geste.
+- La Grande bataille se charge un peu plus vite, et les pas y sonnent d'après le vrai sol.
+- Étoiles d'arme : après la maîtrise 30, chaque arme en gagne encore cinq. Elles rapportent de l'or et ouvrent trois camouflages.
+- Dix camouflages de plus par arme : Mailles, Vitrail, Couronné, Crânes, Radar, Griffes, Damier, Tartan, Foudre et Mosaïque.
+- Vingt cartes de visite et vingt-deux emblèmes de plus, avec un emblème pour chaque prestige et d'autres à gagner en Grande bataille.
+- Dix-neuf nouveaux défis du jour et de la semaine, et trois nouveaux contrats.
+- Les soldats gardent mieux leurs appuis et lèvent davantage les pieds en montée.
+- Ils accompagnent le tir de l’épaule et se penchent en s’accroupissant.
+- Leur arme remonte et redescend en douceur quand ils rechargent.
+- En match à mort et en Domination, la MK-4, la KA-47 et le P-19 tirent un peu plus vite.
+- Dans ces deux modes, le MR-16 espace un peu plus les tirs de chaque rafale.
+- En Domination, les bots qui reviennent au combat aident à reprendre la zone proche quand leur équipe est débordée.
+- En fin de match, ils contre-attaquent plus vite et visent les zones qu’ils peuvent encore atteindre.
+- Les rappels sont plus espacés et les conseils de prise disparaissent quand il est trop tard.
+- À dix contre dix, les tirs et les impacts masquent moins les ennemis.
+- Les étincelles sont moins vives et la fumée des explosions se dissipe plus vite.
+- Six camouflages demandent plus de temps. Tu gardes tous ceux que tu as gagnés.
+- Le bilan peut te montrer le prochain camouflage de ton arme.
+- Chaque nouvelle semaine, au moins un défi te laisse choisir ton arme et ton mode.
+- Au ralenti, les coups rapprochés restent distincts et le tireur garde l’arme et le skin du tir.
+- Les caisses apparaissent et disparaissent au bon moment dans la rediffusion.
+- En Domination, les drapeaux montrent qui tenait chaque zone au moment de ta mort.
+- Les quatre qualités d'image sont réunies. Tu peux rétablir chaque page séparément.
+- Avec le suivi de la dispersion, survole le viseur pour voir l'écart des tirs en marchant.
+- Le jeu refuse les échanges qui laisseraient une autre action sans touche.
+- En 10 contre 10, la qualité Légère simplifie un peu plus tôt les objets au loin.
+- Après une coupure, le jeu retrouve ton niveau et ton or dans la dernière sauvegarde complète.
+- Si un match est illisible, les autres restent dans ton historique.
+- Si le disque manque de place pour la capture, le texte de ton signalement reste enregistré.
+- En 10 contre 10, moins de risques de saccades quand plusieurs soldats reviennent en jeu ensemble.
+- À 10 contre 10, les tirs lointains couvrent moins les pas des ennemis proches.
+- La radio finit d’annoncer le résultat pendant la meilleure action.
+- Quand la caméra suit une grenade, les bruits de recharge viennent du tireur.
+- En match à mort et en domination, l’arme se balance moins en courant et le tir est plus fluide à 30 images par seconde.
+- Le point rouge reste centré quand tu tires ou lances une grenade en visant.
+- Les mains reprennent mieux l’arme après une recharge interrompue ou un coup de couteau.
+- Neuf armes ont un guidon noir au bout peint, bien plus facile à voir sur un mur clair ou sur le ciel.
+- Ozi : le guidon n'est plus caché par le levier d'armement.
+- Desert Hawk : deux balles au corps suffisent jusqu'à 12 m, au lieu de 8.
+- La Station et La Scierie n'ont plus de murs droits autour : la première est au creux d'un vallon de broussailles, la route coupée par un éboulement, la seconde dans une clairière en pleine forêt. En 5 contre 5, Le Téléphérique se joue maintenant dans son grand plan de montagne, réduit pour dix joueurs.
+
 ## 29 décembre 2026, 16 h 10
 - Le Centre-ville n'est plus un damier : les rues tournent entre des immeubles à façades courbes, le tramway suit la courbe de l'avenue, et la carte est plus grande. La banque, le supermarché, le parking et la cour restent ouverts.
 - On ne s'arrête plus aussi loin des rochers : le corps suit maintenant leur vrai contour sur les cartes de match.
@@ -1003,17 +1046,4 @@ nouveautes
 - Les hélicoptères de transport des bots partent pleins et déposent leurs soldats juste avant un drapeau à prendre, qu'ils vont vraiment prendre ensemble.
 - Cinq skins corrigés en main : quatre bouchaient la mire, et une corne du Dragon écarlate traversait les doigts.
 - Grande bataille : derrière une mitrailleuse fixe, ton arme ne reste plus affichée à l'écran.
-
-## 29 décembre 2026, 3 h 36
-- Les hélicoptères des bots tiennent bien plus longtemps : ils gardent leurs leurres pour les missiles qui arrivent, se replient quand on les vise et ne s'arrêtent plus au-dessus des drapeaux. Un missile trompé plonge vraiment vers les leurres.
-- Grande bataille plus fluide : beaucoup moins d'à-coups quand ça tire de partout et quand des renforts arrivent.
-- Grande bataille : les piles des deux ponts arrêtent les balles, et l'affichage tient à toutes les tailles d'écran.
-- À La Scierie, des piles de bois protègent mieux les départs et coupent les longues lignes de tir.
-- Les portes du bureau et l'allée sud sont élargies pour circuler sans coincer.
-- Au contact, les bots évitent de foncer au couteau contre un obstacle ou en retraite, et sortent plutôt leur pistolet.
-- Leurs grenades aveuglantes ne sont plus annulées à tort ni lancées derrière un nuage de fumée.
-- Les équipiers préviennent plus sûrement quand une grenade ennemie arrive au ras du sol.
-- Les skins jouent bien leur sortie au retour en vie ou en début de partie, et ne restent plus allumés dans l'armurerie ni au menu.
-- Les braises, éclairs et griffures manquants sur certains skins apparaissent bien au bout du canon et aux éliminations.
-- Les traces, impacts et éliminations de skins s'affichent à la bonne hauteur sur les ponts, plafonds et tirs à la verticale.
 
