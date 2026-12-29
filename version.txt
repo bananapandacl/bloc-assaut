@@ -1,4 +1,4 @@
-version 29 décembre 2026, 17 h 30
+version 29 décembre 2026, 17 h 55
 fichier 3b5bfe2f3a3f3525ee2822aeeea964b29fe195c684aa93060693210126c0c6ee 220877044 BlocAssaut.pck
 morceau 2781ec0a58d53f8c2de0fe5bbbdd162ccdd2aa8beb625faa11199ab3b7ab3306 112 45
 morceau f9888c6795dff815c3bc60c63769a11630dae43cee0c01cc0d64512e08531cde 336592 322512
@@ -647,9 +647,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau c4e71a05952af33aae11c1223e9efd2c808112b7227624f877b9299edb79cc10 116752 36219
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 25c3f1bfbf90166b53d7339638bc152d5c508164740d244aeba23626bb73c811 475668 211482
-fichier d725ecc41ebe278d021f9088b37ed2bc336c0e4fc39e71a9fd547757bcaed99a 11420672 bloc.windows.template_release.x86_64.dll
-morceau 5b483e7796fdee6c92d5da9ab8c1d14ea1a5e6aac538a54c8975c00b767606bf 5961573 2986598
-morceau 68d51fa03d59e7eae97eb9801915edadb736e105c3de8bdd28e3d7fe0475b034 5459099 2197419
+fichier 8a8678f603344a600b3a2b957ea21363464314bf94cd9fde998c170fefe414db 11421696 bloc.windows.template_release.x86_64.dll
+morceau c9dff0b37e12f2d718804cd72f620fe0a910fe77a95077cb3601a68986dde9f8 8388608 4131704
+morceau b429e8014b28396903875a38ec51a759c771e115052b98e5f465f2ac14c8e767 3033088 1054634
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -691,6 +691,9 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 17 h 55
+### Armes
+- Correction : un tir au pied d'un arbre ne fige plus la Grande bataille pendant plusieurs secondes.
 ## 29 décembre 2026, 17 h 30
 ### Cartes
 - Chaque carte a sa lumière, de la brume du Port au soleil cuivré de l'Aérodrome. Les soldats se détachent mieux du décor, même à l'ombre.
@@ -1160,12 +1163,3 @@ nouveautes
 - L’un avance pendant que l’autre le couvre et tire encore un instant là où l’ennemi s’est caché.
 - Quand tu passes d’une ancienne version à celle-ci, tu gardes ta progression et tes équipements.
 - Tu récupères en or la valeur des objets retirés et le trop-payé sur certains anciens achats.
-## 29 décembre 2026, 5 h 26
-### Grande bataille
-- Le jeu s'ouvre plus vite : la Grande bataille et La Gare gagnent plus d'une seconde.
-- Grande bataille : la carte du départ s'éclaire là où l'on se bat, montre ton escouade en vert et entoure les drapeaux menacés.
-- Première Grande bataille : le jeu te dit les touches, à quoi servent les renforts et comment repartir plus près du combat.
-### Cartes
-- Le Centre-ville et L'Aérodrome : à dix contre dix, on revient aussi en jeu dans les rues hautes et sur le talus, des coins où personne n'allait.
-### En jeu
-- Tes premiers matchs commencent par les conseils les plus utiles, dans l'ordre.
