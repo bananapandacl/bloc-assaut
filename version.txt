@@ -1,4 +1,4 @@
-version 29 décembre 2026, 4 h 36
+version 29 décembre 2026, 5 h 26
 fichier 64fb732ff120956b40c5e101b5b58c95a6ac3c1d44be4fafe42c9cc62e2b4820 272887192 BlocAssaut.pck
 morceau 63dadd792c1a7e948d1741d376a0ca4217b6d0df7d79e25a73a62b0cec32f5d0 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -662,9 +662,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau b5df7004ae6446d4e551d427b81676177cc10cb44d35214b5cba993903396abe 111552 34527
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 9e7c66d9bb1920b85bf1dce8bf9378ddd1b5b531cb7d3240b194ec8fcb34496c 454312 202007
-fichier c5a7a38f0de7e507ce44c8eefff5bee4755bf4d75bd4e9b80889d26e8090341b 9576960 bloc.windows.template_release.x86_64.dll
-morceau 2c3727c67573d4b9aabd29ecacbcf0f79cd5822eb1e6949875d19b2ca55eb621 8388608 3955725
-morceau 4cdc2621c29b0f288ffbc84861fc5671555e7316d2ae7c6b2d32b459165dd866 1188352 357919
+fichier 0832b3d5fc04adfb956c6ac9b319f06470072775cc0b44a7e2dba53499a52f94 9720320 bloc.windows.template_release.x86_64.dll
+morceau 7148671fb564b0cf9887f927b3c90530bc5fa21e677f7e7a7619276f66222cba 8388608 3959655
+morceau 01f33a6cd49af131d016960a7b96de5e05a65d8220a935af1ea0922f01c44674 1331712 405453
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -700,6 +700,13 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 5 h 26
+- Le jeu s'ouvre plus vite : la Grande bataille et La Gare gagnent plus d'une seconde.
+- Le Centre-ville et L'Aérodrome : à dix contre dix, on revient aussi en jeu dans les rues hautes et sur le talus, des coins où personne n'allait.
+- Grande bataille : la carte du départ s'éclaire là où l'on se bat, montre ton escouade en vert et entoure les drapeaux menacés.
+- Première Grande bataille : le jeu te dit les touches, à quoi servent les renforts et comment repartir plus près du combat.
+- Tes premiers matchs commencent par les conseils les plus utiles, dans l'ordre.
+
 ## 29 décembre 2026, 4 h 36
 - Grande bataille : une deuxième carte, Le Col du Corbeau, avec sa route en lacets, son tunnel et son barrage. Elle se choisit dans le panneau de la Grande bataille.
 - Grande bataille : sur Les Deux Rives, les véhicules rouges ne se coincent plus au centre et les deux camps ont leur chance.
@@ -1036,20 +1043,4 @@ nouveautes
 - Combat : vrais bruits de bottes selon le sol, souffle court après un sprint, douilles qui tintent, gravats qui tombent, grenades qu'on entend rebondir.
 - Chaque carte a son ambiance, enregistrée dehors, avec la mer, la fontaine, le moulin ou le concasseur à leur place, et le front qui gronde au loin.
 - De nouveaux cris de soldats. Les ennemis s'entendent mieux que les copains, et la pause arrête vraiment les sons du combat.
-
-## 28 décembre 2026, 11 h 59
-- Armes refaites : en visant, la balle part où tu vises, et c'est le recul qu'il faut tenir.
-- Toutes les armes tuent plus vite, et chacune a son rôle.
-- Plus de punch : tir plus fort, coup de crosse, secousse, lueur et fumée au canon.
-- Jouabilité moins arcade : marche, sprint et glissade plus lents, vrai élan, sauts qui pèsent, tir en sautant presque inutile.
-- Tu peux t'accroupir en match, pour mieux tenir ton arme.
-- L'arme ne fait plus vibrer l'écran quand tu te mets à marcher.
-- Un vrai menu d'accueil, avec ton soldat et ton arme, des musiques et des sons de touche.
-- Des camouflages à mériter sur chaque arme, avec des défis qui se cumulent et un aperçu dans l'armurerie.
-- Une page CARRIÈRE : tes victoires, tes records, tes armes préférées.
-- De vraies photos pour les lointains des quatre cartes et pour toutes les matières.
-- Barils, lampadaires et rochers refaits.
-- Domination refaite : zones plus lisibles, annonces, A et C plus disputées.
-- Le Port et Le Village ont de vraies matières.
-- Le premier moment du match ne saccade plus, et un plantage en changeant de mode est corrigé.
 
