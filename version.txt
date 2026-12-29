@@ -1,4 +1,4 @@
-version 29 décembre 2026, 14 h 36
+version 29 décembre 2026, 15 h 04
 fichier cbd449deee034ed5171ae490b1cea6f77b272a5156fe77214efb6460140b976d 218924680 BlocAssaut.pck
 morceau 5056a0b8c3364e6b5ba89574648c3128498c0ef40c27e7d409dbad58bce3d748 112 45
 morceau 5170cb7661a5cf65f6aaa4509609596ca1e538876e3ea52a83ef8d5ba58af3e1 272784 259785
@@ -638,9 +638,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 903d0db0523c50c7331d82303d7a488c490bd4fef7b35d766f25db785ce23a62 455864 202660
-fichier e3cad849fe6a07f4c270cfafd40326597951dabc9b4d262857e1090c75b3a2ab 10798592 bloc.windows.template_release.x86_64.dll
-morceau c5c3b94529eee717132e10fc38e3958af15c7a11b52fc2660991c87bd6957cb8 8388608 4063213
-morceau c335f24f208ba8d99ca5602e300428376311fc5c46ab4e97243dd54b67c6335c 2409984 812947
+fichier e5b4ee6d9af4597951e2cb275b1537ddfa62acc108dc409823d92f401d8a2a15 10833408 bloc.windows.template_release.x86_64.dll
+morceau 5df4f0671f4a77d9131d492d4e918e68d311bd88d0ebaa4887a78bfceda1d97c 3368421 1665908
+morceau 9da54bfa880f5ad7fdd293630f7d5a6a02684060000f5c7cfe42c1f3e00a4835 7464987 3228952
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -676,6 +676,17 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 15 h 04
+- À l’Aérodrome, on passe derrière le hangar et on rejoint les baraques sans sauter.
+- À L’Aérodrome, de nouveaux abris protègent les départs et les zones de Domination.
+- À L’Aérodrome à 5 contre 5, les barrages laissent les portes du hangar et des baraques libres.
+- En match à mort et en Domination, le score final s’affiche à côté du résultat.
+- Le bilan regroupe tes défis réussis et ne montre plus qu’une barre d’expérience.
+- Les médailles s’affichent sous les scores quand tu survoles « Voir les médailles ».
+- En match, les clics brefs passent mieux entre deux tirs et en fin de recharge.
+- Si tu recharges juste après avoir cliqué, la rafale part en entier.
+- Passer à la marche ne coupe plus la visée.
+
 ## 29 décembre 2026, 14 h 36
 - L'Aérodrome a perdu ses murs droits : des pistes en courbe entre des buttes de terre et des broussailles, une butte à prendre d'assaut au milieu, un dépôt sur la hauteur et un chemin qui se faufile derrière le hangar.
 - En 5 contre 5, de nouveaux abris protègent les arrivées à la Gare et au Centre-ville.
@@ -983,9 +994,4 @@ nouveautes
 - Grande bataille : vise un drapeau et appuie sur T (ou clic molette à bord) pour y envoyer ton escouade. Des points si elle le prend.
 - Grande bataille : à la fin, TABLEAU puis BILAN montre la courbe des renforts, les drapeaux pris, les véhicules détruits et la meilleure escouade.
 - Grande bataille : les véhicules s'entendent cogner et retomber.
-
-## 28 décembre 2026, 23 h 51
-- La MG-60 est plus forte : elle tire un peu plus vite, tient mieux ses longues rafales et s'épaule plus vite.
-- Un plantage rare est corrigé : le son pouvait lire un réglage déjà effacé quand la machine prenait du retard.
-- Les huit légendaires d'événement ont leur arme, leur geste, leur tir et leur élimination : Soleil noir, Chasseur d'âmes, Léviathan, Couronne, Roi de la jungle, Nuit polaire, Cœur de forge et Foudre blanche.
 
