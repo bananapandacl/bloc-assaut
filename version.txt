@@ -1,4 +1,4 @@
-version 29 décembre 2026, 11 h 13
+version 29 décembre 2026, 12 h 08
 fichier 08242b9fc8880303b4151817c5ae71b23204d26319802fcdad2f8ba88038ba13 218927480 BlocAssaut.pck
 morceau a4d4835f1e946bf4651dc7c2aa1f8b180556be8f6c60e7d78ae194c959a28d89 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -641,9 +641,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau e08ef0a6ab57acfb35ba19887c11134324bcfd046c37cd9b9e4648db51e65f9b 455864 202698
-fichier 673bba27530aa179e9f3a5bc73a80903570018a6d515e905ee030c2cacbeab69 10593792 bloc.windows.template_release.x86_64.dll
-morceau c8b3c955502bbbde67a8b01911875d0233e67e6d384f569b973fe60079a66901 8388608 4040674
-morceau 379e318dd66b6b78aafb9819e86c76f0ab1683bcc097ea6026b87aecfe0bcd06 2205184 729310
+fichier b46044462d878521b389d072385171cc696ce3ecd93f01216e875a2ccf2d2a5a 10626048 bloc.windows.template_release.x86_64.dll
+morceau b4224c72714e7c381fbcf7cce5f48dd68cad44a4d2aab1821e18e99e981f741a 2991045 1469750
+morceau c86cdea0b43165235a3af3ccf76f13d3809c0c137fb4c218bca66b7b8d30419f 7635003 3314565
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -679,6 +679,30 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 12 h 08
+- Ton premier match commence sans une deuxième présentation des équipes.
+- Les conseils attendent 25 secondes et s’effacent en cas d’alerte.
+- Le bilan t’indique où équiper tes premiers déblocages.
+- En Domination, tu vois qui prend chaque zone, et les annonces rapprochées tiennent sur une ligne.
+- Menés, tes équipiers se regroupent pour reprendre une zone.
+- Change d’arme avant le lancer, la pose ou la piqûre pour garder ton équipement.
+- Une grenade tout près tue même en Facile. Les plafonds arrêtent le souffle et l’éclair.
+- La caisse de ravitaillement ne rend plus les grenades, les mines et les stims utilisés.
+- En match à mort et en Domination à 10 contre 10, il y a moins de saccades quand la fumée se déploie ou qu’on revoit sa mort.
+- Tu gardes ton bonus si un allié a déjà appelé le même appareil.
+- Une deuxième caisse ne remplace plus le bonus de la première.
+- En Domination, les alertes indiquent comment te protéger des bonus ennemis.
+- Dans l’armurerie, chaque bonus de série choisi affiche sa touche sur sa carte.
+- Depuis les skins, la boutique sélectionne la caisse de ton arme si elle existe.
+- Le bilan de Grande bataille affiche le nom de la carte jouée.
+- Si l’horloge du PC dépasse le 1er janvier 2100, relancer le jeu ne redonne plus le cadeau du jour.
+- Si l’horloge recule, ton classement garde aussi les points gagnés pendant le chargement du profil.
+- Le jeu retrouve la taille de ta fenêtre même si tu la fermes juste après l’avoir redimensionnée.
+- En Grande bataille, les tirs lointains de la rediffusion ne résonnent plus à ton retour au combat.
+- En match à mort et en Domination, tes points s’affichent dès l’impact et le son de touche ressort mieux.
+- Si plusieurs coups touchent en même temps, la croix et le son donnent la priorité à l’élimination.
+- Après ta mort, tu vois encore tes aides et les éliminations de tes grenades et de tes mines.
+
 ## 29 décembre 2026, 11 h 13
 - En Grande bataille, on entend les combats au loin, du côté où l'on se bat vraiment ; ils se font plus discrets quand un ennemi marche tout près.
 - Histoire : au choix de la mission, les armes ne passent plus sur les autres lignes.
@@ -946,13 +970,4 @@ nouveautes
 - La Grande bataille fait monter ton compte autant qu'un match : drapeaux pris ou neutralisés, véhicules détruits ou abîmés, réparations, équipiers déposés près d'un drapeau, éliminations de ton équipage quand tu conduis.
 - Médailles, camouflages, classement et défis y comptent, avec dix défis propres à ce mode.
 - L'écran de fin dit d'où vient ton expérience, et la page Carrière a sa colonne Grande bataille.
-
-## 28 décembre 2026, 19 h 51
-- Chaque arme a son caractère en main : la KA-47 cogne et se tord, l'Ozi tremble sur place, le canon du Desert Hawk part vers le ciel. Les légères sortent d'un coup sec, les lourdes montent lentement et se calent. La visée, la course et les recharges suivent aussi le poids de l'arme.
-- Les cartes vivent un peu plus : des oiseaux posés sur les toits s'envolent quand on tire, des enseignes grincent, des lampes et des girouettes suivent le vent.
-- Sur le podium, les trois meilleurs font chacun leur geste : ils épaulent, saluent, rechargent, essuient leur arme, s'accroupissent ou montrent le vainqueur.
-- Match à mort sur les grandes cartes : les bots passent bien plus souvent par les côtés, et on meurt moins au milieu.
-- Domination : les bots se battent de nouveau sans quitter leur zone.
-- Pendant que tu revois ta mort, tu peux changer d'équipement.
-- À l'armurerie, le mur montre bien la grenade, la mine ou le stim que tu choisis.
 
