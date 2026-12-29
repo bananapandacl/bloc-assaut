@@ -1,4 +1,4 @@
-version 29 décembre 2026, 13 h 04
+version 29 décembre 2026, 13 h 28
 fichier adc61da7fa0ad0efb457dc20a299166a60d1ee3ba30ec9a84b301b85e6ca47c6 218922552 BlocAssaut.pck
 morceau b00c733923cca66b1ca5c9a2f78de8e03540c7a63fb3acdce7653bf4c35224df 112 45
 morceau 5170cb7661a5cf65f6aaa4509609596ca1e538876e3ea52a83ef8d5ba58af3e1 272784 259785
@@ -637,9 +637,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 23382020536cfba82a6e5ec7afefc3d05baa00cbff64871811a0d93601fad55c 455864 202662
-fichier 430f3436405e4fac413682a0662a661388cae8c342ef8b8d99bafcaf096e5e09 10666496 bloc.windows.template_release.x86_64.dll
-morceau 373e5fb530220fdd591380b624b173d72cef1de7b6ad386a0f2105d5f8bfc0da 8388608 4046139
-morceau 4302627d3ce9449e7525f35287af567cd05fcaf4bdb48daad35a897152d9a611 2277888 760066
+fichier 81466212d342d6627b3ae7e5ab59e20c97017a6b4e3cc807e401bfd19dd53230 10742272 bloc.windows.template_release.x86_64.dll
+morceau b021f0e5e57718d1061cb7540fe6608a976fd5e500417a64548282a040aeb68c 8388608 4061282
+morceau 42f3a15da71af0de19e5e2bf8be404502e75fbf5cf33614d26f8484949fd4c77 2353664 786450
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -675,6 +675,24 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 13 h 28
+- Le Port est devenu un vrai port de pêche au creux d'une côte rocheuse : un quai sous la grue, un ponton au-dessus de l'eau, un passage creusé sous le phare, deux chalutiers en cale sèche dont on peut prendre le pont, et un hameau de pêcheurs sur la hauteur.
+- Le Village ressemble enfin à un village : des rues qui tournent entre des maisons serrées, un belvédère au-dessus de la mer, une rue haute qui domine la place, un lavoir, un sentier de falaise et des passages voûtés pour surprendre ceux d'en face.
+- En match à mort et en Domination, les parties à 10 contre 10 démarrent plus vite.
+- Les explosions et les premières rediffusions provoquent moins de saccades.
+- Chaque jour, au moins un défi te laisse choisir ton arme et ton mode.
+- Les défis du jour et de la semaine tiennent compte des armes achetées en avance.
+- En Grande bataille, les défis précisent quand un transport ou une réparation compte.
+- À 10 contre 10, tes équipiers dégagent mieux ta ligne de tir et avancent moins en file.
+- Ils évitent de monter la garde dans l'eau et de sauter sur place contre les talus.
+- Quand tu signales un ennemi, un équipier libre à proximité regarde dans sa direction.
+- Si ton action est presque aussi belle que celle du premier, c’est la tienne qu’on revoit.
+- En Domination, sauver une zone compte dans le choix de la meilleure action.
+- La touche de saut permet aussi de passer le ralenti de fin de match.
+- Avec certains skins, les poignées, les chargeurs et les embouts sont mieux fixés.
+- À 5 contre 5, les tirs passent au-dessus des talus de La Prairie et de La Carrière.
+- En rediffusion à 5 contre 5, les pas des adversaires du tireur portent plus loin que ceux de ses alliés.
+
 ## 29 décembre 2026, 13 h 04
 - Le point rouge est centré et la mire métallique laisse la vue dégagée.
 - Les viseurs, les embouts de canon et les crosses sont mieux fixés.
@@ -968,7 +986,4 @@ nouveautes
 ## 28 décembre 2026, 22 h 42
 - Les balles s'arrêtent sur ce que tu vois : plus de zones invisibles autour des camions, des tas de bois, des cheminées et des toits, sur toutes les cartes de match et en Grande bataille
 - Grande bataille : au moment de partir, la case « Arme » montre toutes les armes que tu as débloquées
-
-## 28 décembre 2026, 22 h 24
-- Grande bataille : plus de chars, d'avions de chasse ni d'antiaériens. Il reste les 4x4, les pick-up et les hélicoptères.
 
