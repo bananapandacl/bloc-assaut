@@ -1,4 +1,4 @@
-version 29 décembre 2026, 8 h 42
+version 29 décembre 2026, 8 h 55
 fichier 28032126f480de8bbceb5760b6266a4d1489cf102065abfac870c8106e9dfec3 272907448 BlocAssaut.pck
 morceau 49007d140a67a387bce12fd190746152d744044df7af094b050950c8da81c533 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -663,9 +663,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 4a67b76f453f00d6538c823bbad81737438e00d3e1cde0dc6ecf3719312aa776 111936 34674
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 642c753d2b7d1afbabff48616df219fec79da4cd0c95534781a9cc250a9d6058 455704 202647
-fichier 5186921c50ce2b2e80e46915726824edf0e1f8b5426906db11363c3673567413 9953792 bloc.windows.template_release.x86_64.dll
-morceau 0ea9d7c595a75190da011ff5d4cc829df1707077c91b5eda064918e65e9244fb 8388608 3982578
-morceau e67990f701197d2291b70df4b80ce6bfd77134f3c7504b4440d1f1434cca44fc 1565184 484736
+fichier 5d52b2ebfa0db47e397945a2ef460c2607974dc90832d362826444148d2744ee 10019840 bloc.windows.template_release.x86_64.dll
+morceau ac6c9e29beab90c30d10f3363183c384d0259b390e1ba585acf289d1f767ddbd 8388608 3988191
+morceau 724d9d7ba189aed5fff437df5a4d707a5e4e9011ef07da4d08496504dc2b602e 1631232 508697
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -701,6 +701,11 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 8 h 55
+- Les bots ne font plus de mouvements brusques : ils tournent leur arme comme un vrai joueur.
+- À la fin d'une partie, tu revois maintenant la meilleure action du meilleur joueur, le premier du tableau. Un clic ne la coupe plus : saut ou Entrée pour passer.
+- Le Téléphérique a maintenant une grande version pour le 10 contre 10 : une vallée de 104 mètres aux bords irréguliers, des chemins qui serpentent entre les rochers et les sapins, du relief partout. En 5 contre 5, il garde sa petite taille.
+
 ## 29 décembre 2026, 8 h 42
 - Grande bataille : 64 contre 64, sur deux cartes deux fois et demie plus grandes, avec sept drapeaux chacune.
 - Les deux cartes n'ont plus rien de quadrillé : routes et rivière qui serpentent, champs de toutes les formes, bord de carte en falaise irrégulière.
@@ -925,20 +930,4 @@ nouveautes
 - Les caisses ont leur propre écran et donnent moins de doublons.
 - Le jeu te prévient si tes réglages ne sont pas sauvegardés et réessaie tout seul.
 - Les cartes sont plus légères à afficher, et la pause fait moins travailler le processeur.
-
-## 28 décembre 2026, 15 h 23
-- Sept nouvelles armes : VS-9 (silencieuse d'origine), M1-S, MAK-10, Duplex 12, Winster 94, Stan Mk2 et le revolver Viper 44.
-- Les dégâts baissent avec la distance, à toutes les armes. L'armurerie montre ce qu'il en reste à 40 m.
-- 30 nouveaux camouflages, soit 44 par arme : jungle, dazzle, serpent, zèbre, léopard, ruche, flammes, circuit, plasma, marbre, or rose, diamant, aurore... Chacun a sa condition : tirs de dos, sans viser, presque mort, séries, victoires, défis, médailles.
-- Tous les camouflages sont redessinés en pixels.
-- Les cinq anciennes peintures disparaissent. Leur prix est rendu en or, qu'elles aient été achetées ou gagnées.
-- Le Village, Le Port et La Carrière sont refaits à leur tour façon Counter-Strike : passages couverts, balcons, galeries de mine, piles de conteneurs, et deux sites de bombe par carte.
-- L'Aérodrome et Le Centre-ville ont leurs deux sites de bombe pour le mode Destruction, et coûtent environ deux fois moins à afficher.
-- On entend mieux d'où viennent les ennemis : leurs pas disent s'ils sont à gauche, à droite ou derrière, et s'ils approchent, même derrière un mur.
-- La Gare a ses propres sons : wagons qui grincent, attelages qui cognent, ballast sous les bottes.
-- Panneau de mort : le niveau de l'adversaire ne s'affiche plus deux fois l'un sur l'autre.
-- Écran des caisses : les noms d'armes et les textes s'affichent sans lettres abîmées.
-- Séries d'éliminations en match à mort et en domination : huit bonus, trois à choisir avant le match (bouton BONUS DE SÉRIE de l'armurerie), à lancer avec les touches 3 à 6.
-- On voit plonger les bombardiers et tomber les bombes ; une alerte rouge dit d'où t'éloigner, et un toit te protège. Un appareil touché fume avant de s'écraser.
-- Le Centre-ville et La Station ont leurs propres sons : ville au loin, sirènes, pigeons, enseigne qui grince ; on entend le carrelage et le verre brisé sous les pas.
 
