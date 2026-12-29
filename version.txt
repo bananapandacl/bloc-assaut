@@ -1,4 +1,4 @@
-version 29 décembre 2026, 23 h 54
+version 30 décembre 2026, 0 h 35
 fichier b2b085fb7a09fbe427e49b4225305e572180f61918b518eb75486edd3dc37691 223122356 BlocAssaut.pck
 morceau 2690451564a9115907d6979efaa0efcc433df0e4fa1ae81a9b7af71349809e34 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
@@ -645,9 +645,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 100e32633acb2e64b270913411ff11fedebd7a912f5b898655829ff414ae8b18 129456 39395
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 838a8f6dae3f2f22de0fc73f6737dcd8f027f5b0b8af6e6a27a284d0065a73d7 521204 230280
-fichier 7b0685244c4da649c79bf1dec985472b6e14b9a7c9997355b4962bbe70fa1aeb 12375552 bloc.windows.template_release.x86_64.dll
-morceau e6e845daa65cbe6dab5d44e4423e7e8436523a3b87cad1ae78c490ff94c919be 8388608 4234378
-morceau 3fddfbb2d27feb7b2efc668addb5877240d7a4f56fda4ea76d6a2274511fc0b0 3986944 1390799
+fichier 1b4967f6c1c10de9ea862ad43908b6a9d231ec3048a4e4ffa8ae98a17bab22c5 12375552 bloc.windows.template_release.x86_64.dll
+morceau a265d7839a23279610179a4b5cd3850a06ddd01f39f054930f7bca5c171dc50f 8388608 4234232
+morceau fd3b0a6c8a9c3311d8b4564a49952ccb5e3b46bed013b728b4a49d3bf87dd65d 3986944 1390907
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -689,6 +689,9 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 30 décembre 2026, 0 h 35
+### Menus
+- Menu : après l'entraînement ou l'histoire, on retrouve bien son mode, et reprendre une pause relance le bon match. L'aperçu de la carte ne reste plus vide.
 ## 29 décembre 2026, 23 h 54
 ### Cartes
 - Lumière des dix cartes de match : à l'ombre, les caisses, les camions et les hangars ne virent plus au noir. La Scierie a son propre ciel de matin brumeux.
@@ -1417,16 +1420,3 @@ nouveautes
 - Les arbres lointains ne sont plus recouverts de gros pavés.
 - Un défaut dans le jeu ? Échap, puis « Signaler un problème » : l'image et tout ce qu'il faut pour le corriger sont rangés dans un dossier, à nous donner. Rien n'est envoyé.
 - Les soldats tombés sur le côté reposent vraiment par terre : leurs jambes ne flottent plus et leur tête ne s'enfonce plus dans le sol.
-## 28 décembre 2026, 19 h 51
-### Cartes
-- Les cartes vivent un peu plus : des oiseaux posés sur les toits s'envolent quand on tire, des enseignes grincent, des lampes et des girouettes suivent le vent.
-- Match à mort sur les grandes cartes : les bots passent bien plus souvent par les côtés, et on meurt moins au milieu.
-### Fin de match
-- Sur le podium, les trois meilleurs font chacun leur geste : ils épaulent, saluent, rechargent, essuient leur arme, s'accroupissent ou montrent le vainqueur.
-- Pendant que tu revois ta mort, tu peux changer d'équipement.
-### Armes
-- Chaque arme a son caractère en main : la KA-47 cogne et se tord, l'Ozi tremble sur place, le canon du Desert Hawk part vers le ciel. Les légères sortent d'un coup sec, les lourdes montent lentement et se calent. La visée, la course et les recharges suivent aussi le poids de l'arme.
-### Bots
-- Domination : les bots se battent de nouveau sans quitter leur zone.
-### Menus
-- À l'armurerie, le mur montre bien la grenade, la mine ou le stim que tu choisis.
