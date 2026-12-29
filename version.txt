@@ -1,10 +1,11 @@
-version 29 décembre 2026, 5 h 26
-fichier 64fb732ff120956b40c5e101b5b58c95a6ac3c1d44be4fafe42c9cc62e2b4820 272887192 BlocAssaut.pck
-morceau 63dadd792c1a7e948d1741d376a0ca4217b6d0df7d79e25a73a62b0cec32f5d0 112 45
+version 29 décembre 2026, 7 h 50
+fichier 38e8af9ca9109f86102888a97e2fed3de8d448f36017fedb205790cde78cfd10 272922008 BlocAssaut.pck
+morceau 54c7c6a1dc73b608ebe7878e872acb9f73e43ba0a393e53abc475942be3251e6 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
-morceau b4ab115ce364417af9eb31b88cd3804ee20a10a4cde3ded6b2e06d995d5d1303 400384 352789
+morceau 3e5e065f743dda5ae24403b5fa50c0da19a0e18f1bda959bcde47cb9e5842919 124416 111669
+morceau 060794615196bc874bee19f1b924b51e8337ecc5cebac7e84db467302eb23a17 309008 267609
 morceau f1ce8da8a97c14333ae08ff14166e6e108ef9c8ccfe09f72e5245c7ac1c831c6 957568 947839
 morceau 978f30a74bc2061269ed4cd80d5e656f1bfda6eac694092d77ce66bbd3e4e90c 59152 58428
 morceau f8e1c816ee7ac5fd7b35cd0580ae94ce3051b81e50c89bb9d3bcf0f47511741a 291568 289110
@@ -659,12 +660,12 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau b5df7004ae6446d4e551d427b81676177cc10cb44d35214b5cba993903396abe 111552 34527
+morceau 4a67b76f453f00d6538c823bbad81737438e00d3e1cde0dc6ecf3719312aa776 111936 34674
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau 9e7c66d9bb1920b85bf1dce8bf9378ddd1b5b531cb7d3240b194ec8fcb34496c 454312 202007
-fichier 0832b3d5fc04adfb956c6ac9b319f06470072775cc0b44a7e2dba53499a52f94 9720320 bloc.windows.template_release.x86_64.dll
-morceau 7148671fb564b0cf9887f927b3c90530bc5fa21e677f7e7a7619276f66222cba 8388608 3959655
-morceau 01f33a6cd49af131d016960a7b96de5e05a65d8220a935af1ea0922f01c44674 1331712 405453
+morceau 30889b3b6c5349cdd3ad27028e9128406de9fda58979adfec1affa70fa587b2a 455704 202650
+fichier 8d6cef963de33a1ef4a5fe6014b295c134487aa2042187274f5a8880fd5a95df 9888768 bloc.windows.template_release.x86_64.dll
+morceau b4a8e12f8311bc54bce1d24b328ee010581b0e804949042a43017eca07aef23f 8388608 3981202
+morceau 357a5046c2c07a300c7d66e8449ca4ea6440dfd9754fe106e9dac4324eea06e2 1500160 459193
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -683,8 +684,8 @@ morceau 62dda657b5bbbc3efffd765c6f0b6ba40a5f2859ecb1978e3226881da96f525b 8388608
 morceau 41d0175f802386e40fcd91c8003aa91c9e05d4640878f10eed4d436d4280597b 8388608 1019475
 morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479 774138
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
-launcher 36048894ab8bfe5684029a4d4488cd6d4dd071bf12270db319b4435bb87b22f8 893952 Bloc-Assaut.exe
-morceau 36048894ab8bfe5684029a4d4488cd6d4dd071bf12270db319b4435bb87b22f8 893952 511582
+launcher 19760df4a492677e4f0cf74a17337880e5f594f7f2c0412f4ae7c4068c3eacd7 900608 Bloc-Assaut.exe
+morceau 19760df4a492677e4f0cf74a17337880e5f594f7f2c0412f4ae7c4068c3eacd7 900608 513708
 affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|32 contre 32 dans une vallée immense : cinq drapeaux, à pied, en 4x4 ou en hélicoptère.
 affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telepherique|NOUVELLE CARTE|Le Téléphérique|Une petite station sous la neige, pour le 5 contre 5 : la gare en hauteur, le chalet et le garage.
 affiche 82f9ce9424c102ae283e2a63d8728270e747fd9da98200e48eddddd1bf7b3e21 centre-ville|NOUVELLE CARTE|Le Centre-ville|Toute en blocs : une avenue et ses tramways, une banque, un supermarché, et toujours un passage pour contourner.
@@ -700,6 +701,34 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 7 h 50
+- L'hélicoptère se pose en douceur, même sur un toit ou dans une pente, et repart sans se coincer. Un mur frôlé lentement ne l'abîme plus.
+- La Grande bataille gagne en fluidité quand beaucoup de soldats s’affrontent.
+- En Grande bataille, l’épave de ton 4x4 reste visible même si tu conduisais en vue intérieure.
+- Tes mains quittent l’écran quand tu reviens au menu depuis une mitrailleuse fixe.
+- Les véhicules de Grande bataille disparaissent quand tu passes en Siège ou en Butin.
+- Si tu interromps la recharge d’une arme vide, elle reprend dès que tu as les mains libres.
+- Deux bonus de série gagnés en même temps gardent les touches indiquées dans l’armurerie.
+- Tu peux choisir ton équipement pendant le ralenti, même si ton adversaire vient de tomber.
+- En Grande bataille, les soldats se séparent par deux pour contourner l’ennemi.
+- L’un avance pendant que l’autre le couvre et tire encore un instant là où l’ennemi s’est caché.
+- Près d’un drapeau, le premier ralentit pour entrer avec son équipier.
+- Tu peux lancer le jeu sans attendre la connexion ou la fin d’une mise à jour.
+- Après une coupure, le téléchargement reprend là où il s’est arrêté.
+- Si le disque manque de place, le launcher te dit combien de Mo libérer.
+- En Grande bataille, gagne sept médailles pour les drapeaux, les véhicules et l’entraide.
+- Pour « Escouade unie », reste dix secondes au même drapeau avec tes trois équipiers.
+- Le cinquième défi de Grande bataille te demande d’abattre un hélicoptère.
+- En Grande bataille, choisis ta place avant le départ. Un bot peut te céder la sienne, même en vol s’il reste un siège libre.
+- Après ta mort, tu revois la visée du tireur, ses tirs et la chute des soldats.
+- En Grande bataille, tu peux aussi revoir les tirs des véhicules et des mitrailleuses fixes.
+- La meilleure action privilégie les séries d’éliminations rapides.
+- Quand tu passes d’une ancienne version à celle-ci, tu gardes ta progression et tes équipements.
+- Tu récupères en or la valeur des objets retirés et le trop-payé sur certains anciens achats.
+- En Grande bataille, Tab montre les 64 joueurs et fait ressortir ta ligne, ton escouade et le premier de chaque camp.
+- En pleine fusillade, tu entends mieux les tirs qui te visent, les pas ennemis proches et les grenades.
+- Les tirs au loin baissent quand tu fais feu.
+
 ## 29 décembre 2026, 5 h 26
 - Le jeu s'ouvre plus vite : la Grande bataille et La Gare gagnent plus d'une seconde.
 - Le Centre-ville et L'Aérodrome : à dix contre dix, on revient aussi en jeu dans les rues hautes et sur le talus, des coins où personne n'allait.
@@ -1024,23 +1053,4 @@ nouveautes
 - Progression bien plus longue : 55 niveaux, dix prestiges et de quoi gagner pendant des mois. Ton profil actuel est converti et ce qui a été retiré est remboursé en or.
 - La Prairie et La Carrière agrandies : environ 100 mètres sur 70, avec plus d'espace pour contourner.
 - Le réglage « Mouvements de la vue » agit aussi sur le balancement de la tête en marchant.
-
-## 28 décembre 2026, 12 h 26
-- Animations refaites, joueur et soldats : fini le côté raide.
-- Les soldats posent vraiment leurs pieds au sol, se penchent en partant, freinent, tournent avec du poids et encaissent les balles.
-- Ton arme a du poids : elle traîne quand tu tournes, passe par le bas quand tu vises, et tu ranges l'ancienne avant de sortir la nouvelle.
-- De vrais modèles d'armes, plus détaillés, et bien plus d'accessoires à débloquer et à monter.
-- Soldats refaits, plus réalistes ; les corps tombent et les blessés réagissent au coup.
-- Domination : zones plus lisibles, et une prise ou une perte se comprend tout de suite.
-- Maintenir le clic pendant le compte à rebours fait tirer au signal, et un clic en courant part tout de suite.
-- Le fusil à verrou et l'ancien fusil ont leur vraie ligne de mire.
-- Nouveau menu : ton escouade dans la carte choisie, avec ton arme en main, et de vraies musiques.
-- Armurerie refaite : chaque pièce est reliée à sa place sur l'arme, avec ce qu'elle change avant de la monter ou de l'acheter.
-- Nouveaux sons quand tu touches, quand tu touches la tête et quand tu élimines.
-- Réglages : sensibilité à part pour la lunette, champ de vision en visant, course automatique, mouvements de la vue, volumes séparés pour les armes, les pas et l'interface.
-- Viseur : forme (croix, T ou point), écart, opacité et contour au choix.
-- Les secousses du tir ne changent plus la vitesse de la souris, et la page des touches ne montre que celles de ton mode.
-- Combat : vrais bruits de bottes selon le sol, souffle court après un sprint, douilles qui tintent, gravats qui tombent, grenades qu'on entend rebondir.
-- Chaque carte a son ambiance, enregistrée dehors, avec la mer, la fontaine, le moulin ou le concasseur à leur place, et le front qui gronde au loin.
-- De nouveaux cris de soldats. Les ennemis s'entendent mieux que les copains, et la pause arrête vraiment les sons du combat.
 
