@@ -1,7 +1,7 @@
-version 29 décembre 2026, 12 h 34
-fichier 6261b671e34b253500baa835366e0265149c4a0eb45858d329d52300a314e079 218919192 BlocAssaut.pck
-morceau b88578295868ebcbbf033ce40c08ce9c01a733208cc2c5255b42a23a0d5f8b57 112 45
-morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
+version 29 décembre 2026, 13 h 04
+fichier adc61da7fa0ad0efb457dc20a299166a60d1ee3ba30ec9a84b301b85e6ca47c6 218922552 BlocAssaut.pck
+morceau b00c733923cca66b1ca5c9a2f78de8e03540c7a63fb3acdce7653bf4c35224df 112 45
+morceau 5170cb7661a5cf65f6aaa4509609596ca1e538876e3ea52a83ef8d5ba58af3e1 272784 259785
 morceau cf1285d1cfe7a627dfdf4ff9160570b6f03a3f40bd299af7c89a2e143839072c 486752 471719
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
 morceau 3e5e065f743dda5ae24403b5fa50c0da19a0e18f1bda959bcde47cb9e5842919 124416 111669
@@ -102,8 +102,11 @@ morceau 730513106c35d2027df79cc12486ca2f8699e4b32f8044fe8fd2a3ade77d3f5d 339808 
 morceau 2f5496a597ddfb124908bccdc59e83984486405d12bacb55bd7c1e435f976731 337328 326592
 morceau 069e85c25a079dced6b1b9b7cf4456ce324b994c7b87a5d8f1aa1f0ca61d4e5e 322080 312762
 morceau de9113deac78988be33ffa424a73d94967c10b4dfb0455ea61223099655d7155 1162800 1121793
-morceau 6a7a45eca239e12dac736bd2357159e4c3a38d5e3477608ef3a31530e88c60cf 364496 340403
-morceau e638c325cad29b71d9ca749da512cd28890b15b08671c900b490f9ab2bd980f1 271280 255859
+morceau bed3c0101d20ea53c35fc7c0754e5ddae841d0bf909330640b1988e52b4f4ea6 286144 266374
+morceau 65233923bbb8b923dcc1f7255b41208c4c2422741bb815ee24cb69003e24425e 62256 59403
+morceau 06249b0ee6f10f1a7c61869b929eca2c2fcca01e70ecf067367683896420d9d4 96816 90379
+morceau ebc8766a2b45d50770d53e982177cf69fc36faf458f14772a063e4c033312bd0 51792 49259
+morceau a623fa38366f8b28e31ea7428f2fe877a95093d26f82701678bc33825127f843 140320 133153
 morceau a239f0686ca68c84f1a424f656594904d02046b39247574256b8837656947933 99568 98847
 morceau 332e601ccc120d84ef98616f1c4bf2703ed773bf69e5cf7561540d51b181ed7d 192528 191802
 morceau 61072f52c0506b4003b3d7d870f8bab272b8ca1db6889a420a73f3164486aa4d 510480 507275
@@ -274,15 +277,12 @@ morceau 2932008c8858dc85aa93803c63d1e6726334c326a5eb30ecfb1b2c16dd02701e 256 214
 morceau 804d517c055b9b7b9aeb7e494dafb32b95282deea1d2459d8286fb4fec0625f5 699120 513303
 morceau 136e0830a64419cbeedaba693080c4581b90344bdb7d9cadd20801edba546c8a 256 212
 morceau b572cbe84ec567d0324b8cc6944a3d1d6bb74401ace9dbb41d85713197e394ab 1398192 1130156
-morceau fe3e64a5744cebd45bc216d894070d38834e488ce7b4ca0a6e54915f493eec03 207104 198049
-morceau cba4b0e813d8d2986606b0e59e506dbac14fca85ee5b9ff0b24cbaf30132ef7c 70624 68376
-morceau 890c2c4cbb359bf2ca74eb678874f4948f24836047f6ed4d5004a2bdd538b44f 130112 127158
-morceau 128a2fd78c44690a12cd47d34d6d536cd32efc70a93249a36c4706d83c0323bb 211584 206703
-morceau acfa41daebca4fcd605f73380c8ea60f383947015e57da6c340fccfd5098155d 72896 70912
+morceau b090859ad7a973e883f55684f1ae38deb427a1e22120a6bfca0f70f517e54b87 408384 394396
+morceau 42132d930e009eeefded20c769df33aea2c254925ff491ee2e47adba742ff8b9 209648 204481
+morceau 90c429e68d63848019eb4f384a8b593132c225276fbed20af04f2f01578d7e08 72896 70925
 morceau b7477aa42b8ebea4ac153fc3abdcead7815f5c05849c554c91a7510175a485d3 110144 108032
-morceau fb7f63fc31a28ba9a632b237e80a947d8a541e53ee232765cd70e8d9845307d1 205056 198476
-morceau 16335f594bacd8e7b5d2332cd7cacd2d024664c067087bcfb6d8657bee2192e0 272880 267547
-morceau 08fa890d1a71f57e8bb79848403e37c37c1d3ceb2656f3218ada10d40d10491a 171744 167292
+morceau bd3c3ea942193aef12d4c5874eb86e7b046171bd0f659e1692cc949665385fa2 477840 466162
+morceau 7e4d9b7da7b7130875a95d02737d58057d2e798f0fab2b44d0e0f36bced961c2 174928 170734
 morceau bede90b20439de1a9c81b4fb7e724f73a4144a66630bfc6b570fa142556bc2e4 62976 62567
 morceau b9d7c67507202cce0e72b26ff1a52c4d73403c3b02c61815f91b43bd7432e280 1317840 1288849
 morceau 199793b5fc0286e849c09bf953484510af51430fe749d025491cf5678997901f 450272 396640
@@ -636,10 +636,10 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau a036427b87afc6747540bfcd882743cdee7a59137357962d0831ea07a82ddfc6 111968 34688
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau 0b444ec88004b57dd60e88f973795772d87131d2de16f24399eaefaaed026ea8 455864 202696
-fichier 30d59652941a5bc5358b42be9a83f06ee7cd5c596fee364a67a8a552fb23a22d 10644992 bloc.windows.template_release.x86_64.dll
-morceau 4bac7fbd226cd0f180e739032ceaf6b4a4ef51f670b24543921258b7c4ab640c 8388608 4042789
-morceau 7fb6c7383d8da8cf3c8868ffea265d42025362cce08e6a5f6c77615b9bfe034f 2256384 751311
+morceau 23382020536cfba82a6e5ec7afefc3d05baa00cbff64871811a0d93601fad55c 455864 202662
+fichier 430f3436405e4fac413682a0662a661388cae8c342ef8b8d99bafcaf096e5e09 10666496 bloc.windows.template_release.x86_64.dll
+morceau 373e5fb530220fdd591380b624b173d72cef1de7b6ad386a0f2105d5f8bfc0da 8388608 4046139
+morceau 4302627d3ce9449e7525f35287af567cd05fcaf4bdb48daad35a897152d9a611 2277888 760066
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -675,6 +675,22 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 13 h 04
+- Le point rouge est centré et la mire métallique laisse la vue dégagée.
+- Les viseurs, les embouts de canon et les crosses sont mieux fixés.
+- Sur le VS-9, les poignées et les crosses choisies apparaissent enfin sur l’arme.
+- En Domination, les zones A et C de La Prairie et de La Carrière sont mieux abritées des tirs depuis les bases.
+- À 5 contre 5, tu peux aussi réapparaître dans la rue de La Prairie.
+- Sur ces deux cartes à 5 contre 5, les talus et les barrages se voient mieux.
+- Sur La Prairie, le décor est plus léger à afficher en match à mort et en Domination.
+- En match à mort et en Domination, la brume masque moins les soldats au loin.
+- En match à mort et en Domination, le recul de chaque arme est plus régulier. Le MR-16 monte davantage.
+- En visant, les tirs enchaînés se dispersent plus avec l’Ozi, le VS-9 et la Winster 94.
+- Le compensateur limite la dérive sur le côté. La crosse lourde réduit les écarts d’un tir à l’autre.
+- Les gestes annulés s’arrêtent à temps en rediffusion. Les douilles du ralenti ne tintent plus au retour au combat.
+- En gros caractères, les bonus laissent la place au nom de l’arme à ramasser et à la confirmation de frappe.
+- Le dernier point interrompt aussitôt le lancer d’une grenade ou la pose d’une mine.
+
 ## 29 décembre 2026, 12 h 34
 - La Prairie et La Carrière ont été refaites de fond en comble : fini les murs droits, les chemins serpentent entre les haies et la roche, avec plus de hauteurs et de passages. À La Prairie, un ruisseau et un chemin creux ; à La Carrière, une corniche, un étang et des galeries à travers la roche.
 - Après une grenade ou une recharge interrompue, les mains reprennent l’arme dès que tu peux tirer.
@@ -955,7 +971,4 @@ nouveautes
 
 ## 28 décembre 2026, 22 h 24
 - Grande bataille : plus de chars, d'avions de chasse ni d'antiaériens. Il reste les 4x4, les pick-up et les hélicoptères.
-
-## 28 décembre 2026, 22 h 11
-- Dragon de braise (MK-4), Requin tigre (RM-87) et Cœur de givre (Drakov) sont redessinés : l'arme entière est taillée dans son thème, en grands pans, avec une seule lumière vive.
 
