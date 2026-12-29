@@ -1,6 +1,6 @@
-version 29 décembre 2026, 22 h 15
-fichier 3fccac4cf85d28ac5bef3f1fff5eb69e87c5adbef8e3b5a4d9f505d3b9bd36b3 222811488 BlocAssaut.pck
-morceau e16cf4399416f1e5d6a1c4b8a4c9954211c77b24a8fd38b41037b43228b05f9b 112 45
+version 29 décembre 2026, 22 h 49
+fichier 305654a289e4994b60d51ddb96fe99f610d53c1798c4e4ec35d36e0f208daf7f 222827904 BlocAssaut.pck
+morceau 14ceb5eef34046803a3987a858cb71a6f54978cfa7a32a820ca99884f3e4c506 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
 morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
 morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
@@ -444,20 +444,19 @@ morceau fe35ad1ad5e06fd9bed4704390462f081dda519629a272c2f8ddd4c54cd13317 466720 
 morceau 0a753f1700f756e962da346c8f6d1dd6d911673151299b0b11ddc89e27943033 356544 270151
 morceau e62e4290fb1a250c61953edc917f57ff6d2f913cbedaecf3883fdb5b5e640c96 52416 47378
 morceau 362ed4983570a5231637960749708ca9e883891a652baebda9ef240614c30f12 100192 90005
-morceau 1dda0be8f44f3721ecc18f04389e640bb7080d97938b582906116acd8a2911f0 1405136 1087382
+morceau 1775921316280898c174857c906426ce678d4cf3d69dd8d212b6c3415d6b72bd 1405136 1087064
 morceau ae7d96286f76789c814ae81f210d02f831fb8c3915d322c8ff4f352bdb7a8e96 48608 36729
 morceau 3f860bba98b6e31204b16482dfd618e04872830af4678070fe933796faf52134 24304 18257
-morceau 4f8992c8dfc61424adc705478f4c1ee8d8f8be8b507fbdab8dd545573157a62f 96320 68517
+morceau f4f5cc7959f57c99aff84b08e355f1736aa5ec588a0c2703853d077e264ec75e 96320 67792
 morceau d5c4e2c5291e1be8ffe8662d196d53d7fd829f2ce3c6eda11721823a1370da0e 42848 33858
 morceau e4b9568f00fdbcad15b8a503b09e8c32c7ad32f8a1c72f72bbf7ddd2cf77fd87 422752 330100
 morceau b19a0925e28410dc5f1cec77e536dbbf7fa348d5b7715cc6ad6e60b2f3d9a427 414240 301396
 morceau cad5986f60f6ef9495a9ab441a41da2754a2269e4fbcff4c579a40af85b5f6d9 116704 89298
 morceau 32a1b76d987c7ba12695a364e74baa23027a8c4ba902c35f0b5ef323d9af55a9 339568 261169
 morceau 6a2f3e5eae8bb787c58134b1f6621293862d6d8739e9ed1eb8d5a01ad6234de1 234256 180446
-morceau 026d7514012ec4aa2dc67f5e63fbd4e226d07da6a038429569d2331db97af382 66192 52273
-morceau 1c7c2e296f1b7a13e831fbb704bf4cbc07da5f2fbb801d098cfe3a0bfae09900 1209760 933773
-morceau b0d2791506c9c1108cb0055266dfd6c4b555f5ab504755d930d0949b3455f6b8 301264 242718
-morceau 1958b563732d1d90068dcb10afd9a5d4f0dce1eef07f88a174774a638a90a612 283008 226113
+morceau 8bf17d375cf8aa278ca39a3714c2e13430d187a65f99110c36a6206ec92067ec 1283920 990922
+morceau 47a3919d383e88a59664ad315c9b8410f3ea05f88cb33bc969e275643395716a 301264 242471
+morceau 5c1ff6a861010138d69f32f2f3bb79c09e4b3cf067e50bed5319bb3fa1ae2338 283008 226379
 morceau d552ff6d09176396158fb9bec709e3c6af9b3744cfb8f9d9a0817fe27462d998 17600 14483
 morceau 0d37684da8582f5f92664d2565b6610fd3bc4b16c579c117e4a23162fdf108e4 34656 28534
 morceau 9ce0908610348cd660650c0cce0328cd3a1594ba903ff2e3f2defd827a66ded3 17056 14211
@@ -465,7 +464,8 @@ morceau 16c6de216a1a92844a0fe74ab6614d917fa74ef3db1f7664b44b67b0f226a45e 22688 1
 morceau 868971caba065442dbcfac0130c9fd9acb45dc77a575f2143bd67088b7dd66d2 68064 53814
 morceau 53acf053d51ea3e74b14b2e7d87c1b428d3e53fb524c1ffe5c10ddcd3920d1a4 74176 60873
 morceau db7a74c40ba25ed5d9db936c841b97902c9594a690704e0f1b257e0c4b45dcfe 65744 44155
-morceau b36d388b250afe8703822704d4faa2175c740b99c45b9b41e9020acdf2462230 444416 337473
+morceau 23ec5c5a87e3f9eb78b7405f4e2f50ba484f8137349ba721df589911a1f03946 299600 221597
+morceau 556614d7ba4b4b644f74a1e7a764d8a17c16a18084eaf8facc9eaea4560f8ec4 153264 123250
 morceau 8f215263e466a828dcf8ac6ec002e5bcc629baa147ea2fca8b82392c567c28eb 120288 107040
 morceau b92fe64b86cd237c0d8683c3c7f0220a20fd39f165275eba11902129ffa665a4 4194528 3495394
 morceau 7c3d1515dbb0ee32be0e9fef89e2235b0235e749793e7d2079ec7e5cc215de89 272 219
@@ -642,10 +642,10 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau 4b4482469f33557c7efb7e08e7798f6d318e65d78861032ca9c17af1e0dcdf06 129408 39381
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau c43eb2cf5438a46ca00529ef7c8bc8423435144d4778da85a7603cf8c0ecf6b0 521024 230200
-fichier 8d8b6ab310bbc33111902d9e778c9e3906d5d47cca06450d07588cd1b76fb96b 12305920 bloc.windows.template_release.x86_64.dll
-morceau 27e240211c9505c1f4959735f92fc1f82ea7d6cd9a73a8785cd8703b51ec38b8 8388608 4234655
-morceau 10327c09548fefed4d8697dac12ca962a5bb9a3a63545b44645e751d2ef0acf2 3917312 1358189
+morceau ad9d9739ef6c38411dd179f8cf98e90f30be90904ddc2c7ce4f7fb72a048a851 521024 230193
+fichier 899f49749300abc02d90ec60eeec764266bb2b5773d21324fac8cf338ad1aabb 12320768 bloc.windows.template_release.x86_64.dll
+morceau 8ed263f3ae04ac30952b6106196a88f0172906d5fb145221d6694c5c04b4793e 8388608 4234127
+morceau 814f5801a3ce226bfccce43d4da2f0a357721af640a955b182e4196bf598e18e 3932160 1366561
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -687,6 +687,18 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 22 h 49
+### Cartes
+- La grande carte (N) ne couvre plus la vie, les munitions ni l'état des zones. Les positions signalées ne passent plus sur le score.
+### Armes
+- Balles : des impacts plus francs de près, et chaque objet répond selon sa matière : bois, tôle, toile, pierre. Les trous se voient enfin sur les conteneurs et les véhicules.
+- Explosions : la poussière au sol suit le relief et prend la couleur du terrain, la fumée est sombre et plus dense.
+- Armes mieux départagées : le MK-4 tire un peu plus vite, le VS-9 et le MR-16 dominent moins de près, le MAK-10 devient le plus rapide des mitraillettes au contact.
+- Le Drakov garde ses deux balles au corps jusqu'à 43 m ; la Winster 94 porte moins loin, mais s'épaule plus vite.
+- Nouveaux coups de feu pour la Stan Mk2, le M1-S et le MR-16, que l'on confondait avec d'autres armes.
+- En match, les grenades et le stim se reconnaissent d'un coup d'œil, et les textes restent lisibles devant un mur clair ou la neige.
+### Sons
+- Match à mort et Domination : on entend mieux venir un ennemi. Ses pas sont plus forts, et les autres bruits s'effacent quand il approche.
 ## 29 décembre 2026, 22 h 15
 ### Grande bataille
 - Un 4x4 ou un pick-up neuf survit à une première roquette, et les équipages sautent avant l'explosion.
@@ -1461,35 +1473,3 @@ nouveautes
 - Beaucoup moins de triangles à afficher : le jeu est plus léger sur toutes les cartes.
 ### En jeu
 - Domination : la jauge dit si tu neutralises une zone ou si tu la captures.
-## 28 décembre 2026, 16 h 43
-### Cartes
-- Choisis ta carte sur des maquettes en blocs.
-- L'Aérodrome et Le Centre-ville refaits façon Counter-Strike : des hauteurs, des passages de côté et moins de longues lignes droites.
-- Des objets de rue et de chantier et de nouveaux abris sur toutes les cartes. Les départs sont mieux protégés.
-- L'Aérodrome : on ne peut plus monter sur le mur d'enceinte et tenir la base ennemie de là-haut.
-- Les cartes sont plus légères à afficher, et la pause fait moins travailler le processeur.
-### Menus
-- Accueil, armurerie, réglages, pause et fin de match épurés : l'essentiel d'abord, le reste à un clic.
-- Destruction : les sites A et B sont peints au sol et sur les murs, avec des flèches en chemin, et indiqués sur la petite carte.
-- Destruction : la bombe et le kit se voient sur ceux qui les portent, et la boutique propose les sept nouvelles armes.
-- L'expérience suit la difficulté : 30 % de moins en Facile, 25 % de plus en Dur, 50 % de plus en Expert.
-- Les niveaux demandent 20 % d'expérience en plus, et l'or se gagne un peu moins vite. Tu gardes ton niveau, ton or et tout ton équipement.
-- Dix nouveaux défis demandent un type d'arme. Ils n'arrivent que si tu as l'arme.
-- Le jeu te prévient si tes réglages ne sont pas sauvegardés et réessaie tout seul.
-### Armes
-- Toutes les armes refaites en blocs, d'après de vraies armes. Chacune a sa mire, ses viseurs, ses accessoires fixés sur leurs rails et sa propre secousse.
-- Nouveaux gestes de recharge : la Winster 94 se charge par le côté, la Duplex 12 bascule ses canons, la Viper 44 sort son barillet, le mousquet se charge à la baguette.
-- Une sensibilité par viseur : mire et point rouge, lunettes, sniper, sniper avec zoom fort. Tes anciens réglages sont repris.
-### Bots
-- Destruction : après ta mort, tu vois par les yeux d'un équipier. Clic gauche pour le suivant, clic droit pour le voir de dos.
-- Les bots te repèrent plus vite, coupent leur recharge pour riposter et gardent en joue le coin où tu as disparu.
-- Tes équipiers s'écartent de ta ligne de tir, te suivent mieux et te préviennent des grenades.
-### Sons
-- Domination : affichage épuré, drapeaux et marquage au sol en blocs, moins d'annonces.
-- Bois, pierre, métal, verre et toile ont chacun leurs éclats, leur trace et leur bruit.
-### Launcher
-- Les actualités en haut, et deux cases en dessous qui mettent en avant des skins, les caisses et les événements.
-### En jeu
-- Les mains et les bras à la première personne sont plus petits, et les pistolets plus gros et mieux tenus à deux mains.
-- Tu sprintes moins vite, la glissade ne t'accélère plus, et tu t'arrêtes plus vite.
-- Les caisses ont leur propre écran et donnent moins de doublons.
