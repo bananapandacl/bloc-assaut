@@ -1,4 +1,4 @@
-version 29 décembre 2026, 8 h 13
+version 29 décembre 2026, 8 h 42
 fichier 28032126f480de8bbceb5760b6266a4d1489cf102065abfac870c8106e9dfec3 272907448 BlocAssaut.pck
 morceau 49007d140a67a387bce12fd190746152d744044df7af094b050950c8da81c533 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -663,9 +663,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 4a67b76f453f00d6538c823bbad81737438e00d3e1cde0dc6ecf3719312aa776 111936 34674
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 642c753d2b7d1afbabff48616df219fec79da4cd0c95534781a9cc250a9d6058 455704 202647
-fichier 81d4901a6321bd89380381af137880692e67a890858e3f496046d7e958e3a801 9898496 bloc.windows.template_release.x86_64.dll
-morceau eb3e2089e125087a73ed390378063498e13af701e6c4093ed2cb22c0c9519357 8388608 3980608
-morceau 9157bfcb00973aa5ba24451bd2c0c1cda073a8d0974df1be6d6efd171a59ada6 1509888 462767
+fichier 5186921c50ce2b2e80e46915726824edf0e1f8b5426906db11363c3673567413 9953792 bloc.windows.template_release.x86_64.dll
+morceau 0ea9d7c595a75190da011ff5d4cc829df1707077c91b5eda064918e65e9244fb 8388608 3982578
+morceau e67990f701197d2291b70df4b80ce6bfd77134f3c7504b4440d1f1434cca44fc 1565184 484736
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -686,7 +686,7 @@ morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
 launcher 19760df4a492677e4f0cf74a17337880e5f594f7f2c0412f4ae7c4068c3eacd7 900608 Bloc-Assaut.exe
 morceau 19760df4a492677e4f0cf74a17337880e5f594f7f2c0412f4ae7c4068c3eacd7 900608 513708
-affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|32 contre 32 dans une vallée immense : cinq drapeaux, à pied, en 4x4 ou en hélicoptère.
+affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|64 contre 64 dans une vallée immense : sept drapeaux, à pied, en 4x4 ou en hélicoptère.
 affiche 0b4c10991a3853461f7dbc8854ccd48313acbb5b5ee0ab9369ad174aed35345f telepherique|NOUVELLE CARTE|Le Téléphérique|Une petite station sous la neige, pour le 5 contre 5 : la gare en hauteur, le chalet et le garage.
 affiche 82f9ce9424c102ae283e2a63d8728270e747fd9da98200e48eddddd1bf7b3e21 centre-ville|NOUVELLE CARTE|Le Centre-ville|Toute en blocs : une avenue et ses tramways, une banque, un supermarché, et toujours un passage pour contourner.
 affiche 4bd298ae10e1c0323314cfe09a5f2c6f46ea9e9aa2cda220dca07313b8881601 mission|CAMPAGNE SOLO|Minuit chez Drummel|Tu es Cormoran, seul et sans bruit. Entre dans la villa, perce le coffre et repars en canot.
@@ -701,6 +701,11 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 8 h 42
+- Grande bataille : 64 contre 64, sur deux cartes deux fois et demie plus grandes, avec sept drapeaux chacune.
+- Les deux cartes n'ont plus rien de quadrillé : routes et rivière qui serpentent, champs de toutes les formes, bord de carte en falaise irrégulière.
+- Une bataille dure maintenant une vingtaine de minutes.
+
 ## 29 décembre 2026, 8 h 13
 - Quitter une partie ne fait plus rien perdre : tu gardes toute l'expérience gagnée, plus la prime de fin selon la part jouée, et un défi réussi est payé tout de suite. La pause affiche ce que tu as déjà gagné.
 
@@ -936,75 +941,4 @@ nouveautes
 - Séries d'éliminations en match à mort et en domination : huit bonus, trois à choisir avant le match (bouton BONUS DE SÉRIE de l'armurerie), à lancer avec les touches 3 à 6.
 - On voit plonger les bombardiers et tomber les bombes ; une alerte rouge dit d'où t'éloigner, et un toit te protège. Un appareil touché fume avant de s'écraser.
 - Le Centre-ville et La Station ont leurs propres sons : ville au loin, sirènes, pigeons, enseigne qui grince ; on entend le carrelage et le verre brisé sous les pas.
-
-## 28 décembre 2026, 14 h 53
-- Réglages : une page AFFICHAGE. Petite carte tournante, entière ou masquée, avec sa taille et sa portée ; liste des éliminations, points marqués, croix de touche et repères des alliés se coupent un par un.
-- Le réticule ne s'écarte plus quand on bouge (réglable dans la page VISEUR).
-- Un crâne marque tes éliminations, en doré pour un tir à la tête.
-- Une sensibilité à part pour la lunette du sniper.
-- Les tirs ennemis claquent enfin : secs et puissants, étouffés seulement de loin ou derrière un vrai mur.
-- Une radio annonce les zones prises ou perdues, qui mène et la fin du match.
-- L'Aérodrome a ses propres sons : vent, alouettes, tôles du hangar, antenne.
-- Chaque arme a un nom : MK-4, KA-47, Ozi, Drakov, Kar-98, Desert Hawk...
-- Nouveaux sons d'armes, faits de vrais enregistrements : plus le calibre est gros, plus ça tape.
-- Silencieux refaits, un par arme.
-- Nouveaux accessoires : poignées, crosses, laser, viseur holographique, lunette courte, compensateur, cache-flamme et tambour.
-- Le Kar-98 et le Mousquet 1777 rejoignent l'armurerie.
-- Il faut un peu plus de temps pour abattre un ennemi.
-- Toutes les armes ont plus de recul, et leurs balles s'écartent en rafale, en marchant et sans viser.
-- Plus une lunette grossit, plus il faut de temps pour viser.
-- Domination : les bots ne s'arrêtent plus pour tirer de l'autre bout de la carte, et passent davantage par les côtés.
-- Les bots obéissent aux mêmes règles que toi : pas de glissade sans élan, pas de tir instantané en sortant d'un sprint.
-- Un équipier arrêté pour te laisser viser ne reste plus planté : il passe derrière toi.
-- Les bots sont bien plus forts : ils réagissent plus vite, ramènent leur viseur sur toi presque deux fois plus vite et tiennent mieux leur recul.
-- Quatre niveaux dans les matchs : Facile, Normal, Dur et Expert. « Normal » est nettement plus relevé qu'avant.
-- En Dur et en Expert, tes équipiers montent aussi de niveau.
-- Après un match, deux cartes au choix, en image : touche 1, touche 2 ou un clic, et le match suivant part tout de suite, avec les mêmes équipes et les mêmes armes. Jamais deux fois la même carte de suite.
-- Un vrai écran de chargement : la carte en image, le mode, le but et un conseil.
-- Les armes des morts restent au sol 20 secondes : maintiens F pour prendre celle à tes pieds, avec ses pièces et ses balles, jusqu'à ta prochaine mort.
-- Cinq équipements à préparer dans l'armurerie : une arme et ses pièces, une arme de secours. Chacun porte le nom que tu lui donnes, et le tien d'aujourd'hui est le premier.
-- Après une mort, change d'équipement d'un clic ou avec les touches 1 à 5.
-- Réglages, page VUE : trois jeux de couleurs d'équipes pour les daltoniens (affichage, zones, brassards) et un texte plus grand en match.
-- Réglages, page VISEUR : un contraste renforcé, pour garder le viseur lisible sur le ciel et les murs clairs.
-- Le Port et Le Village sont bien plus grands (environ 100 x 70 m) : plus d'abris, plus de détours, et le premier ennemi arrive moins vite.
-- La Prairie est refaite façon Counter-Strike : deux cours de site, un milieu en chicane, des tunnels, une grange et une maison à traverser, un balcon et des perchoirs.
-- Nouvelle carte, Le Centre-ville : 104 x 74 m de rues, une avenue avec ses tramways, une banque, un supermarché, un parking et une cour d'immeubles. Deux niveaux, des galeries, une ruelle en contrebas et toujours un passage pour contourner.
-- Choix de la carte refait : chaque carte se montre en maquette de blocs, avec ses zones, et la même maquette t'attend à l'écran de chargement.
-- Nouveaux sons de victoire, de défaite et de menus.
-- Avant le compte à rebours, les deux équipes sont présentées dans leur base, avec leurs armes et leurs noms.
-- À la fin du match, le meilleur joueur en gros plan, puis le podium des trois premiers. La touche de saut passe ces scènes.
-- Destruction : chaque manche, chaque élimination et chaque bombe posée ou désamorcée rapporte de l'argent. Au début de la manche suivante, tu achètes ton arme toute prête, un gilet, un casque, une grenade ou une pince à désamorcer.
-- Destruction : tu gardes ton équipement si tu survis, et tu ramasses l'arme d'un soldat tombé avec E. Il faut maintenant 7 manches pour gagner, et on échange les camps après 6.
-- Domination : les bots ne s'arrêtent plus en route pour tirer de loin, on se bat autour des zones. A et C changent de place sur La Prairie, La Carrière, L'Aérodrome et La Gare.
-- Tous les effets passent au style blocs : explosions, fumée, poussière, éclats, sang et douilles en petits cubes, traces de balles et vitres brisées en gros pixels.
-- Cartes : les bandes peintes des murs de La Carrière ne scintillent plus, l'enseigne du Port se lit en entier, et des créneaux, poutres et caisses ne flottent plus dans le vide.
-- À la fin d'un match, l'expérience gagnée est comptée ligne par ligne et remplit une grande barre, niveau après niveau.
-- Chaque arme, accessoire ou camouflage débloqué est ensuite montré en grand, en 3D. La touche de saut passe la scène.
-- L'Aérodrome et Le Centre-ville dessinés en blocs, dans les mêmes tons ternes : textures en pixels, avion, tramways, façades et arbres en petits cubes.
-- Les menus, l'armurerie et l'affichage en match passent au style blocs : pavés gris, police en pixels, barres et icônes en gros pixels, toujours dans des tons ternes.
-- Nouveau launcher : bannières animées et une page « À venir ».
-- Mises à jour bien plus légères : le launcher ne prend que ce qui a changé, avec une barre qui montre la part faite, la vitesse et le temps restant.
-- Launcher plus simple : une colonne avec un seul gros bouton, et une actualité à la fois.
-- Un téléchargement coupé reprend là où il en était, tu peux le mettre en pause, et RÉPARER remet en état un jeu abîmé.
-- La Gare a aussi son vrai ciel, et on voit mieux dans les hangars, sous les quais couverts et dans les ruelles à l'ombre.
-- Quatorze nouvelles médailles en match (premier sang, tir lointain, coup double, briseur de série, 10 et 15 éliminations sans mourir...), avec leur insigne à l'écran.
-- Trois défis par jour et trois par semaine, avec de l'expérience et de l'or à la clé.
-- 54 cartes de visite et 40 emblèmes à débloquer, à choisir dans CARRIÈRE. L'écran de mort montre celle de celui qui t'a eu.
-- Page CARRIÈRE : ton temps de jeu, en tout, par mode et par arme. Il se compte à partir de cette version.
-- Menu beaucoup plus simple : Jouer, Armurerie, Carrière, et c'est tout. Les défis sont rangés dans Carrière.
-- Tous les objets du décor sont refaits en petits cubes, sans couleur vive : camion, voitures, tracteur, chariot élévateur, conteneurs, caisses, barils, sacs de sable, tour de guet. Une vingtaine de nouveaux objets, posés au pied des murs de La Prairie, La Carrière, du Port et du Village : on peut s'abriter derrière.
-- Page CARRIÈRE refaite, une chose par page : résumé, armes, défis, médailles, cartes de visite, emblèmes. Les blocs arrivent l'un après l'autre, les barres se remplissent et les chiffres montent.
-- Touches : choisir une touche déjà prise échange les deux actions au lieu de les mélanger, et chaque action a son bouton pour revenir à l'origine. Clavier, boutons de souris et molette.
-- Séries d'éliminations en match à mort et en domination : huit bonus, trois à choisir avant le match (bouton BONUS DE SÉRIE, dans le choix de la partie), à lancer avec les touches 3 à 6.
-- Drone, brouilleur, caisse larguée, missile que tu pilotes, mortier, frappe aérienne, hélicoptère et drone avancé. Les bots s'en servent aussi, et drones et hélicoptère s'abattent.
-- On voit tomber les bombes et les obus, et un appareil touché fume avant de s'écraser.
-- Tu préfères sans ? Un réglage coupe tout.
-- Des skins pour les douze armes, en cinq raretés : vert, bleu, épique, légendaire et mythique. Les plus rares changent la forme de l'arme, ses gestes, ses traces de balles et son bruit.
-- Des caisses à ouvrir avec l'or gagné en jouant, chances affichées et légendaire garanti en 20 caisses au plus. Dans l'armurerie, bouton SKINS ET CAISSES.
-- Tous les soldats sont refaits en blocs : quatre gabarits, trois tenues chacun, casques, cagoules, barbes et sacs en relief, et des mains carrées qui tiennent vraiment l'arme.
-- Mode Destruction : la bombe a ses vrais bruits (sacoche, clavier, bip qui accélère, outils, grosse explosion).
-- Nouveaux sons quand tu touches, à la tête et à l'élimination : un « tic » court et sec, façon Call of Duty.
-- Nouvelle campagne en solo : tu es Cormoran, un agent secret, sans équipier. Première mission, « Minuit chez Drummel » : entre de nuit dans une villa au bord d'un lac, coupe le courant, perce le coffre et repars en canot.
-- Deux gadgets : une montre qui montre les gardes à travers les murs, et un briquet qui sonne pour les attirer. Attention aux caméras et aux corps laissés en plein passage.
-- Arbres, buissons, herbe, lierre et rochers refaits en blocs sur toutes les cartes, dans les mêmes tons ternes.
 
