@@ -1,6 +1,6 @@
-version 29 décembre 2026, 21 h 48
-fichier 10f0b427438d5f9e8584f953479782243ae6dbdc3c96f0f0b39dcb51bf117448 222862880 BlocAssaut.pck
-morceau ebd12e09079854e0c95ee64313d4518849a0b20d82c9ed718a48a1852b3946cd 112 45
+version 29 décembre 2026, 22 h 15
+fichier 3fccac4cf85d28ac5bef3f1fff5eb69e87c5adbef8e3b5a4d9f505d3b9bd36b3 222811488 BlocAssaut.pck
+morceau e16cf4399416f1e5d6a1c4b8a4c9954211c77b24a8fd38b41037b43228b05f9b 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
 morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
 morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
@@ -203,8 +203,9 @@ morceau 07b9f6cc3d590174bd0063feee762248198a7489f02b0780c93867c034a174b9 229360 
 morceau 24c78de343c91c904eff92f7d173bf18e63a70658bde5f32b988788177109fa3 266832 260907
 morceau 5c35d94ce7d5d6d7059a4b3453e0024e4228ac96421693201f61cc45a7c40562 99232 97067
 morceau 18723094cbdd5e189837307598d66f593e1932cc74d18e4aedd06fcbf015a722 630560 612155
-morceau 8d955eb0c0b978772e95e811164bfefa05bbd11d94661268c6fbbed03aef1fd0 382432 369255
-morceau 2b2c957bfc0e9ecc32305c32d5edc2e00ffc140212e278a723a3c1e42056b4df 690432 670049
+morceau 06400f884041c5013b0f0ce3acf3b3d88a4787619e8b47981f37109f15584891 643440 621565
+morceau 4e6432e016bfa4a698bb20f94ea10dd44837384cf98feb434c2a1c149b8fae0e 155792 150472
+morceau 7db0aa2ca915a8cd76220150f65a7293a3a20afa34d52a0dddfeb16d45ed1481 222176 217265
 morceau a3c4e64bc086c103a60347e905953acb2498976f4741119904288dc03b46c373 215200 211250
 morceau e6320714399c35c6e8cbbe39e17951c25eba86b9bdff08372594f7f6bbf834c7 424704 410652
 morceau 48c70292dae0785ac9e3f1b314ea4475a0b33334b337e255c7c241abc4cbe28b 235792 226735
@@ -222,7 +223,8 @@ morceau bf6095451c783873547e193b3892947c0467592a2fef5ff19ff6a522eeda1727 442608 
 morceau decc2eed0e524d1d27445c92daab5774dc2697bb514313ae774ed61c0aeef9c5 155888 151791
 morceau 9b27ca4b2a484fe190cc5ead74f5bd1f118802fcfbff3f3591b804cad1e8205a 176352 170878
 morceau 12c89413abc01be03b98f0b9646fe91a4c9eeaad0a2fa0e87a0ec20401a1e978 210368 203952
-morceau 5bf764a617812753e6ccdb556772bfed4636c3f389bb3af7b92a9e47c87056f8 253232 244919
+morceau 16f50ceefd15238e5f044a969721329a8d563a6177ee863c62f43ae58017a7f8 211632 204257
+morceau ee444edb25d6e3b31b818eb9a78f4120535f5fb8d13e824a0804c7edf167f67a 41664 40708
 morceau 1770c205dca892aa421e83988f7ebed0850daa543bff4f69dfdf7c21ceee348f 599328 580148
 morceau 85b106906d51c3239977e681dab5f366654e4e9558e91d0a05d95d8e41f77744 258464 254472
 morceau 5dd56d86fb2d1b7d9a9f90727769fcdfee1c63efc9a15d3f34af6d47223b8ec0 175168 169328
@@ -640,10 +642,10 @@ morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
 morceau 4b4482469f33557c7efb7e08e7798f6d318e65d78861032ca9c17af1e0dcdf06 129408 39381
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
-morceau a5d83cd420ca06d78187a5add401f8d067bc57ca90d8ce10bf2f0a1637a86e31 521024 230201
-fichier 0b7850faf70c4f85bdacf13466ac74081ff20eda472771ce55f1145dc248539b 12294144 bloc.windows.template_release.x86_64.dll
-morceau 9e5dca8a4de7e3319f0ceb558ecf9b52018cdf1796910908c3bb41d8e7912c29 8388608 4235470
-morceau 73e6df85cceab8feaa79944aadba1932f6826e56de5a19f80e00b33fe4968bb5 3905536 1351158
+morceau c43eb2cf5438a46ca00529ef7c8bc8423435144d4778da85a7603cf8c0ecf6b0 521024 230200
+fichier 8d8b6ab310bbc33111902d9e778c9e3906d5d47cca06450d07588cd1b76fb96b 12305920 bloc.windows.template_release.x86_64.dll
+morceau 27e240211c9505c1f4959735f92fc1f82ea7d6cd9a73a8785cd8703b51ec38b8 8388608 4234655
+morceau 10327c09548fefed4d8697dac12ca962a5bb9a3a63545b44645e751d2ef0acf2 3917312 1358189
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -685,6 +687,15 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 22 h 15
+### Grande bataille
+- Un 4x4 ou un pick-up neuf survit à une première roquette, et les équipages sautent avant l'explosion.
+### Armes
+- Les soldats se tiennent en garde, genoux fléchis, bougent à l'arrêt et accompagnent leur recharge de tout le corps. Touchés vers l'avant, ils tombent à genoux avant de s'écrouler.
+- Quand une grenade te tue, la caméra se place là où l'on voit le corps, et non derrière une caisse.
+- Skins du MAK-10 : les décors suivent la nouvelle forme de l'arme. Plus rien ne flotte sur le Vampire, la Borne d'arcade, la Dernière prise et la Haute tension.
+### Fin de match
+- Présentation des équipes et podium : plus de soldat caché derrière des planches ou un bord de bateau, perché sur un toit ou les pieds dans l'étang.
 ## 29 décembre 2026, 21 h 48
 ### Cartes
 - Domination : à L'Aérodrome et à La Scierie, les zones A et C sont sur les côtés. On ne se bat plus tous au milieu.
@@ -1482,24 +1493,3 @@ nouveautes
 - Les mains et les bras à la première personne sont plus petits, et les pistolets plus gros et mieux tenus à deux mains.
 - Tu sprintes moins vite, la glissade ne t'accélère plus, et tu t'arrêtes plus vite.
 - Les caisses ont leur propre écran et donnent moins de doublons.
-## 28 décembre 2026, 15 h 23
-### Cartes
-- Le Village, Le Port et La Carrière sont refaits à leur tour façon Counter-Strike : passages couverts, balcons, galeries de mine, piles de conteneurs, et deux sites de bombe par carte.
-- L'Aérodrome et Le Centre-ville ont leurs deux sites de bombe pour le mode Destruction, et coûtent environ deux fois moins à afficher.
-- La Gare a ses propres sons : wagons qui grincent, attelages qui cognent, ballast sous les bottes.
-- Le Centre-ville et La Station ont leurs propres sons : ville au loin, sirènes, pigeons, enseigne qui grince ; on entend le carrelage et le verre brisé sous les pas.
-### Armes
-- Sept nouvelles armes : VS-9 (silencieuse d'origine), M1-S, MAK-10, Duplex 12, Winster 94, Stan Mk2 et le revolver Viper 44.
-- Les dégâts baissent avec la distance, à toutes les armes. L'armurerie montre ce qu'il en reste à 40 m.
-- 30 nouveaux camouflages, soit 44 par arme : jungle, dazzle, serpent, zèbre, léopard, ruche, flammes, circuit, plasma, marbre, or rose, diamant, aurore... Chacun a sa condition : tirs de dos, sans viser, presque mort, séries, victoires, défis, médailles.
-- Écran des caisses : les noms d'armes et les textes s'affichent sans lettres abîmées.
-### Sons
-- On entend mieux d'où viennent les ennemis : leurs pas disent s'ils sont à gauche, à droite ou derrière, et s'ils approchent, même derrière un mur.
-### Bots
-- Panneau de mort : le niveau de l'adversaire ne s'affiche plus deux fois l'un sur l'autre.
-### Menus
-- Séries d'éliminations en match à mort et en domination : huit bonus, trois à choisir avant le match (bouton BONUS DE SÉRIE de l'armurerie), à lancer avec les touches 3 à 6.
-### En jeu
-- Tous les camouflages sont redessinés en pixels.
-- Les cinq anciennes peintures disparaissent. Leur prix est rendu en or, qu'elles aient été achetées ou gagnées.
-- On voit plonger les bombardiers et tomber les bombes ; une alerte rouge dit d'où t'éloigner, et un toit te protège. Un appareil touché fume avant de s'écraser.
