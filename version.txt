@@ -1,4 +1,4 @@
-version 29 décembre 2026, 3 h 03
+version 29 décembre 2026, 3 h 36
 fichier d6e11c1ecd0fa4f508faa6fd3d561da0fd9fab3c7f1b4f5b666fb0e87aac169f 272886824 BlocAssaut.pck
 morceau 046647795632bb9c86fa2b942ee3f5c97770c02c19172922bfcfc22f5094bf1c 112 45
 morceau 73332a6e405a0a3be59539cfd2996aecdb2d12bfa37d49e8f0ed1cd3a79b77d6 272672 259681
@@ -660,9 +660,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau b5df7004ae6446d4e551d427b81676177cc10cb44d35214b5cba993903396abe 111552 34527
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 06d53fa23c5216053782227b477d8cddaeeeec7163d6a61d06154cdb56b25024 454312 201986
-fichier 36c7135dd2d4b8177a7127b99d7a9c88edc2c4fec59dc947ace4d8bc74fe85a6 9439744 bloc.windows.template_release.x86_64.dll
-morceau 32feb1708c7df7c3e953fa5b7d970dbc29d2dea7873c9b2d4e4e86fabd0cf88b 8388608 3923397
-morceau c309fcf58895fd5721f6474010458a0dcee9ca8c26a9c06d2bab3c742760440b 1051136 319932
+fichier 94364d46a9d9f1d854472b880a71f5d78d2ad0a0f53fc77e7df123b08b1048a0 9475584 bloc.windows.template_release.x86_64.dll
+morceau c272d444fffbc3ce8a9dc0ee2540aa25413ebab548a8d50a00b47892db19be73 1777509 892395
+morceau c815fb500b6d4719bfb74ebcf7c6728b7cdaf2727e87fe74ec92c86b47996bc3 7698075 3368995
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -698,6 +698,19 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 29 décembre 2026, 3 h 36
+- Les hélicoptères des bots tiennent bien plus longtemps : ils gardent leurs leurres pour les missiles qui arrivent, se replient quand on les vise et ne s'arrêtent plus au-dessus des drapeaux. Un missile trompé plonge vraiment vers les leurres.
+- Grande bataille plus fluide : beaucoup moins d'à-coups quand ça tire de partout et quand des renforts arrivent.
+- Grande bataille : les piles des deux ponts arrêtent les balles, et l'affichage tient à toutes les tailles d'écran.
+- À La Scierie, des piles de bois protègent mieux les départs et coupent les longues lignes de tir.
+- Les portes du bureau et l'allée sud sont élargies pour circuler sans coincer.
+- Au contact, les bots évitent de foncer au couteau contre un obstacle ou en retraite, et sortent plutôt leur pistolet.
+- Leurs grenades aveuglantes ne sont plus annulées à tort ni lancées derrière un nuage de fumée.
+- Les équipiers préviennent plus sûrement quand une grenade ennemie arrive au ras du sol.
+- Les skins jouent bien leur sortie au retour en vie ou en début de partie, et ne restent plus allumés dans l'armurerie ni au menu.
+- Les braises, éclairs et griffures manquants sur certains skins apparaissent bien au bout du canon et aux éliminations.
+- Les traces, impacts et éliminations de skins s'affichent à la bonne hauteur sur les ponts, plafonds et tirs à la verticale.
+
 ## 29 décembre 2026, 3 h 03
 - Grande bataille : en vue intérieure (T), chaque 4x4, pick-up et hélicoptère a son vrai poste de pilotage, avec volant, manche, cadrans qui bougent et voyant d'alarme.
 - Grande bataille : vise un drapeau et appuie sur T (ou clic molette à bord) pour y envoyer ton escouade. Des points si elle le prend.
@@ -1040,12 +1053,4 @@ nouveautes
 - Tous les menus peuvent se faire au clavier.
 - Un plantage en quittant une partie est corrigé.
 - Armes, gants et manches ont de vraies matières, et les crosses se voient enfin.
-
-## 28 décembre 2026, 10 h 40
-- Tous les coups de feu sont refaits.
-- Le sprint et la glissade sont moins rapides.
-- Le sniper tue d'une balle à la tête et a cinq balles. Le vieux fusil n'a qu'une balle, mais elle tue au corps.
-- Onze armes au choix.
-- Des médailles, et un défi à réussir à chaque partie.
-- La Prairie, les caisses, les sacs de sable et les véhicules ont de vraies matières.
 
