@@ -1,4 +1,4 @@
-version 30 décembre 2026, 10 h 23
+version 30 décembre 2026, 15 h 00
 fichier b2b085fb7a09fbe427e49b4225305e572180f61918b518eb75486edd3dc37691 223122356 BlocAssaut.pck
 morceau 2690451564a9115907d6979efaa0efcc433df0e4fa1ae81a9b7af71349809e34 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
@@ -645,9 +645,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 100e32633acb2e64b270913411ff11fedebd7a912f5b898655829ff414ae8b18 129456 39395
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 838a8f6dae3f2f22de0fc73f6737dcd8f027f5b0b8af6e6a27a284d0065a73d7 521204 230280
-fichier 9be6426bd76ce4d9416a333cd1a1f246717844b3215b35b48c2d15743d84df06 12389376 bloc.windows.template_release.x86_64.dll
-morceau 59c4614457a4cde0e7308cb95d0bccbc79f272980c14baaa2c5d035135b1c3ba 8388608 4236131
-morceau 15b2129e4d5cedeb2a7686969215669f67d0886ba03cb528ae25e70cc310c8ce 4000768 1397392
+fichier e69a58a7217136b72d48f347a867c5b7067d0588d2f8c36954883c96f4eea0a4 12474880 bloc.windows.template_release.x86_64.dll
+morceau 83e573807ba4a2c0be6d6f1b64affceffe4bc9261d29c36c83698a542dda62ae 8388608 4234540
+morceau 1064cf96583bf43801fee65ceb083ba722a552b31878c6571f0c56d3b0af79af 4086272 1433524
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -689,6 +689,14 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 30 décembre 2026, 15 h 00
+### Bots
+- Un ennemi touché file derrière l'angle le plus proche, puis ressort tirer par un autre côté au lieu de rester planté.
+- Domination : les bots attaquent les zones à deux ou trois, l'un couvre pendant que l'autre entre, et l'équipe menée vise la zone la plus faible.
+- Tes équipiers avancent avec toi, un de chaque côté, et surveillent ton dos quand tu t'arrêtes.
+- Les bots rechargent moins souvent sous tes yeux et font deux fois moins de demi-tours en Domination.
+### En jeu
+- Pompe et mitraillette passent par les couverts pour s'approcher au lieu de tirer de très loin.
 ## 30 décembre 2026, 10 h 23
 ### Grande bataille
 - En grande bataille, les soldats et ton escouade ne restent plus bloqués contre les murs autour des drapeaux et des chemins.
@@ -1404,6 +1412,3 @@ nouveautes
 ## 28 décembre 2026, 22 h 24
 ### Grande bataille
 - Plus de chars, d'avions de chasse ni d'antiaériens. Il reste les 4x4, les pick-up et les hélicoptères.
-## 28 décembre 2026, 22 h 11
-### Armes
-- Dragon de braise (MK-4), Requin tigre (RM-87) et Cœur de givre (Drakov) sont redessinés : l'arme entière est taillée dans son thème, en grands pans, avec une seule lumière vive.
