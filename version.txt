@@ -1,4 +1,4 @@
-version 30 décembre 2026, 0 h 35
+version 30 décembre 2026, 10 h 23
 fichier b2b085fb7a09fbe427e49b4225305e572180f61918b518eb75486edd3dc37691 223122356 BlocAssaut.pck
 morceau 2690451564a9115907d6979efaa0efcc433df0e4fa1ae81a9b7af71349809e34 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
@@ -645,9 +645,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 100e32633acb2e64b270913411ff11fedebd7a912f5b898655829ff414ae8b18 129456 39395
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 838a8f6dae3f2f22de0fc73f6737dcd8f027f5b0b8af6e6a27a284d0065a73d7 521204 230280
-fichier 1b4967f6c1c10de9ea862ad43908b6a9d231ec3048a4e4ffa8ae98a17bab22c5 12375552 bloc.windows.template_release.x86_64.dll
-morceau a265d7839a23279610179a4b5cd3850a06ddd01f39f054930f7bca5c171dc50f 8388608 4234232
-morceau fd3b0a6c8a9c3311d8b4564a49952ccb5e3b46bed013b728b4a49d3bf87dd65d 3986944 1390907
+fichier 9be6426bd76ce4d9416a333cd1a1f246717844b3215b35b48c2d15743d84df06 12389376 bloc.windows.template_release.x86_64.dll
+morceau 59c4614457a4cde0e7308cb95d0bccbc79f272980c14baaa2c5d035135b1c3ba 8388608 4236131
+morceau 15b2129e4d5cedeb2a7686969215669f67d0886ba03cb528ae25e70cc310c8ce 4000768 1397392
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -689,6 +689,20 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 30 décembre 2026, 10 h 23
+### Grande bataille
+- En grande bataille, les soldats et ton escouade ne restent plus bloqués contre les murs autour des drapeaux et des chemins.
+- Les hélicoptères se posent plus nettement pour se réparer et les transports attendent d'avoir des passagers avant de décoller.
+### Armes
+- Le couteau ne vise plus un adversaire protégé au retour ni accroupi derrière un muret.
+- Coup de couteau coupé en fin de match, pendant la préparation du Siège et en véhicule.
+### Bots
+- Après la mort, la caméra qui suit un équipier vise avec lui et ne sursaute plus près des murs.
+### Menus
+- Après la mort, les touches 1 à 5 ne changent plus de classe quand le tableau des scores ou le plan cache les cases.
+### En jeu
+- Domination : le bandeau et la jauge de prise se lisent mieux, une alerte finie ne cache plus la prise d'une autre zone.
+- Les mécaniciens réparent bien les véhicules par les côtés au lieu de se figer sans rien faire.
 ## 30 décembre 2026, 0 h 35
 ### Menus
 - Menu : après l'entraînement ou l'histoire, on retrouve bien son mode, et reprendre une pause relance le bon match. L'aperçu de la carte ne reste plus vide.
@@ -1393,30 +1407,3 @@ nouveautes
 ## 28 décembre 2026, 22 h 11
 ### Armes
 - Dragon de braise (MK-4), Requin tigre (RM-87) et Cœur de givre (Drakov) sont redessinés : l'arme entière est taillée dans son thème, en grands pans, avec une seule lumière vive.
-## 28 décembre 2026, 22 h 04
-### Cartes
-- En match, maintiens la touche du plan (N) pour voir toute la carte : tes équipiers, les zones et le nom des lieux.
-- Le Centre-ville : des bots tombaient dans un trou au bout de certaines voitures garées et y restaient plantés ; ils circulent de nouveau partout
-- Le Téléphérique : on tire enfin au-dessus de la lame et du moteur de la dameuse
-- En 5 contre 5, les sept grandes cartes sont réduites d'un tiers à la moitié, en match à mort et en Domination : les fonds de carte sont fermés, les deux camps partent plus près et on se croise plus vite. En 10 contre 10, elles gardent leur taille.
-### Grande bataille
-- Nouveau mode, Grande bataille : 32 contre 32 sur une vallée immense, cinq drapeaux à prendre et à garder. C'est une avant-première : la carte et l'équilibre vont encore bouger.
-- Monte dans un char, un 4x4, un antiaérien, un hélicoptère ou un avion, seul aux commandes ou avec des équipiers à bord.
-- Un lance-roquettes contre les chars et un lance-missiles contre les avions et les hélicoptères, différents dans chaque camp, portés à l'épaule, avec leur lunette et leur recharge.
-- La Grande bataille fait monter ton compte autant qu'un match : drapeaux pris ou neutralisés, véhicules détruits ou abîmés, réparations, équipiers déposés près d'un drapeau, éliminations de ton équipage quand tu conduis.
-### Menus
-- Trois contrats à la fois, sur plusieurs parties : une carte, une arme, une façon de jouer. Un contrat rempli rapporte de l'expérience et de l'or, et un autre le remplace. Aucune date limite, et on peut en changer.
-- Des textes plus justes : le défi dit ce qu'il faut vraiment faire, le bouton d'achat prévient qu'il équipe tout de suite, et les annonces de domination disent quoi prendre.
-- Armurerie : ton arme reste entière au milieu quand tu choisis un camouflage, et plus aucun onglet ne passe sous le panneau de droite
-- Médailles, camouflages, classement et défis y comptent, avec dix défis propres à ce mode.
-- L'écran de fin dit d'où vient ton expérience, et la page Carrière a sa colonne Grande bataille.
-### Armes
-- Des fenêtres d'atelier, des lampes, des bouteilles et des tuiles éclatent sous les balles et les explosions ; tout est réparé au match suivant.
-- Carrière, page ARMES : clique sur une arme pour sa fiche. Éliminations, tirs à la tête, précision, plus longue distance, meilleure série et temps de jeu.
-- Après une mort, un équipement sans nom montre seulement son arme
-- Fumées des cheminées et des missiles plus fines et plus denses, à la place des gros cubes blancs. Une explosion toute proche ne repeint plus l'écran en jaune.
-- Pose une trousse de soins ou une caisse de munitions : on se soigne à côté, ou on y reprend roquettes et grenades.
-### En jeu
-- Les arbres lointains ne sont plus recouverts de gros pavés.
-- Un défaut dans le jeu ? Échap, puis « Signaler un problème » : l'image et tout ce qu'il faut pour le corriger sont rangés dans un dossier, à nous donner. Rien n'est envoyé.
-- Les soldats tombés sur le côté reposent vraiment par terre : leurs jambes ne flottent plus et leur tête ne s'enfonce plus dans le sol.
