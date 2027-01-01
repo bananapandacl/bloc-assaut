@@ -1,4 +1,4 @@
-version 1er janvier 2027, 14 h 35
+version 1er janvier 2027, 15 h 58
 fichier b2b085fb7a09fbe427e49b4225305e572180f61918b518eb75486edd3dc37691 223122356 BlocAssaut.pck
 morceau 2690451564a9115907d6979efaa0efcc433df0e4fa1ae81a9b7af71349809e34 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
@@ -645,9 +645,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 100e32633acb2e64b270913411ff11fedebd7a912f5b898655829ff414ae8b18 129456 39395
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 838a8f6dae3f2f22de0fc73f6737dcd8f027f5b0b8af6e6a27a284d0065a73d7 521204 230280
-fichier 5ba497c8a8184f232b0761d48273f396055c758932dcb3acfe4c93ad31efe0d7 12541440 bloc.windows.template_release.x86_64.dll
-morceau e68ec30f0d164129af475b125257daca00e920dce24abaa53ad1376da0ccfb81 8388608 4239344
-morceau 3b168d324f10018b6cbf17adae8022347e4068fd7496a827650bd7cf5030d236 4152832 1467686
+fichier 7eb1f230a24e7115e3633b21c6138631d7b36afe3c5b5a5c0f04b98dfc974569 12583424 bloc.windows.template_release.x86_64.dll
+morceau e45c098a5192ad9f0b0f92ef2cac132e11f91330df80a2141bc9293dae8b98f7 8388608 4240776
+morceau 55984d2baf821e70891810c63c11d8b62e01c773d20e59c094caf2ed0f9a0769 4194816 1487824
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -689,6 +689,28 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 1er janvier 2027, 15 h 58
+### Grande bataille
+- Les véhicules se heurtent sur toute leur longueur, et tu ne sors plus dans un mur, dans le vide ou dans un autre véhicule.
+- Le mitrailleur, ses tirs et sa vue tournent ensemble avec la tourelle.
+### Cartes
+- Camions, épave de La Station et palissades : les tirs et les sauts suivent mieux ce que tu vois.
+### Armes
+- Changer d'arme en pleine visée : le zoom descend avec l'arme au lieu de sauter. En Grande bataille et à l'entraînement, un clic fait juste avant la fin du changement d'arme compte.
+- En visant, les éclats et la poussière cachent moins la cible. Les trous de balle restent plaqués aux murs.
+- La main du MK-4 tient la bonne pièce pendant la recharge, et le bruit du verrou suit le geste sur les fusils de précision.
+### Fin de match
+- Rediffusions : on voit les vraies explosions des grenades et des mines, et une roquette tirée par un soldat tombé entre-temps.
+- Les noms ne bougent plus sur le podium, tes touches répondent dès le retour de l'armurerie, et Entrée relance aussi une Grande bataille.
+### Menus
+- Carrière : ton prochain déblocage est annoncé, et les défis faisables dans ton mode passent en tête.
+- Armurerie : l'arme et ses barres suivent toujours la souris, même après un clic sur un objet verrouillé. La breloque du jour s'achète et s'accroche en un clic.
+### Sons
+- À 10 contre 10, tu entends mieux les pas derrière toi et les tirs tout proches. Les pas des équipiers sont plus graves, et un ennemi un étage au-dessus ou en dessous ne sonne plus pareil.
+### Bots
+- Domination : tes équipiers reviennent et entrent dans une zone à deux plus souvent.
+### En jeu
+- Tes gains et tes touches sont mieux récupérés si une sauvegarde est abîmée.
 ## 1er janvier 2027, 14 h 35
 ### Grande bataille
 - Les hélicoptères sont plus graves et moins forts, gardent leur élan et la vue suit l'inclinaison.
@@ -1427,8 +1449,3 @@ nouveautes
 - Une sauvegarde recopiée en lecture seule n'empêche plus le jeu de garder ta progression.
 - Grimper sur un rebord en longeant un mur : on n'entre plus de quelques millimètres dans le mur, et le geste part plus sûrement.
 - Aux abords de la grange de la Ferme et de la maison du Dépôt, les portes ne sont plus gênées par une benne ni par un hérisson.
-## 28 décembre 2026, 22 h 42
-### Grande bataille
-- Au moment de partir, la case « Arme » montre toutes les armes que tu as débloquées
-### Armes
-- Les balles s'arrêtent sur ce que tu vois : plus de zones invisibles autour des camions, des tas de bois, des cheminées et des toits, sur toutes les cartes de match et en Grande bataille
