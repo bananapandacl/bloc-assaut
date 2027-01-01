@@ -1,4 +1,4 @@
-version 1er janvier 2027, 15 h 58
+version 1er janvier 2027, 17 h 50
 fichier b2b085fb7a09fbe427e49b4225305e572180f61918b518eb75486edd3dc37691 223122356 BlocAssaut.pck
 morceau 2690451564a9115907d6979efaa0efcc433df0e4fa1ae81a9b7af71349809e34 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
@@ -645,9 +645,9 @@ morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 
 morceau 100e32633acb2e64b270913411ff11fedebd7a912f5b898655829ff414ae8b18 129456 39395
 morceau e7067862585280b8f086bfc2c01b14305757c5004735044adabf0445a77df642 1072 522
 morceau 838a8f6dae3f2f22de0fc73f6737dcd8f027f5b0b8af6e6a27a284d0065a73d7 521204 230280
-fichier 7eb1f230a24e7115e3633b21c6138631d7b36afe3c5b5a5c0f04b98dfc974569 12583424 bloc.windows.template_release.x86_64.dll
-morceau e45c098a5192ad9f0b0f92ef2cac132e11f91330df80a2141bc9293dae8b98f7 8388608 4240776
-morceau 55984d2baf821e70891810c63c11d8b62e01c773d20e59c094caf2ed0f9a0769 4194816 1487824
+fichier bf501fc921967e5321b98cd3942206b49d2e55ec3e2fca356fa8dd7e269b1ed7 12585472 bloc.windows.template_release.x86_64.dll
+morceau cbf0354e4ce53b34d3bad9ce594e58c026ca12c0d1cfc16c82bd2a0f4e7ce639 8388608 4241308
+morceau 8d9df0a42a0ad85ab6007bdad8e0b300179570094aecf212db7d9e978d3516c2 4196864 1489339
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -689,6 +689,10 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 1er janvier 2027, 17 h 50
+### Grande bataille
+- Les Rouges se défendent mieux, les deux camps ont maintenant presque autant de chances de gagner.
+- Les véhicules des bots restent bien moins souvent bloqués dans les talus et les arbres.
 ## 1er janvier 2027, 15 h 58
 ### Grande bataille
 - Les véhicules se heurtent sur toute leur longueur, et tu ne sors plus dans un mur, dans le vide ou dans un autre véhicule.
@@ -1418,34 +1422,3 @@ nouveautes
 - Les huit légendaires d'événement ont leur arme, leur geste, leur tir et leur élimination : Soleil noir, Chasseur d'âmes, Léviathan, Couronne, Roi de la jungle, Nuit polaire, Cœur de forge et Foudre blanche.
 ### Sons
 - Un plantage rare est corrigé : le son pouvait lire un réglage déjà effacé quand la machine prenait du retard.
-## 28 décembre 2026, 23 h 19
-### Cartes
-- Le Port : les passages étroits entre les caisses sont élargis et des abris coupent les lignes de tir trop longues.
-- Le Port : les drapeaux des bases reposent bien sur les murs et les lampes des hangars sont alignées sous les poutres.
-- Le Port : les toits des hangars arrêtent désormais les frappes aériennes et la caméra de mort.
-- Le Village : le kiosque central repose sur son socle jusqu'au sol et les auvents des bases ne traversent plus les murs.
-- Le Village : un mur coupe la grande ligne de tir devant le belvédère, dont le parapet empêche de grimper au bord de la falaise.
-- Le Village : le balcon et l'escalier des arcades retrouvent toute leur largeur.
-- La Prairie : les passages serrés autour de la grange et du milieu sont élargis, et la ligne de tir qui traversait tout le centre est coupée.
-- La Prairie : la fenêtre murée de la maison du sud donne maintenant sur l'allée ouverte, et la façade au milieu passe bien du côté rouge.
-- La Prairie : les poutres et lampes de la grange et des tunnels collent au plafond sans flotter.
-- L'Aérodrome : la voûte des hangars au loin et le haut de la porte nord du hangar sont complets, la vue derrière les baraques est coupée et le couloir le long de l'atelier est élargi.
-- Le Centre-ville : un mur déplacé dans la rue haute supprime un recoin étroit et protège la sortie des bases.
-### Grande bataille
-- Les soldats se mettent à l'abri pour recharger et les véhicules ne restent plus plantés dans les bouchons. Quatre vrais niveaux de difficulté.
-- La deuxième bataille d'affilée a le même coup d'envoi que la première.
-- Carrière, statistiques : une page pour tes véhicules de Grande bataille. Temps à bord, éliminations, engins détruits, distance, batailles gagnées et drapeaux pris.
-- Un court conseil, avec ta touche, la première fois que tu pilotes un hélicoptère, que tu prends un drapeau ou qu'un missile te vise. Il ne revient plus ensuite.
-- Des mitrailleuses fixes derrière des sacs, près des drapeaux. Prends-en une (E) : elles tirent vite et leur bouclier te couvre de face, mais elles chauffent, tournent peu et laissent ton dos à découvert. L'ennemi s'en sert aussi.
-- Sur Les Deux Rives, la porte nord du bunker du Radar est dégagée et les sacs de sable sont bien sur le toit, où ils arrêtent les tirs.
-### Armes
-- Les armes tombées au sol n'apparaissent plus en double, restent à la bonne hauteur et ne disparaissent plus après un revoir.
-- La peinture des sites de bombe ne tache plus votre arme, vos mains ni la bombe.
-- Tous les skins légendaires et mythiques sont redessinés, sur les dix-neuf armes : Phénix, Kraken, Masque d'Oni, Pharaon, Borne d'arcade, Faucheuse, Totem... L'arme entière est taillée dans son thème.
-- Trois nouveaux légendaires dans les caisses : Dragon écarlate (MR-16), Grand blanc (M1-S) et Squale rouge (Kar-98).
-### Sons
-- Les annonces de série et d'aide au ramassage ne sont plus coupées ni superposées, même avec le grand texte.
-### En jeu
-- Une sauvegarde recopiée en lecture seule n'empêche plus le jeu de garder ta progression.
-- Grimper sur un rebord en longeant un mur : on n'entre plus de quelques millimètres dans le mur, et le geste part plus sûrement.
-- Aux abords de la grange de la Ferme et de la maison du Dépôt, les portes ne sont plus gênées par une benne ni par un hérisson.
