@@ -1,6 +1,6 @@
-version 2 janvier 2027, 14 h 59
-fichier f7b82c10d433b8fd5e0105054d98d5a8b358ee7fc4663e6c02a4a2c1c4445cfd 223367764 BlocAssaut.pck
-morceau 9784a6465c88a7536b645e5bfbd06b645dd7870f11d66da81cd4c5777e398ea7 112 45
+version 2 janvier 2027, 16 h 11
+fichier d5800f3434d992b840a3d8dc4502ce07ab6e809faf8862dcf5b94ccfca663c01 223986256 BlocAssaut.pck
+morceau 2cd85b537e52b44353b24bc67f1986e322bdb2270b2d33f342e536e29af27c77 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
 morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
 morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
@@ -111,7 +111,8 @@ morceau 97e827edc61d001694c116cd364eabdec5b206955443d4872f0a3adabd667a11 194208 
 morceau 7448026cac98cc16e96432f0e8cd790ea0a2ed27a83175ffd5f62cb41e086a65 642048 626596
 morceau 0916d92330849e8db0a7cdfbd383bd5b219dfe5b9bd5ef38daa6c0710af3b4f8 21376 21228
 morceau 95d35512fd67972c399c10abc875b60571b398fcd78854ae19e1f626d6a52758 1221328 1179226
-morceau 7e0504cc4b50dc9562e2bb13d4ce0d42dc33ee7c1b7eae714cd481ceb8f112c3 286160 266519
+morceau de16a88bf227fcdb2d9c9dadae02b0969d164401bf32c4432f4a42d86a9b3a1f 89840 89094
+morceau d090cf9b2484a1bb3cf96374e32a1a0af8a43d251f909fcdf3955709e08ae5bb 470800 436620
 morceau f646a6e1d19b7808ac421c88e967f2cf0f210c34e4ca2cd81c69b4383bf74236 62256 59408
 morceau 06249b0ee6f10f1a7c61869b929eca2c2fcca01e70ecf067367683896420d9d4 96816 90379
 morceau ebc8766a2b45d50770d53e982177cf69fc36faf458f14772a063e4c033312bd0 51792 49259
@@ -194,8 +195,9 @@ morceau 457d9c88d4620c274b9090bc365211bf6f9e982ae288239b1ce7648923561325 201056 
 morceau 0be6d5f757e9fd08484ff49c79486f6c99c92eba13774babe8904fa6cad46bc0 510224 494773
 morceau 2d6ca6807b52deae6ea23233edcf579de9e563c3593e8dbe73136eeafa8ecb48 295936 284242
 morceau 113593c537acff368239f5cb5cdb7d45a86dd128d5e2bfb6920d1e9af336d984 514208 495213
-morceau e61c8da6f53cb1e2bdb34f3d8020b7b4aa6ab2626d39e800a8f8d19129ecf01b 695152 676102
-morceau da194884df5ab264d3d0332fc7be114e47bd2de09974c03882a44bb1f944260f 558528 543142
+morceau 01c85c05380b7791b2a9621aa98ba22eee8d5b1b61e754f367f2c63107d72a41 225984 216360
+morceau 1d890d99bf8feba8777af6063b78eb64bfddeaaccb2f210a9f4dcc65feacbbf1 578640 563568
+morceau 6c5a63ffc69a1759386e4fd7277eb6e0477d9427afec489919e1e365e2feaf6d 600736 582300
 morceau ad6f34065a440b0abb9f736b1e9f61a93f080c38b06fc8092b998f4327aa3b21 302128 292594
 morceau 8de3d73a6aa40ea5195cc568a2aa5e4d6c0141b76f51d1a5d97fb95ce5933030 264544 256359
 morceau df4781a9b6352cb222cf0a47a50958daa20dc738b828d09bdccdf4b5b1c27465 366416 355153
@@ -203,15 +205,15 @@ morceau 7580ec72e926232e8a23cf2e62568a11096fe104221431470c6b58fcb0ffc4d4 149632 
 morceau 7a42ee6b64b76f3b3604a4aa4874c8286ac74a93042ddd4e3eccd99a2d29838d 139696 136173
 morceau 16b0ccdce59128caa20cb8ec4d63ea4374bb2b626f7668c43fb2d400b6d1d293 300416 290828
 morceau 07b9f6cc3d590174bd0063feee762248198a7489f02b0780c93867c034a174b9 229360 220677
-morceau 24c78de343c91c904eff92f7d173bf18e63a70658bde5f32b988788177109fa3 266832 260907
-morceau 5c35d94ce7d5d6d7059a4b3453e0024e4228ac96421693201f61cc45a7c40562 99232 97067
+morceau 7a98336c3489d93f3688c865cb9a36f7f5b7eb82d5c19569c6f3f831bc7c4abb 290096 283732
+morceau 906442dd8c6c22e09d8669f1402c0b977e0d5f0140997766f1bb7d89e891a670 95168 92978
 morceau 18723094cbdd5e189837307598d66f593e1932cc74d18e4aedd06fcbf015a722 630560 612155
 morceau b1b6d0f7278efc2bb57937be86c86dde7084f56c82c56bdaed03964f4938ec31 114304 109826
-morceau 33d80f6db404e697516226be6e3948aa1762009abc5176a21347f2bcb497ca1f 533088 515374
+morceau d9badc1dad1ed0c609e74fd62dcb717a547f8e4f55810ce4256241e1526f27f0 549040 530314
 morceau 4e6432e016bfa4a698bb20f94ea10dd44837384cf98feb434c2a1c149b8fae0e 155792 150472
 morceau 7db0aa2ca915a8cd76220150f65a7293a3a20afa34d52a0dddfeb16d45ed1481 222176 217265
 morceau a3c4e64bc086c103a60347e905953acb2498976f4741119904288dc03b46c373 215200 211250
-morceau e6320714399c35c6e8cbbe39e17951c25eba86b9bdff08372594f7f6bbf834c7 424704 410652
+morceau 6af2eb8804cf14e6adf8085a4556ff2168ba6efcecf28fdc3efe25914668204a 487888 472528
 morceau 48c70292dae0785ac9e3f1b314ea4475a0b33334b337e255c7c241abc4cbe28b 235792 226735
 morceau 38d72772f303b3a545a6e1475ca145bde78f5c2100d6f18a9d49c7dd10c03789 248896 241767
 morceau bf45d783055c98e65740b80d6ca15f99fe576c6728e292c067f2566ee9998b34 208288 200135
@@ -229,12 +231,12 @@ morceau decc2eed0e524d1d27445c92daab5774dc2697bb514313ae774ed61c0aeef9c5 155888 
 morceau 64db030b21ba091136ab7c5cce28f3da727ff743eec75b177b7e791771d5035d 399776 387693
 morceau 16f50ceefd15238e5f044a969721329a8d563a6177ee863c62f43ae58017a7f8 211632 204257
 morceau ee444edb25d6e3b31b818eb9a78f4120535f5fb8d13e824a0804c7edf167f67a 41664 40708
-morceau 1770c205dca892aa421e83988f7ebed0850daa543bff4f69dfdf7c21ceee348f 599328 580148
+morceau 0c8e7d4d8317e2e461f3aa4642e189343fb3d17761f8072f5c10a34744019a94 258832 252214
+morceau e727c17a94e58cc703c2fef1d9629fc21bee3e86054c991caad3fcfc5419e333 362000 350746
 morceau 85b106906d51c3239977e681dab5f366654e4e9558e91d0a05d95d8e41f77744 258464 254472
 morceau 5dd56d86fb2d1b7d9a9f90727769fcdfee1c63efc9a15d3f34af6d47223b8ec0 175168 169328
 morceau 0f31c4758937bb343fb8267c256ffbf516be54872add214956c9e41b404876d5 269136 263825
-morceau c1ca63c099229b8b8242e181582fc75100c90c17f7e7acd69722614db8b56822 260880 256083
-morceau 38d366b6e665ad0c6dfb5e63de3dad70b1fa992477c43da9595f67c61b685bb6 143280 140288
+morceau 1f5ad85009ade187b6c1ac58dc40f8f334aff8e43381674faedea365f8d94df1 466848 454839
 morceau 1fb7b39e51be44a7062f2b231bd443a2ca6ac5f1555c8cd292c61306fa9aa86a 297552 287759
 morceau f4f26c06977da9fed7c1554075ef886efd84cd242681a72f3c0ac977d4ea18ee 136608 129374
 morceau 16584f933fede1ba05e0587c8356451145896ca6bb98d97f212ec647f64431c1 148672 141241
@@ -646,11 +648,11 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau 776e2a5521430af22b90c4f08bafeed1bbb522df5ef21a8e67e55bd13b15d1fa 130976 40013
-morceau 9a6d2e3a2eea5b4724615fc28eb05701f351b26711be1717bb55fef8014e27fe 522852 231000
-fichier 95cce05317628b143460ad1b967f4c81edac2b00472353f2a007b5824e0e7992 12638720 bloc.windows.template_release.x86_64.dll
-morceau c29f2cf5e23efaa7a4dbac511c387a7f16ca01c58d8b1b856c9ea6b0cfc3f37b 8388608 4240855
-morceau 73af60ecf4d25308e3876cec167e23a1b706785402101e865d667f38b695e80d 4250112 1516938
+morceau 91e3a3a6fb8d32c960a38d1d958d7c2b3884410fa75de6f1df60144f320da2e8 133072 40621
+morceau ff8318f5c3a169419c55b6cda5a0cbadd96716703afdab0af047d34cc670edb4 530560 234315
+fichier f45844c2b57e0d14d9b480e3bd2cc5007af14100125f2e2b1a086a70b8abf8ec 12856320 bloc.windows.template_release.x86_64.dll
+morceau cf2bf7da645a1521d21e115a9bd0664ac28989f60be5246d99408d013dfbae81 8388608 4251775
+morceau 5c6c9463609615d053d058ff48189a9528b042f49f28d43d239f2144bf3802ee 4467712 1607334
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -669,8 +671,8 @@ morceau 62dda657b5bbbc3efffd765c6f0b6ba40a5f2859ecb1978e3226881da96f525b 8388608
 morceau 41d0175f802386e40fcd91c8003aa91c9e05d4640878f10eed4d436d4280597b 8388608 1019475
 morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479 774138
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
-launcher 7ea19084e7fe3239082fe1aa76a8e13fba8e0e75f63252c5be3e68ebe6e318ef 920576 Bloc-Assaut.exe
-morceau 7ea19084e7fe3239082fe1aa76a8e13fba8e0e75f63252c5be3e68ebe6e318ef 920576 525029
+launcher f41543b8314450083f5858bea48a796bbb3b020894c9c1190b0e3546406b6cf1 923136 Bloc-Assaut.exe
+morceau f41543b8314450083f5858bea48a796bbb3b020894c9c1190b0e3546406b6cf1 923136 525925
 affiche 6e97f4eba2bc6a31b2a4ac4a9122efb531791fc75d3ab68ccf02d997fa9c5066 grande-bataille+1|||
 affiche 8afbab724e9bbedfc512558d9738a8b272b111e43a3265887d543e583cf438fe grande-bataille+2|||
 affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|64 contre 64 et sept drapeaux, sur deux cartes immenses. À pied, en 4x4 ou en hélicoptère.
@@ -692,6 +694,44 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 2 janvier 2027, 16 h 11
+### Grande bataille
+- Relève un équipier tombé : maintiens E près de lui. Les bots se relèvent aussi entre eux et viennent t'aider.
+- Les soldats ne restent plus plantés dans les talus, et l'hélicoptère suit mieux son nez dans les virages.
+- Tes équipiers montent à bord avec toi, sautent de l'hélicoptère avec toi et te rejoignent après ton retour en jeu.
+- Au Col du Corbeau, les deux camps ont les mêmes virages et les mêmes abris au Barrage.
+- En 4x4 et en pick-up, maintiens la touche de saut pour serrer le frein à main. Les pneus et les sauts réagissent mieux.
+- La carte de départ montre mieux tes équipiers, le danger et la distance du drapeau.
+- Les tireurs à bord tiennent vraiment leur mitrailleuse, et l'hélicoptère s'incline plus régulièrement.
+### Cartes
+- La Prairie, La Carrière et La Gare ont plus d'abris : on ne te tire plus dessus d'un bout à l'autre de la carte.
+- Nouveaux passages au Port, au Téléphérique et à La Station.
+### Armes
+- Vingt-deux pièces à débloquer pour le Duplex 12, la Viper 44, le Mousquet, le Kar-98, la Winster 94, le RM-87, le M1-S et le MAK-10.
+- Un sprint interrompt la recharge s'il reste des balles. L'Ozi et le MAK-10 gardent leur chargeur entamé.
+### Bots
+- Expert n'est plus perdu d'avance : tes équipiers y jouent aussi en Expert. Facile résiste un peu plus.
+- Au coin d'un mur, un bot doit s'exposer pour te prendre en joue. Après une élimination, il met un instant à lâcher la détente.
+### Armurerie
+- Chaque viseur, canon, chargeur et crosse se voit en image sur ton arme, et fait son vrai bruit quand tu le choisis.
+### Revue de la mort
+- Éliminé par un missile, un hélicoptère ou un mortier, tu revois maintenant ta mort. La rediffusion ne cache plus l'image.
+### Skins
+- Huit autres skins changent de forme : Phénix, Pharaon, Vampire, Flambeur, Totem, Maître horloger, Panthère et Cerf sylvestre.
+### Déplacements
+- Sauter en visant ou en tirant ne te fait plus grimper par surprise. Les hauteurs où personne ne pouvait te toucher sont fermées.
+### Visée
+- La sensibilité de la souris suit mieux le zoom, à pied comme à bord.
+### Sons
+- Les pas ennemis proches s'entendent mieux derrière un mur et d'un étage à l'autre.
+### Progression
+- Défis mieux dosés, et cartes de visite plus régulières après le premier prestige. Tu gardes tout ce que tu as gagné.
+### Menus
+- La molette fait défiler les pages, et l'armurerie compare aussi le recul, la recharge et la précision.
+### Affichage
+- Noms, alertes, chrono et munitions plus lisibles sur les décors clairs.
+### Sauvegarde
+- Si tes gains ne peuvent pas être enregistrés en quittant, le jeu te prévient et te laisse réessayer.
 ## 2 janvier 2027, 14 h 59
 ### Grande bataille
 - L'eau ralentit, éclabousse et s'entend. Un message te prévient au bord de la carte.
@@ -1440,9 +1480,3 @@ nouveautes
 - Les traces, impacts et éliminations de skins s'affichent à la bonne hauteur sur les ponts, plafonds et tirs à la verticale.
 ### En jeu
 - Les portes du bureau et l'allée sud sont élargies pour circuler sans coincer.
-## 29 décembre 2026, 3 h 03
-### Grande bataille
-- En vue intérieure (T), chaque 4x4, pick-up et hélicoptère a son vrai poste de pilotage, avec volant, manche, cadrans qui bougent et voyant d'alarme.
-- Vise un drapeau et appuie sur T (ou clic molette à bord) pour y envoyer ton escouade. Des points si elle le prend.
-- À la fin, TABLEAU puis BILAN montre la courbe des renforts, les drapeaux pris, les véhicules détruits et la meilleure escouade.
-- Les véhicules s'entendent cogner et retomber.
