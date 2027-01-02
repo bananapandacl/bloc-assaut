@@ -1,12 +1,17 @@
-version 2 janvier 2027, 16 h 11
-fichier d5800f3434d992b840a3d8dc4502ce07ab6e809faf8862dcf5b94ccfca663c01 223986256 BlocAssaut.pck
-morceau 2cd85b537e52b44353b24bc67f1986e322bdb2270b2d33f342e536e29af27c77 112 45
+version 2 janvier 2027, 17 h 22
+fichier dd8b3e32044bbfbeac8a6074e4967ae4537de506dda5cb341c8e4ac060a2ddd6 225213860 BlocAssaut.pck
+morceau 31b3302c6e0fafb1b77b896e7c7db7336aabaa1dcb3597b2466460c5090d6d40 112 45
 morceau e8bc05d8928881d95a6c6d386d94dea4a98033b750411cba59097610d385fa29 337152 323078
 morceau d77f863c704a6cce1c5ee1139d283221db16243e735141bd2a0eb1fd387a0d81 551120 535454
 morceau 39ef67c9878ee32b586640a8471bfb5f6a37f927f8dac1a37164b7e2bd7183b0 227680 218829
 morceau b2c2c2576a2e297ebb5d8a9b7696298acf3ea062282063698adbabd22566027b 22240 21539
 morceau 89c57c3ecda9bc69effd2950e7df19eb900b52ecc680979fe63cc23a999489d1 130368 117411
-morceau 81e9cde0618cc90154dc5be4c882afc6c3b9fe3d09b48b73b63a4f3a35b44ab7 301120 260812
+morceau 311db9ae95731b2fceedf291d333a02d372b02c6e24d4c33c947544de29b8de2 441456 392588
+morceau 536897d689d6cc2725215e11626a2eb4f1331c5c35d7c39ed3ee46a4920631a2 26608 25891
+morceau 30cc725290ce6daf8fa4412a4e76d2214eef3156fc254cae73e99e895caf51f8 19040 18561
+morceau e634da29e4f2e5eb6e2bf305f5850fc327cbd624db607a3352788e2300369f5d 314672 302003
+morceau 46bd7c04893012f32dcb613937ffe13470a5b98e5e1b1380189482f0d27e4fff 249952 240625
+morceau 93086e57d3b4822a3b81701bc6ac7c5fc2307f6eb3019752c98b7d4e365597ac 254224 247483
 morceau f1ce8da8a97c14333ae08ff14166e6e108ef9c8ccfe09f72e5245c7ac1c831c6 957568 947839
 morceau 978f30a74bc2061269ed4cd80d5e656f1bfda6eac694092d77ce66bbd3e4e90c 59152 58428
 morceau f8e1c816ee7ac5fd7b35cd0580ae94ce3051b81e50c89bb9d3bcf0f47511741a 291568 289110
@@ -112,7 +117,8 @@ morceau 7448026cac98cc16e96432f0e8cd790ea0a2ed27a83175ffd5f62cb41e086a65 642048 
 morceau 0916d92330849e8db0a7cdfbd383bd5b219dfe5b9bd5ef38daa6c0710af3b4f8 21376 21228
 morceau 95d35512fd67972c399c10abc875b60571b398fcd78854ae19e1f626d6a52758 1221328 1179226
 morceau de16a88bf227fcdb2d9c9dadae02b0969d164401bf32c4432f4a42d86a9b3a1f 89840 89094
-morceau d090cf9b2484a1bb3cf96374e32a1a0af8a43d251f909fcdf3955709e08ae5bb 470800 436620
+morceau 1465c24955337122922042a5ef093a22b5da7d7d6feeca3b522fbaf168d02087 42400 40144
+morceau 533db73c3388fcef3dc83b2adb9f90db7084a0e1a25586ecd8d606a669b99fb1 447472 415166
 morceau f646a6e1d19b7808ac421c88e967f2cf0f210c34e4ca2cd81c69b4383bf74236 62256 59408
 morceau 06249b0ee6f10f1a7c61869b929eca2c2fcca01e70ecf067367683896420d9d4 96816 90379
 morceau ebc8766a2b45d50770d53e982177cf69fc36faf458f14772a063e4c033312bd0 51792 49259
@@ -190,8 +196,8 @@ morceau 9ce28c5c034696e03463ab2889b8ae5eec4ea95277200d95da514061dcacc8d4 44896 4
 morceau b3b5e385a38f9edc27040322cbd656acd658fe826196bba7e4b5070317571309 813440 798569
 morceau e77656717f7690b4549159bf55e3f52393aa3c9c27e34c7d4070ad2b71d7ca77 151856 146244
 morceau fdd026d1503282a2238c84a2d375a8337b6a5f1d2368bde33b72d0020210c469 181008 174184
-morceau 15a0e131082248c8c6f663e11d4fa4a2ecceac8126ead094a0939e727aa86200 292624 282349
-morceau 457d9c88d4620c274b9090bc365211bf6f9e982ae288239b1ce7648923561325 201056 193826
+morceau 963ad47838813ba325c5d61f2eb98c55d702b9392c9572f82964e333d1df93f2 292624 282415
+morceau 24070e055ccb8409e51c2a63260d67ac486f6595a232b3b45e30ba5ecb58f5fe 201072 193839
 morceau 0be6d5f757e9fd08484ff49c79486f6c99c92eba13774babe8904fa6cad46bc0 510224 494773
 morceau 2d6ca6807b52deae6ea23233edcf579de9e563c3593e8dbe73136eeafa8ecb48 295936 284242
 morceau 113593c537acff368239f5cb5cdb7d45a86dd128d5e2bfb6920d1e9af336d984 514208 495213
@@ -450,12 +456,13 @@ morceau fe35ad1ad5e06fd9bed4704390462f081dda519629a272c2f8ddd4c54cd13317 466720 
 morceau 0a753f1700f756e962da346c8f6d1dd6d911673151299b0b11ddc89e27943033 356544 270151
 morceau e62e4290fb1a250c61953edc917f57ff6d2f913cbedaecf3883fdb5b5e640c96 52416 47378
 morceau 362ed4983570a5231637960749708ca9e883891a652baebda9ef240614c30f12 100192 90005
-morceau 1775921316280898c174857c906426ce678d4cf3d69dd8d212b6c3415d6b72bd 1405136 1087064
+morceau 23b05978b91ab32bdc931c19f5aad786e58b7b5e2c0b58ec63e1df365ecc4b74 588400 502075
+morceau fdc5c19c877492b3cabea602e8f09113bd67540fc9e5298e6fdd50f50790d336 947856 705591
 morceau ae7d96286f76789c814ae81f210d02f831fb8c3915d322c8ff4f352bdb7a8e96 48608 36729
 morceau 3f860bba98b6e31204b16482dfd618e04872830af4678070fe933796faf52134 24304 18257
 morceau f4f5cc7959f57c99aff84b08e355f1736aa5ec588a0c2703853d077e264ec75e 96320 67792
 morceau d5c4e2c5291e1be8ffe8662d196d53d7fd829f2ce3c6eda11721823a1370da0e 42848 33858
-morceau e4b9568f00fdbcad15b8a503b09e8c32c7ad32f8a1c72f72bbf7ddd2cf77fd87 422752 330100
+morceau c9d128d59906ab59383b2b3d7278d9bbddf7e41f4d877c93d9e50c93d2b6be72 451408 356350
 morceau b19a0925e28410dc5f1cec77e536dbbf7fa348d5b7715cc6ad6e60b2f3d9a427 414240 301396
 morceau cad5986f60f6ef9495a9ab441a41da2754a2269e4fbcff4c579a40af85b5f6d9 116704 89298
 morceau 32a1b76d987c7ba12695a364e74baa23027a8c4ba902c35f0b5ef323d9af55a9 339568 261169
@@ -648,11 +655,13 @@ morceau 485502c7aacbd5facb81976f403adbb68a9db55cec0e1c5be2533c2f15f5abd5 526080 
 morceau 2b3735cc3873189c1f9c5d0bad1e22edeb5fa7d6ed1d82841678845f799bd586 201472 201015
 morceau 8cbb93314325820fe4cf7124466f503aefd656b2c9b59198c8a78053dbebff71 119712 118451
 morceau c76ab176491d03bc9904aeb4f32820bf2ba4c1b61e60a2ecc0c4588c4a9480c0 709232 709296
-morceau 91e3a3a6fb8d32c960a38d1d958d7c2b3884410fa75de6f1df60144f320da2e8 133072 40621
-morceau ff8318f5c3a169419c55b6cda5a0cbadd96716703afdab0af047d34cc670edb4 530560 234315
-fichier f45844c2b57e0d14d9b480e3bd2cc5007af14100125f2e2b1a086a70b8abf8ec 12856320 bloc.windows.template_release.x86_64.dll
-morceau cf2bf7da645a1521d21e115a9bd0664ac28989f60be5246d99408d013dfbae81 8388608 4251775
-morceau 5c6c9463609615d053d058ff48189a9528b042f49f28d43d239f2144bf3802ee 4467712 1607334
+morceau 9848155990a42b4f0b7c97f6203391b0997b0f24b2f9275228819f282fb69544 142048 43330
+morceau bb57eff2f40ac30a58ec25501e4faba271ead903be9139491e14f2903dacfcff 565492 249144
+fichier 2af0d2611aefcbab6a1ab2b7c197aa918972d798f49fdbbed6f5aa08595a67cd 13167104 bloc.windows.template_release.x86_64.dll
+morceau 2e165abc54f88686d271c62a29313214f1e5e7ee989b15daa7d842e0ac552ee4 5058853 2561896
+morceau 9e62f218f5f0161115a1a819f85a24bbd8aaef0af191893e9ebf12ff1e1ad617 2612088 1343815
+morceau 68dc596586ac4b15e7695ff06773f2166280256ebc93e8632aaa283f8284b9ff 2235608 1007965
+morceau 0c123059e0bdac8a5b495cc2418126e869aa7c76663c68af28ef1a945b90121c 3260555 1108420
 fichier c42eb5d17f683eb8bcd52c19a9f36ebf811b1788623878d5276a7d9ffc09f95c 109160448 BlocAssaut.exe
 morceau c3cd657f3650d287473977c0664cdba708b223d8ba9c046043a26b16880519f0 8388608 3698554
 morceau 1b0556926244f9920f1d6d83f831d7009d992adbd5578b9a606529f1d831011f 8388608 3478913
@@ -671,8 +680,8 @@ morceau 62dda657b5bbbc3efffd765c6f0b6ba40a5f2859ecb1978e3226881da96f525b 8388608
 morceau 41d0175f802386e40fcd91c8003aa91c9e05d4640878f10eed4d436d4280597b 8388608 1019475
 morceau 1496900b808186dd6f66b3921f31f0f760569bd87576866688dd7fb089e7e123 2389479 774138
 morceau 1cb52a01ed8fd8d738ce3b7d8a34c64b3382b11535f069d31c58db05cff5114c 4011553 1156477
-launcher f41543b8314450083f5858bea48a796bbb3b020894c9c1190b0e3546406b6cf1 923136 Bloc-Assaut.exe
-morceau f41543b8314450083f5858bea48a796bbb3b020894c9c1190b0e3546406b6cf1 923136 525925
+launcher 2db5f24e31066e28a58c679963ec78304d29a4957308ff6745ebad6d28a1d60c 928768 Bloc-Assaut.exe
+morceau 2db5f24e31066e28a58c679963ec78304d29a4957308ff6745ebad6d28a1d60c 928768 529080
 affiche 6e97f4eba2bc6a31b2a4ac4a9122efb531791fc75d3ab68ccf02d997fa9c5066 grande-bataille+1|||
 affiche 8afbab724e9bbedfc512558d9738a8b272b111e43a3265887d543e583cf438fe grande-bataille+2|||
 affiche b4ae57a9bc1571e9c27f30e607d1ea58ddfd87defac751dc5bee7a5ebf42feec grande-bataille|NOUVEAU MODE|Grande bataille|64 contre 64 et sept drapeaux, sur deux cartes immenses. À pied, en 4x4 ou en hélicoptère.
@@ -694,6 +703,59 @@ vitrine 953d4683a8711bc073bab7255372ddf14fd79ac75359609c0571f127c7251ae1 requin-
 vitrine 6f1ed2e9a5a3f099e4ef5ae670503834a674d77d9b26b025b581f9cfafecf6c8 caisses|CAISSES|Cinq raretés à ouvrir|
 bientot Skins redessinés|Des formes plus nettes, pensées arme par arme.
 nouveautes
+## 2 janvier 2027, 17 h 22
+### Grande bataille
+- Tir de suppression : les balles qui te frôlent assombrissent les bords de l'écran et gênent ta visée. Arrose un ennemi à couvert, il visera moins bien. Un mur t'en protège.
+- Avec la trousse de soins, tu relèves n'importe quel allié, plus vite et avec plus de vie. Impossible à travers un mur, et tu vois qui te relève.
+- Les trois meilleurs montent sur le podium à la fin, et ton escouade t'attend sur l'écran de fin.
+- L'image ne saccade plus quand les combats se resserrent autour des bâtiments, ni au premier tir ou en montant à bord.
+- Dans l'immeuble, les escaliers mènent jusqu'au toit, et ses fenêtres hautes laissent passer les tirs.
+- Les 4x4 et pick-up ne se bloquent plus au pied des talus ni le nez contre un mur.
+- Sous le feu, les soldats cherchent un abri ou se baissent. Les hélicoptères déposent leurs passagers plus près des drapeaux.
+- Sur Les Deux Rives, de nouveaux rochers permettent de traverser la rivière à couvert. Au Col du Corbeau, la Mine se défend aussi bien que le Hameau.
+- Les bots conduisent mieux : ils freinent aux croisements et ne laissent plus leur 4x4 loin des combats.
+- Les mitrailleuses chauffent et reculent de la même façon partout, et les lanceurs disent pourquoi ils ne peuvent pas tirer.
+- Les roquettes ouvrent des brèches dans les murets et certaines façades, et les bots en tiennent compte.
+- La lunette d'un tireur ennemi brille quand il vise vers toi : tu peux le repérer avant la balle.
+### Cartes
+- Roche, terre, sable, neige et herbe ont chacun leur propre dessin, plus net et moins répétitif. Les soldats se détachent mieux du décor.
+- Voitures, brouettes, fontaines et gravats arrêtent les balles là où on les voit. Un tir à travers une paroi fine ne passe plus l'obstacle d'à côté.
+### Bots
+- En match à mort, ils passent plus par les côtés et se postent sur les hauteurs. Un joueur qui perd trop de duels revient avec une autre arme.
+- En 10 contre 10, tes équipiers dégagent les portes et retiennent leur tir quand tu passes devant leur canon.
+- Pendant un match, un joueur peut quitter la partie et un autre prendre sa place.
+### Affichage
+- Les alertes de grenade et de sortie de carte passent avant les conseils, et une seule action s'affiche pour la touche E.
+- Le fil des éliminations défile moins vite et garde les tiennes en priorité. Les nouveaux coups reçus se voient mieux quand il te reste peu de vie.
+### Armes
+- Changer d'arme pendant un coup de couteau ou un lancer est retenu, et ta dernière balle part toujours.
+- Une baïonnette à débloquer pour le Mousquet 1777 : au contact, tu frappes de plus loin, sans lâcher ton fusil.
+### Sons
+- Les pas ennemis proches ressortent mieux des tirs de fond, et les explosions lointaines sont plus discrètes.
+- De vraies glissades sur la terre, le gravier et le sol dur, et une vraie pompe pour le RM-87.
+### Animations
+- Les soldats portent leur fusil plus haut en courant, le calent mieux à l'épaule et retombent mieux sur leurs pieds.
+- Les soldats passent plus souplement de la course au tir, et on les voit recharger de loin.
+### Explosions
+- Un abri qui cache une partie du corps réduit les dégâts, et les mines touchées par la même explosion sautent ensemble.
+### Armurerie
+- L'effet du point rouge, du canon long et de la butée de main est mieux décrit sur chaque arme.
+### Skins
+- Chaque mythique a sa propre traînée de balle : plumes de feu, foudre, constellation, rouages... L'arme sort de la caisse à l'ouverture.
+### Réglages
+- La page des touches montre une famille à la fois, en grandes lignes.
+### Équipements
+- Une grenade en main quand tu tombes est gardée si on te relève, et une mine ou une trousse ratée en l'air reste disponible.
+### Commandes
+- En course automatique, tu peux marcher sans quitter la visée. Après une glissade, garde la touche pour rester accroupi.
+### Progression
+- Prendre des drapeaux et défendre une zone rapporte plus. Le bilan montre la maîtrise gagnée par chaque arme.
+### Visée
+- Avec un fusil de précision, la balle part exactement d'où tu visais au clic.
+### Déplacements
+- La vue suit plus doucement les escaliers et les pentes, et les sauts au pied d'une marche gardent leur élan.
+### Match à mort
+- Après trois morts de suite, tu reviens plutôt derrière un équipier, loin des coins où l'ennemi vient de revenir.
 ## 2 janvier 2027, 16 h 11
 ### Grande bataille
 - Relève un équipier tombé : maintiens E près de lui. Les bots se relèvent aussi entre eux et viennent t'aider.
@@ -1463,20 +1525,3 @@ nouveautes
 - Derrière une mitrailleuse fixe, ton arme ne reste plus affichée à l'écran.
 ### Armes
 - Cinq skins corrigés en main : quatre bouchaient la mire, et une corne du Dragon écarlate traversait les doigts.
-## 29 décembre 2026, 3 h 36
-### Grande bataille
-- Les hélicoptères des bots tiennent bien plus longtemps : ils gardent leurs leurres pour les missiles qui arrivent, se replient quand on les vise et ne s'arrêtent plus au-dessus des drapeaux. Un missile trompé plonge vraiment vers les leurres.
-- Grande bataille plus fluide : beaucoup moins d'à-coups quand ça tire de partout et quand des renforts arrivent.
-- Les piles des deux ponts arrêtent les balles, et l'affichage tient à toutes les tailles d'écran.
-### Cartes
-- À La Scierie, des piles de bois protègent mieux les départs et coupent les longues lignes de tir.
-### Bots
-- Au contact, les bots évitent de foncer au couteau contre un obstacle ou en retraite, et sortent plutôt leur pistolet.
-- Leurs grenades aveuglantes ne sont plus annulées à tort ni lancées derrière un nuage de fumée.
-- Les équipiers préviennent plus sûrement quand une grenade ennemie arrive au ras du sol.
-### Armes
-- Les skins jouent bien leur sortie au retour en vie ou en début de partie, et ne restent plus allumés dans l'armurerie ni au menu.
-- Les braises, éclairs et griffures manquants sur certains skins apparaissent bien au bout du canon et aux éliminations.
-- Les traces, impacts et éliminations de skins s'affichent à la bonne hauteur sur les ponts, plafonds et tirs à la verticale.
-### En jeu
-- Les portes du bureau et l'allée sud sont élargies pour circuler sans coincer.
